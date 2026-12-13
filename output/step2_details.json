@@ -1564,7 +1564,7 @@
     "name": "+62 Coffee Office & Learning Center",
     "matched": false,
     "details": null,
-    "found_feature_id": "0x2e69f71515976e2f:0x858df28f2a6e7a2f"
+    "found_feature_id": null
   },
   {
     "feature_id": "0x2e69f752f29dd9c9:0x1a5e69609c5489d0",
@@ -2772,7 +2772,7 @@
       "category": "Kafe",
       "place_id": "ChIJh65tFCj3aS4RN2col3Qjjkk",
       "hours": {
-        "status": "Tutup · Buka pukul 12.00",
+        "status": "Segera buka · 12.00",
         "week": [
           {
             "day": "Minggu",
