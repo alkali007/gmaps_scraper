@@ -1,5 +1,70 @@
 [
   {
+    "feature_id": "0x2e69f738e9ced1b7:0x58489487a0b2db46",
+    "name": "First Crack Coffee at Auto2000 Puri Kembangan",
+    "matched": true,
+    "details": {
+      "name": "First Crack Coffee at Auto2000 Puri Kembangan",
+      "address": "Jl. Outer Ring Road Kembangan Raya No.40, RT.5/RW.1, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
+      "lat": -6.1815422,
+      "lon": 106.7298861,
+      "rating": 5,
+      "review_count": 499,
+      "review_count_text": "499 ulasan",
+      "phone": "+62 811-1977-4521",
+      "website": null,
+      "category": "Kafe",
+      "place_id": "ChIJt9HO6Tj3aS4RRtuyoIeUSFg",
+      "hours": {
+        "status": "Buka · Tutup pukul 19.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "Tutup"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
     "feature_id": "0x2e6a1d501e6eee03:0xabb61dc6dccbf10c",
     "name": "Nagadi Coffee Lab",
     "matched": true,
@@ -19,12 +84,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "08.00–21.00"
@@ -59,135 +118,11 @@
             "times": [
               "08.00–21.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7003b1d9645:0xf4dbea9847ed7184",
-    "name": "Hanny Cafe & Resto",
-    "matched": true,
-    "details": {
-      "name": "Hanny Cafe & Resto",
-      "address": "Jl. Akasia blok 24 no. 20, RT.8/RW.10, North Meruya, Kembangan, West Jakarta City, Jakarta 11620, Indonesia",
-      "lat": -6.1971966,
-      "lon": 106.7246496,
-      "rating": 4.900000095367432,
-      "review_count": 269,
-      "review_count_text": "269 ulasan",
-      "phone": "+62 877-5794-3692",
-      "website": null,
-      "category": "Kedai Kopi",
-      "place_id": "ChIJRZYdOwD3aS4RhHHtR5jq2_Q",
-      "hours": {
-        "status": "Buka · Tutup pukul 21.00",
-        "week": [
+          },
           {
             "day": "Minggu",
             "times": [
               "08.00–21.00"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "08.00–21.00"
-            ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f738e9ced1b7:0x58489487a0b2db46",
-    "name": "First Crack Coffee at Auto2000 Puri Kembangan",
-    "matched": true,
-    "details": {
-      "name": "First Crack Coffee at Auto2000 Puri Kembangan",
-      "address": "Jl. Outer Ring Road Kembangan Raya No.40, RT.5/RW.1, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1815422,
-      "lon": 106.7298861,
-      "rating": 5,
-      "review_count": 497,
-      "review_count_text": "497 ulasan",
-      "phone": "+62 811-1977-4521",
-      "website": null,
-      "category": "Kafe",
-      "place_id": "ChIJt9HO6Tj3aS4RRtuyoIeUSFg",
-      "hours": {
-        "status": "Tutup · Buka Sen pukul 07.00",
-        "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "07.00–19.00"
             ]
           }
         ]
@@ -204,8 +139,8 @@
       "lat": -6.1876826,
       "lon": 106.7357487,
       "rating": 4.800000190734863,
-      "review_count": 172,
-      "review_count_text": "172 ulasan",
+      "review_count": 173,
+      "review_count_text": "173 ulasan",
       "phone": "+62 811-3010-3516",
       "website": "https://titikkoma.com/",
       "category": "Kedai Kopi",
@@ -213,12 +148,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -251,6 +180,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–22.00"
             ]
@@ -269,8 +204,8 @@
       "lat": -6.1938106,
       "lon": 106.7422862,
       "rating": 4.699999809265137,
-      "review_count": 1082,
-      "review_count_text": "1.082 ulasan",
+      "review_count": 1083,
+      "review_count_text": "1.083 ulasan",
       "phone": "+62 21 58903569",
       "website": "https://www.instagram.com/upstairscoffee.id/",
       "category": "Kedai Kopi",
@@ -278,12 +213,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "09.00–22.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -318,6 +247,77 @@
             "day": "Sabtu",
             "times": [
               "09.00–23.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "09.00–22.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f700481cbd23:0xe8d7f7f0bf6fef29",
+    "name": "Maison Origin",
+    "matched": true,
+    "details": {
+      "name": "Maison Origin",
+      "address": "Jl. Kembangan Raya No.79-81, RT.2/RW.2, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
+      "lat": -6.1829655,
+      "lon": 106.7398595,
+      "rating": 4.699999809265137,
+      "review_count": 48,
+      "review_count_text": "48 ulasan",
+      "phone": "+62 858-9118-9982",
+      "website": "https://www.instagram.com/maisonorigincafe?igsh=a2c4YjVudms4bndt",
+      "category": "Kedai Kopi",
+      "place_id": "ChIJI70cSAD3aS4RKe9vv_D31-g",
+      "hours": {
+        "status": "Buka · Tutup pukul 20.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–19.00"
             ]
           }
         ]
@@ -344,12 +344,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "08.00–22.00"
@@ -381,6 +375,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "08.00–22.00"
             ]
@@ -390,34 +390,28 @@
     }
   },
   {
-    "feature_id": "0x2e69f700481cbd23:0xe8d7f7f0bf6fef29",
-    "name": "Maison Origin",
+    "feature_id": "0x2e69f7003b1d9645:0xf4dbea9847ed7184",
+    "name": "Hanny Cafe & Resto",
     "matched": true,
     "details": {
-      "name": "Maison Origin",
-      "address": "Jl. Kembangan Raya No.79-81, RT.2/RW.2, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1829655,
-      "lon": 106.7398595,
-      "rating": 4.699999809265137,
-      "review_count": 47,
-      "review_count_text": "47 ulasan",
-      "phone": "+62 858-9118-9982",
-      "website": "https://www.instagram.com/maisonorigincafe?igsh=a2c4YjVudms4bndt",
+      "name": "Hanny Cafe & Resto",
+      "address": "Jl. Akasia blok 24 no. 20, RT.8/RW.10, North Meruya, Kembangan, West Jakarta City, Jakarta 11620, Indonesia",
+      "lat": -6.1971966,
+      "lon": 106.7246496,
+      "rating": 4.900000095367432,
+      "review_count": 269,
+      "review_count_text": "269 ulasan",
+      "phone": "+62 877-5794-3692",
+      "website": null,
       "category": "Kedai Kopi",
-      "place_id": "ChIJI70cSAD3aS4RKe9vv_D31-g",
+      "place_id": "ChIJRZYdOwD3aS4RhHHtR5jq2_Q",
       "hours": {
-        "status": "Buka · Tutup pukul 19.00",
+        "status": "Tutup · Buka Sel pukul 08.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "08.00–19.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
-              "08.00–20.00"
+              "Tutup"
             ]
           },
           {
@@ -441,13 +435,19 @@
           {
             "day": "Jumat",
             "times": [
-              "08.00–20.00"
+              "08.00–21.00"
             ]
           },
           {
             "day": "Sabtu",
             "times": [
-              "08.00–20.00"
+              "08.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–21.00"
             ]
           }
         ]
@@ -464,8 +464,8 @@
       "lat": -6.1899887,
       "lon": 106.7604499,
       "rating": 4.900000095367432,
-      "review_count": 1593,
-      "review_count_text": "1.593 ulasan",
+      "review_count": 1592,
+      "review_count_text": "1.592 ulasan",
       "phone": null,
       "website": null,
       "category": "Kafe",
@@ -473,12 +473,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -514,6 +508,12 @@
             "times": [
               "07.00–23.00"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–22.00"
+            ]
           }
         ]
       }
@@ -529,8 +529,8 @@
       "lat": -6.197853599999999,
       "lon": 106.7288284,
       "rating": 4.699999809265137,
-      "review_count": 1149,
-      "review_count_text": "1.149 ulasan",
+      "review_count": 1151,
+      "review_count_text": "1.151 ulasan",
       "phone": "+62 856-7892-823",
       "website": null,
       "category": "Kafe",
@@ -538,12 +538,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "09.00–21.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -576,6 +570,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "09.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "09.00–21.00"
             ]
@@ -585,64 +585,64 @@
     }
   },
   {
-    "feature_id": "0x2e69f186dc8c6a3d:0x95b5830192bbb5ac",
-    "name": "KATARA Coffee & Eatery",
+    "feature_id": "0x2e69f70032969cf7:0x50372c3292051bf6",
+    "name": "Di.Antara Coffee & Eatery",
     "matched": true,
     "details": {
-      "name": "KATARA Coffee & Eatery",
-      "address": "Jl. Joglo Raya No.11, RT.7/RW.2, Joglo, Kec. Kembangan, Jakarta, Daerah Khusus Ibukota Jakarta 11640, Indonesia",
-      "lat": -6.2190571,
-      "lon": 106.7271857,
-      "rating": 5,
-      "review_count": 65,
-      "review_count_text": "65 ulasan",
-      "phone": null,
+      "name": "Di.Antara Coffee & Eatery",
+      "address": "Jl. Meruya Utara No.98, RT.2/RW.11, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
+      "lat": -6.1922676,
+      "lon": 106.7265112,
+      "rating": 4.900000095367432,
+      "review_count": 58,
+      "review_count_text": "58 ulasan",
+      "phone": "+62 853-9898-8472",
       "website": null,
-      "category": "Kedai Kopi",
-      "place_id": "ChIJPWqM3IbxaS4RrLW7kgGDtZU",
+      "category": "Restoran",
+      "place_id": "ChIJ95yWMgD3aS4R9hsFkjIsN1A",
       "hours": {
-        "status": "Buka · Tutup pukul 21.00",
+        "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.30–21.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
-              "Tutup"
+              "06.00–22.00"
             ]
           },
           {
             "day": "Selasa",
             "times": [
-              "07.30–21.00"
+              "06.00–22.00"
             ]
           },
           {
             "day": "Rabu",
             "times": [
-              "07.30–21.00"
+              "06.00–22.00"
             ]
           },
           {
             "day": "Kamis",
             "times": [
-              "07.30–21.00"
+              "06.00–22.00"
             ]
           },
           {
             "day": "Jumat",
             "times": [
-              "07.30–21.00"
+              "06.00–22.00"
             ]
           },
           {
             "day": "Sabtu",
             "times": [
-              "07.30–21.00"
+              "06.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "06.00–22.00"
             ]
           }
         ]
@@ -659,8 +659,8 @@
       "lat": -6.1813889,
       "lon": 106.742114,
       "rating": 4.699999809265137,
-      "review_count": 479,
-      "review_count_text": "479 ulasan",
+      "review_count": 480,
+      "review_count_text": "480 ulasan",
       "phone": "+62 812-1000-9258",
       "website": null,
       "category": "Kafe",
@@ -668,12 +668,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -708,6 +702,77 @@
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–22.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f76653e2d031:0x857f15a3fc60e9e",
+    "name": "Nit Coffee",
+    "matched": true,
+    "details": {
+      "name": "Nit Coffee",
+      "address": "Jl. Meruya Ilir Raya No.50, RT.6/RW.5, Meruya Utara, RT.6/RW.5, Kota, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11630, Indonesia",
+      "lat": -6.196621599999999,
+      "lon": 106.7562768,
+      "rating": 4.900000095367432,
+      "review_count": 192,
+      "review_count_text": "192 ulasan",
+      "phone": "+62 822-1316-1402",
+      "website": null,
+      "category": "Kedai Kopi",
+      "place_id": "ChIJMdDiU2b3aS4Rng7GP1rxVwg",
+      "hours": {
+        "status": "Buka · Tutup pukul 20.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–20.00"
             ]
           }
         ]
@@ -724,8 +789,8 @@
       "lat": -6.199293,
       "lon": 106.7273217,
       "rating": 4.800000190734863,
-      "review_count": 3153,
-      "review_count_text": "3.153 ulasan",
+      "review_count": 3154,
+      "review_count_text": "3.154 ulasan",
       "phone": "+62 812-9263-2172",
       "website": null,
       "category": "Kedai Kopi",
@@ -733,12 +798,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -771,6 +830,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–21.00"
             ]
@@ -799,12 +864,6 @@
         "status": "Buka · Tutup pukul 19.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "08.00–19.00"
@@ -838,6 +897,207 @@
             "day": "Sabtu",
             "times": [
               "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–19.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f70ca643eaed:0x88f901d136eafd82",
+    "name": "BeaBeo Cafe & Resto",
+    "matched": true,
+    "details": {
+      "name": "BeaBeo Cafe & Resto",
+      "address": "Komplek Daan Mogot Prima Blok A2.1, Jl. Daan Mogot No.Km.12,8, RT.2/RW.1, Rw. Buaya, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11740, Indonesia",
+      "lat": -6.156045799999999,
+      "lon": 106.7385181,
+      "rating": 4.900000095367432,
+      "review_count": 143,
+      "review_count_text": "143 ulasan",
+      "phone": "+62 815-9991-207",
+      "website": null,
+      "category": "Kafe",
+      "place_id": "ChIJ7epDpgz3aS4Rgv3qNtEB-Yg",
+      "hours": {
+        "status": "Buka · Tutup pukul 20.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "Tutup"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f9eacdc31e0d:0x9ad6952e7b211c17",
+    "name": "Cafe Six Seven 67",
+    "matched": true,
+    "details": {
+      "name": "Cafe Six Seven 67",
+      "address": "Apotik Yobel, Jl. Kosambi Selatan Raya blok aext 1 No.88 Lantai 2 (Sbrg, RT.11/RW.13, Duri Kosambi, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11750, Indonesia",
+      "lat": -6.1739774,
+      "lon": 106.7129538,
+      "rating": 5,
+      "review_count": 32,
+      "review_count_text": "32 ulasan",
+      "phone": "+62 878-9475-6069",
+      "website": null,
+      "category": "Kafe",
+      "place_id": "ChIJDR7Dzer5aS4RFxwhey6V1po",
+      "hours": {
+        "status": "Buka · Tutup pukul 20.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "09.00–20.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f75cfb79f431:0x352c6c153b383e9d",
+    "name": "Blink Cafe & Eatery",
+    "matched": true,
+    "details": {
+      "name": "Blink Cafe & Eatery",
+      "address": "Komplex Perkantoran Taman Meruya, Jl. Batu Mulia No.12 AB Blk M, RT.6/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
+      "lat": -6.1921038,
+      "lon": 106.7398575,
+      "rating": 4.800000190734863,
+      "review_count": 100,
+      "review_count_text": "100 ulasan",
+      "phone": "+62 821-7014-7880",
+      "website": "http://www.instagram.com/blinkcafe.meruya/%20%7C%20https://www.tiktok.com/@blink.meruya",
+      "category": "Kafe",
+      "place_id": "ChIJMfR5-1z3aS4RnT44OxVsLDU",
+      "hours": {
+        "status": "Buka · Tutup pukul 20.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "Tutup"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "09.00–18.00"
             ]
           }
         ]
@@ -854,8 +1114,8 @@
       "lat": -6.2011427,
       "lon": 106.7556332,
       "rating": 4.800000190734863,
-      "review_count": 435,
-      "review_count_text": "435 ulasan",
+      "review_count": 436,
+      "review_count_text": "436 ulasan",
       "phone": null,
       "website": "https://linktr.ee/Sicara",
       "category": "Kedai Kopi",
@@ -863,12 +1123,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 00.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "09.00–00.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -901,6 +1155,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "09.00–00.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "09.00–00.00"
             ]
@@ -929,12 +1189,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "09.00–23.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "09.00–23.00"
@@ -966,6 +1220,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "09.00–23.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "09.00–23.00"
             ]
@@ -994,12 +1254,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–21.00"
@@ -1031,6 +1285,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–21.00"
             ]
@@ -1059,12 +1319,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–22.00"
@@ -1096,6 +1350,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–22.00"
             ]
@@ -1124,12 +1384,6 @@
         "status": "Buka · Tutup pukul 22.30",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "10.00–22.30"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "10.00–22.30"
@@ -1161,6 +1415,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "10.00–22.30"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "10.00–22.30"
             ]
@@ -1179,8 +1439,8 @@
       "lat": -6.208324999999999,
       "lon": 106.7589019,
       "rating": 4.900000095367432,
-      "review_count": 294,
-      "review_count_text": "294 ulasan",
+      "review_count": 296,
+      "review_count_text": "296 ulasan",
       "phone": "+62 812-8624-2474",
       "website": "https://instagram.com/ksatria.kopi?igshid=w7ki8zviwlp5",
       "category": "Kedai Kopi",
@@ -1188,12 +1448,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 00.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "08.00–00.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -1226,6 +1480,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "08.00–00.00"
             ]
@@ -1254,12 +1514,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "12.00–23.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "12.00–23.00"
@@ -1293,6 +1547,77 @@
             "day": "Sabtu",
             "times": [
               "12.00–23.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "12.00–23.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f7c6310f00af:0x316364defbbe7b49",
+    "name": "Sesame Coffee",
+    "matched": true,
+    "details": {
+      "name": "Sesame Coffee",
+      "address": "Rukan Puri Niaga 2, Rukan Grand Puri Niaga, Jl. Puri Kencana Ext II, RT.5/RW.2, South Kembangan, Kembangan, West Jakarta City, Jakarta 11610, Indonesia",
+      "lat": -6.1905553,
+      "lon": 106.7458,
+      "rating": 4.800000190734863,
+      "review_count": 112,
+      "review_count_text": "112 ulasan",
+      "phone": "+62 817-142-496",
+      "website": "https://www.instagram.com/sesamecoffee.id/?locale=(URL%3AKTT.bet)%F0%9F%8E%81Sweet%2BDream%2BBonanza%2Bofficial%2Bentertainment%2Bwebsite.wrxy&hl=fr",
+      "category": "Kedai Kopi",
+      "place_id": "ChIJrwAPMcb3aS4RSXu--95kYzE",
+      "hours": {
+        "status": "Buka · Tutup pukul 20.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "Tutup"
             ]
           }
         ]
@@ -1319,12 +1644,6 @@
         "status": "Tutup · Buka pukul 16.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "16.00–23.30"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "16.00–23.30"
@@ -1356,6 +1675,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "16.00–23.30"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "16.00–23.30"
             ]
@@ -1384,12 +1709,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–21.00"
@@ -1424,70 +1743,11 @@
             "times": [
               "07.00–21.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7001469e729:0xa78a68bd05330808",
-    "name": "Brewedition",
-    "matched": true,
-    "details": {
-      "name": "Brewedition",
-      "address": "Rukan Grand Puri Niaga, Jl. Kencana Utama I, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1904783,
-      "lon": 106.749019,
-      "rating": 4.800000190734863,
-      "review_count": 295,
-      "review_count_text": "295 ulasan",
-      "phone": null,
-      "website": null,
-      "category": "Kedai Kopi",
-      "place_id": "ChIJKedpFAD3aS4RCAgzBb1oiqc",
-      "hours": {
-        "status": "Buka · Tutup pukul 18.30",
-        "week": [
+          },
           {
             "day": "Minggu",
             "times": [
-              "08.00–18.30"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "08.00–18.30"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "08.00–18.30"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "08.00–18.30"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–18.30"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "08.00–18.30"
+              "07.00–21.00"
             ]
           }
         ]
@@ -1514,12 +1774,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "08.30–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.30–21.00"
@@ -1554,6 +1808,12 @@
             "times": [
               "07.30–21.00"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.30–21.00"
+            ]
           }
         ]
       }
@@ -1562,9 +1822,132 @@
   {
     "feature_id": "0x2e69f7dac156d967:0xe362cbe3f21f3b6d",
     "name": "+62 Coffee Office & Learning Center",
-    "matched": false,
-    "details": null,
-    "found_feature_id": "0x2e69f71515976e2f:0x858df28f2a6e7a2f"
+    "matched": true,
+    "details": {
+      "name": "+62 Coffee Office & Learning Center",
+      "address": "Puri Orchard Complex, Jl. Adi Cipta Raya Jl. Outer Ring Road No.Kav. 8 Kav 8, RT.11/RW.3, Rw. Buaya, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11740, Indonesia",
+      "lat": -6.1652279,
+      "lon": 106.7299728,
+      "rating": 4.800000190734863,
+      "review_count": 53,
+      "review_count_text": "53 ulasan",
+      "phone": "+62 878-0006-6262",
+      "website": "https://plusenamdua.id/",
+      "category": "Kedai Kopi",
+      "place_id": "ChIJZ9lWwdr3aS4RbTsf8uPLYuM",
+      "hours": {
+        "status": "Buka · Tutup pukul 00.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–00.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f713b4925c4f:0x9c70fb401de134f7",
+    "name": "Say Something Coffee Roaster",
+    "matched": true,
+    "details": {
+      "name": "Say Something Coffee Roaster",
+      "address": "Ruko Grand Aries Niaga, Blok G1 No. 2-O, RT.12/RW.3, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
+      "lat": -6.191684599999999,
+      "lon": 106.7512509,
+      "rating": 4.5,
+      "review_count": 680,
+      "review_count_text": "680 ulasan",
+      "phone": "+62 811-1686-004",
+      "website": null,
+      "category": "Tempat penyangraian kopi",
+      "place_id": "ChIJT1yStBP3aS4R9zThHUD7cJw",
+      "hours": {
+        "status": "Buka · Tutup pukul 18.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "09.00–18.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "Tutup"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "feature_id": "0x2e69f752f29dd9c9:0x1a5e69609c5489d0",
@@ -1583,14 +1966,8 @@
       "category": "Kedai Kopi",
       "place_id": "ChIJydmd8lL3aS4R0IlUnGBpXho",
       "hours": {
-        "status": "Buka · Tutup pukul 19.00",
+        "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -1623,6 +2000,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–19.00"
             ]
@@ -1651,12 +2034,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "11.00–23.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "10.00–23.00"
@@ -1690,6 +2067,77 @@
             "day": "Sabtu",
             "times": [
               "10.00–23.30"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "11.00–23.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f186dc8c6a3d:0x95b5830192bbb5ac",
+    "name": "KATARA Coffee & Eatery",
+    "matched": true,
+    "details": {
+      "name": "KATARA Coffee & Eatery",
+      "address": "Jl. Joglo Raya No.11, RT.7/RW.2, Joglo, Kec. Kembangan, Jakarta, Daerah Khusus Ibukota Jakarta 11640, Indonesia",
+      "lat": -6.2190571,
+      "lon": 106.7271857,
+      "rating": 5,
+      "review_count": 65,
+      "review_count_text": "65 ulasan",
+      "phone": null,
+      "website": null,
+      "category": "Kedai Kopi",
+      "place_id": "ChIJPWqM3IbxaS4RrLW7kgGDtZU",
+      "hours": {
+        "status": "Tutup · Buka Sel pukul 07.30",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "Tutup"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "07.30–21.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "07.30–21.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "07.30–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.30–21.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "07.30–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.30–21.00"
             ]
           }
         ]
@@ -1716,12 +2164,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "10.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "10.00–22.00"
@@ -1753,6 +2195,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "10.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "10.00–22.00"
             ]
@@ -1771,21 +2219,15 @@
       "lat": -6.1707871,
       "lon": 106.746101,
       "rating": 4.699999809265137,
-      "review_count": 170,
-      "review_count_text": "170 ulasan",
+      "review_count": 171,
+      "review_count_text": "171 ulasan",
       "phone": "+62 21 5812150",
       "website": "http://www.instagram.com/eowa.coffee",
       "category": "Kafe",
       "place_id": "ChIJq3dvbpj3aS4RFxNZD6DI_MM",
       "hours": {
-        "status": "Buka · Tutup pukul 18.00",
+        "status": "Buka · Tutup pukul 19.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–18.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -1818,6 +2260,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–18.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–18.00"
             ]
@@ -1846,12 +2294,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "08.00–22.00"
@@ -1886,10 +2328,23 @@
             "times": [
               "07.00–22.00"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–22.00"
+            ]
           }
         ]
       }
     }
+  },
+  {
+    "feature_id": "0x2e69f78454b1bdbf:0xde035e28684f307f",
+    "name": "Three Folks Ice Cream & Coffee - Puri Indah",
+    "matched": false,
+    "details": null,
+    "found_feature_id": null
   },
   {
     "feature_id": "0x2e69f781599d42ad:0xbf206b024e0e902b",
@@ -1911,12 +2366,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–21.00"
@@ -1951,17 +2400,16 @@
             "times": [
               "07.00–21.00"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–21.00"
+            ]
           }
         ]
       }
     }
-  },
-  {
-    "feature_id": "0x2e69f78454b1bdbf:0xde035e28684f307f",
-    "name": "Three Folks Ice Cream & Coffee - Puri Indah",
-    "matched": false,
-    "details": null,
-    "found_feature_id": "0x2e69f7bb0341f9cb:0x556ca9535ebaf2b2"
   },
   {
     "feature_id": "0x2e69f700716bd877:0x745ae8c896b039ad",
@@ -1973,8 +2421,8 @@
       "lat": -6.196313399999999,
       "lon": 106.7284981,
       "rating": 4.800000190734863,
-      "review_count": 416,
-      "review_count_text": "416 ulasan",
+      "review_count": 263,
+      "review_count_text": "263 ulasan",
       "phone": null,
       "website": null,
       "category": "Kafe",
@@ -1982,12 +2430,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -2023,6 +2465,12 @@
             "times": [
               "08.00–21.30"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–21.00"
+            ]
           }
         ]
       }
@@ -2047,12 +2495,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 01.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "09.00–01.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -2087,6 +2529,12 @@
             "day": "Sabtu",
             "times": [
               "09.00–02.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "09.00–01.00"
             ]
           }
         ]
@@ -2113,12 +2561,6 @@
         "status": "Buka · Tutup pukul 17.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–17.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–17.00"
@@ -2153,135 +2595,11 @@
             "times": [
               "07.00–17.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f70ca643eaed:0x88f901d136eafd82",
-    "name": "BeaBeo Cafe & Resto",
-    "matched": true,
-    "details": {
-      "name": "BeaBeo Cafe & Resto",
-      "address": "Komplek Daan Mogot Prima Blok A2.1, Jl. Daan Mogot No.Km.12,8, RT.2/RW.1, Rw. Buaya, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11740, Indonesia",
-      "lat": -6.156045799999999,
-      "lon": 106.7385181,
-      "rating": 4.900000095367432,
-      "review_count": 143,
-      "review_count_text": "143 ulasan",
-      "phone": "+62 815-9991-207",
-      "website": null,
-      "category": "Kafe",
-      "place_id": "ChIJ7epDpgz3aS4Rgv3qNtEB-Yg",
-      "hours": {
-        "status": "Tutup · Buka Sen pukul 08.00",
-        "week": [
+          },
           {
             "day": "Minggu",
             "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "08.00–20.00"
-            ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f9eacdc31e0d:0x9ad6952e7b211c17",
-    "name": "Cafe Six Seven 67",
-    "matched": true,
-    "details": {
-      "name": "Cafe Six Seven 67",
-      "address": "Apotik Yobel, Jl. Kosambi Selatan Raya blok aext 1 No.88 Lantai 2 (Sbrg, RT.11/RW.13, Duri Kosambi, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11750, Indonesia",
-      "lat": -6.1739774,
-      "lon": 106.7129538,
-      "rating": 5,
-      "review_count": 32,
-      "review_count_text": "32 ulasan",
-      "phone": "+62 878-9475-6069",
-      "website": null,
-      "category": "Kafe",
-      "place_id": "ChIJDR7Dzer5aS4RFxwhey6V1po",
-      "hours": {
-        "status": "Tutup · Buka Sen pukul 09.00",
-        "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "09.00–20.00"
+              "07.00–17.00"
             ]
           }
         ]
@@ -2308,12 +2626,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–22.00"
@@ -2348,70 +2660,11 @@
             "times": [
               "07.00–22.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f75cfb79f431:0x352c6c153b383e9d",
-    "name": "Blink Cafe & Eatery",
-    "matched": true,
-    "details": {
-      "name": "Blink Cafe & Eatery",
-      "address": "Komplex Perkantoran Taman Meruya, Jl. Batu Mulia No.12 AB Blk M, RT.6/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
-      "lat": -6.1921038,
-      "lon": 106.7398575,
-      "rating": 4.800000190734863,
-      "review_count": 100,
-      "review_count_text": "100 ulasan",
-      "phone": "+62 821-7014-7880",
-      "website": "http://www.instagram.com/blinkcafe.meruya/%20%7C%20https://www.tiktok.com/@blink.meruya",
-      "category": "Kafe",
-      "place_id": "ChIJMfR5-1z3aS4RnT44OxVsLDU",
-      "hours": {
-        "status": "Tutup · Buka Sen pukul 07.00",
-        "week": [
+          },
           {
             "day": "Minggu",
             "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "09.00–18.00"
+              "07.00–22.00"
             ]
           }
         ]
@@ -2457,12 +2710,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "08.00–23.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "08.00–23.00"
@@ -2494,6 +2741,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "08.00–23.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "08.00–23.00"
             ]
@@ -2522,12 +2775,6 @@
         "status": "Buka · Tutup pukul 18.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "10.00–18.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "10.00–18.00"
@@ -2562,6 +2809,77 @@
             "times": [
               "10.00–18.00"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "10.00–18.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f767aaf78387:0x542750392acff889",
+    "name": "Sinilagi - Food and Coffee",
+    "matched": true,
+    "details": {
+      "name": "Sinilagi - Food and Coffee",
+      "address": "Ruko Puri Kencana. Jalan Puri Kencana Blok K7/3U, Jl. Puri Kencana, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
+      "lat": -6.1905244,
+      "lon": 106.747612,
+      "rating": 4.599999904632568,
+      "review_count": 1165,
+      "review_count_text": "1.165 ulasan",
+      "phone": null,
+      "website": null,
+      "category": "Kafe",
+      "place_id": "ChIJh4P3qmf3aS4RifjPKjlQJ1Q",
+      "hours": {
+        "status": "Buka · Tutup pukul 22.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–22.00"
+            ]
           }
         ]
       }
@@ -2586,12 +2904,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "11.00–22.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -2627,6 +2939,12 @@
             "times": [
               "11.00–22.00"
             ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "11.00–22.00"
+            ]
           }
         ]
       }
@@ -2649,14 +2967,8 @@
       "category": "Kafe",
       "place_id": "ChIJu0wd5-3xaS4RMVnxImrOZVY",
       "hours": {
-        "status": "Tutup · Buka pukul 14.00",
+        "status": "Buka · Tutup pukul 22.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "14.00–00.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -2689,6 +3001,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "14.00–00.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "14.00–00.00"
             ]
@@ -2717,12 +3035,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "08.00–22.00"
@@ -2757,70 +3069,11 @@
             "times": [
               "08.00–22.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7c6310f00af:0x316364defbbe7b49",
-    "name": "Sesame Coffee",
-    "matched": true,
-    "details": {
-      "name": "Sesame Coffee",
-      "address": "Rukan Puri Niaga 2, Rukan Grand Puri Niaga, Jl. Puri Kencana Ext II, RT.5/RW.2, South Kembangan, Kembangan, West Jakarta City, Jakarta 11610, Indonesia",
-      "lat": -6.1905553,
-      "lon": 106.7458,
-      "rating": 4.800000190734863,
-      "review_count": 112,
-      "review_count_text": "112 ulasan",
-      "phone": "+62 817-142-496",
-      "website": "https://www.instagram.com/sesamecoffee.id/?locale=(URL%3AKTT.bet)%F0%9F%8E%81Sweet%2BDream%2BBonanza%2Bofficial%2Bentertainment%2Bwebsite.wrxy&hl=fr",
-      "category": "Kedai Kopi",
-      "place_id": "ChIJrwAPMcb3aS4RSXu--95kYzE",
-      "hours": {
-        "status": "Tutup · Buka Sen pukul 09.00",
-        "week": [
+          },
           {
             "day": "Minggu",
             "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "09.00–20.00"
+              "08.00–22.00"
             ]
           }
         ]
@@ -2844,14 +3097,8 @@
       "category": "Kedai Kopi",
       "place_id": "ChIJH7OrTLj3aS4RrcjN26j5P2M",
       "hours": {
-        "status": "Buka · Tutup pukul 17.00",
+        "status": "Buka · Tutup pukul 20.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "09.00–17.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -2884,6 +3131,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "09.00–17.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "09.00–17.00"
             ]
@@ -2912,12 +3165,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "12.00–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "12.00–21.00"
@@ -2949,6 +3196,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "12.00–21.00"
             ]
@@ -2977,12 +3230,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "11.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "11.00–22.00"
@@ -3014,6 +3261,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "11.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "11.00–22.00"
             ]
@@ -3042,12 +3295,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–22.00"
@@ -3079,6 +3326,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–22.00"
             ]
@@ -3107,12 +3360,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "09.00–21.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "09.00–21.00"
@@ -3144,6 +3391,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "09.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "09.00–21.00"
             ]
@@ -3162,8 +3415,8 @@
       "lat": -6.1907448,
       "lon": 106.7452392,
       "rating": 4.800000190734863,
-      "review_count": 182,
-      "review_count_text": "182 ulasan",
+      "review_count": 183,
+      "review_count_text": "183 ulasan",
       "phone": "+62 823-2125-2552",
       "website": "https://linktr.ee/seteduhkopi",
       "category": "Kafe",
@@ -3171,12 +3424,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 18.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–18.00"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -3209,6 +3456,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "07.00–18.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "07.00–18.00"
             ]
@@ -3237,12 +3490,6 @@
         "status": "Buka · Tutup pukul 21.30",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "10.00–21.30"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "10.00–21.30"
@@ -3274,6 +3521,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "10.00–21.30"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "10.00–21.30"
             ]
@@ -3299,14 +3552,8 @@
       "category": "Kedai Kopi",
       "place_id": "ChIJ7bCJIKX3aS4Rjjo1QzlKcW8",
       "hours": {
-        "status": "Tutup · Buka Sen pukul 14.00",
+        "status": "Buka · Tutup pukul 23.00",
         "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "Tutup"
-            ]
-          },
           {
             "day": "Senin",
             "times": [
@@ -3341,6 +3588,77 @@
             "day": "Sabtu",
             "times": [
               "14.00–23.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "Tutup"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f7001469e729:0xa78a68bd05330808",
+    "name": "Brewedition",
+    "matched": true,
+    "details": {
+      "name": "Brewedition",
+      "address": "Rukan Grand Puri Niaga, Jl. Kencana Utama I, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
+      "lat": -6.1904783,
+      "lon": 106.749019,
+      "rating": 4.800000190734863,
+      "review_count": 295,
+      "review_count_text": "295 ulasan",
+      "phone": null,
+      "website": null,
+      "category": "Kedai Kopi",
+      "place_id": "ChIJKedpFAD3aS4RCAgzBb1oiqc",
+      "hours": {
+        "status": "Tutup · Buka Sel pukul 08.00",
+        "week": [
+          {
+            "day": "Senin",
+            "times": [
+              "Tutup"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "08.00–18.30"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "08.00–18.30"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "08.00–18.30"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–18.30"
+            ]
+          },
+          {
+            "day": "Sabtu",
+            "times": [
+              "08.00–18.30"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–18.30"
             ]
           }
         ]
@@ -3367,12 +3685,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "10.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "10.00–22.00"
@@ -3404,6 +3716,12 @@
           },
           {
             "day": "Sabtu",
+            "times": [
+              "10.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
             "times": [
               "10.00–22.00"
             ]
@@ -3422,8 +3740,8 @@
       "lat": -6.186917999999999,
       "lon": 106.7337541,
       "rating": 4.900000095367432,
-      "review_count": 22,
-      "review_count_text": "22 ulasan",
+      "review_count": 23,
+      "review_count_text": "23 ulasan",
       "phone": "+62 818-0509-8707",
       "website": "https://www.again.global/",
       "category": "Kedai Kopi",
@@ -3432,12 +3750,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Minggu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Senin",
             "times": [
               "07.00–22.00"
@@ -3472,219 +3784,11 @@
             "times": [
               "07.00–22.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f77494cdcd99:0x714317938e35d880",
-    "name": "Candu Coffee",
-    "matched": true,
-    "details": {
-      "name": "Candu Coffee",
-      "address": "4, Jl. Pesanggrahan No.54, RT.4/RW.6, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1858495,
-      "lon": 106.7549638,
-      "rating": 4.599999904632568,
-      "review_count": 99,
-      "review_count_text": "99 ulasan",
-      "phone": "+62 877-8159-4952",
-      "website": "https://www.instagram.com/candu.coffee.id/",
-      "category": "Kedai Kopi",
-      "place_id": "ChIJmc3NlHT3aS4RgNg1jpMXQ3E",
-      "hours": {
-        "status": "Tutup · Buka pukul 17.00",
-        "week": [
+          },
           {
             "day": "Minggu",
             "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "17.00–00.00"
-            ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7a7c3161d4f:0xf5a2edab39b2482b",
-    "name": "Reverend Gallery & Cafe",
-    "matched": true,
-    "details": {
-      "name": "Reverend Gallery & Cafe",
-      "address": "Kencana Utama III M8 No.32 D, RT.3/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1901221,
-      "lon": 106.7519456,
-      "rating": 4.599999904632568,
-      "review_count": 104,
-      "review_count_text": "104 ulasan",
-      "phone": "+62 878-9042-6157",
-      "website": "https://www.instagram.com/reverendgallery?vrfl=b2ZlY3R5Y21xbmp4",
-      "category": "Kafe",
-      "place_id": "ChIJTx0Ww6f3aS4RK0iyOavtovU",
-      "hours": {
-        "status": "Buka · Tutup pukul 15.00",
-        "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "08.00–15.00"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "08.00–17.00"
-            ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7005c2081db:0x901e1ee1712e919d",
-    "name": "elocc coffee",
-    "matched": true,
-    "details": {
-      "name": "elocc coffee",
-      "address": "RQ62+WXR, RT.5/RW.6, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1876444,
-      "lon": 106.7523949,
-      "rating": 4.900000095367432,
-      "review_count": 14,
-      "review_count_text": "14 ulasan",
-      "phone": "+62 813-1837-550",
-      "website": "https://www.instagram.com/elocc.id/",
-      "category": "Kedai Kopi",
-      "place_id": "ChIJ24EgXAD3aS4RnZEuceEeHpA",
-      "hours": null
-    }
-  },
-  {
-    "feature_id": "0x2e69f728e0bd2c01:0x8333ab1a4415caf8",
-    "name": "Kopi Kecintaan",
-    "matched": true,
-    "details": {
-      "name": "Kopi Kecintaan",
-      "address": "Apartemen Puri Park View Jl. Pesanggrahan Blok CB Lantai 1 no.5, RT.9/RW.5 Meruya Utara, Kec. Kembangan, RT.10/RW.5, Meruya Utara, Bara, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
-      "lat": -6.19208,
-      "lon": 106.7563062,
-      "rating": 5,
-      "review_count": 29,
-      "review_count_text": "29 ulasan",
-      "phone": "+62 818-330-023",
-      "website": null,
-      "category": "Kedai Kopi",
-      "place_id": "ChIJASy94Cj3aS4R-MoVRBqrM4M",
-      "hours": {
-        "status": "Buka · Tutup pukul 20.00",
-        "week": [
-          {
-            "day": "Minggu",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
               "07.00–22.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "07.00–20.00"
             ]
           }
         ]

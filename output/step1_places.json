@@ -1,5 +1,20 @@
 [
   {
+    "feature_id": "0x2e69f738e9ced1b7:0x58489487a0b2db46",
+    "place_id": "ChIJt9HO6Tj3aS4RRtuyoIeUSFg",
+    "name": "First Crack Coffee at Auto2000 Puri Kembangan",
+    "address": "Jl. Outer Ring Road Kembangan Raya No.40, RT.5/RW.1, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
+    "lat": -6.1815422,
+    "lon": 106.7298861,
+    "rating": 5,
+    "review_count": 499,
+    "categories": [
+      "Kafe"
+    ],
+    "phone": "0811-1977-4521",
+    "website": null
+  },
+  {
     "feature_id": "0x2e6a1d501e6eee03:0xabb61dc6dccbf10c",
     "place_id": "ChIJA-5uHlAdai4RDPHL3MYdtqs",
     "name": "Nagadi Coffee Lab",
@@ -15,36 +30,6 @@
     "website": "https://www.instagram.com/nagadicoffeeid?igsh=Z3NzMHpobXg4aWh3,%20Jakarta%20Barat%2011610"
   },
   {
-    "feature_id": "0x2e69f7003b1d9645:0xf4dbea9847ed7184",
-    "place_id": "ChIJRZYdOwD3aS4RhHHtR5jq2_Q",
-    "name": "Hanny Cafe & Resto",
-    "address": "Jl. Akasia blok 24 no. 20, RT.8/RW.10, North Meruya, Kembangan, West Jakarta City, Jakarta 11620",
-    "lat": -6.1971966,
-    "lon": 106.72464959999999,
-    "rating": 4.9,
-    "review_count": 269,
-    "categories": [
-      "Kedai Kopi"
-    ],
-    "phone": "0877-5794-3692",
-    "website": null
-  },
-  {
-    "feature_id": "0x2e69f738e9ced1b7:0x58489487a0b2db46",
-    "place_id": "ChIJt9HO6Tj3aS4RRtuyoIeUSFg",
-    "name": "First Crack Coffee at Auto2000 Puri Kembangan",
-    "address": "Jl. Outer Ring Road Kembangan Raya No.40, RT.5/RW.1, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.1815422,
-    "lon": 106.7298861,
-    "rating": 5,
-    "review_count": 497,
-    "categories": [
-      "Kafe"
-    ],
-    "phone": "0811-1977-4521",
-    "website": null
-  },
-  {
     "feature_id": "0x2e69f74ebe53ecb3:0xa8871a08304d96a5",
     "place_id": "ChIJs-xTvk73aS4RpZZNMAgah6g",
     "name": "Titik Koma",
@@ -52,7 +37,7 @@
     "lat": -6.1876826,
     "lon": 106.7357487,
     "rating": 4.8,
-    "review_count": 172,
+    "review_count": 173,
     "categories": [
       "Kedai Kopi"
     ],
@@ -67,12 +52,27 @@
     "lat": -6.1938106,
     "lon": 106.7422862,
     "rating": 4.7,
-    "review_count": 1082,
+    "review_count": 1083,
     "categories": [
       "Kedai Kopi"
     ],
     "phone": "(021) 58903569",
     "website": "https://www.instagram.com/upstairscoffee.id/"
+  },
+  {
+    "feature_id": "0x2e69f700481cbd23:0xe8d7f7f0bf6fef29",
+    "place_id": "ChIJI70cSAD3aS4RKe9vv_D31-g",
+    "name": "Maison Origin",
+    "address": "Jl. Kembangan Raya No.79-81, RT.2/RW.2, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
+    "lat": -6.1829655,
+    "lon": 106.7398595,
+    "rating": 4.7,
+    "review_count": 48,
+    "categories": [
+      "Kedai Kopi"
+    ],
+    "phone": "0858-9118-9982",
+    "website": "https://www.instagram.com/maisonorigincafe?igsh=a2c4YjVudms4bndt"
   },
   {
     "feature_id": "0x2e69f7e79d826bc3:0xa0aa9af8fc912145",
@@ -90,19 +90,19 @@
     "website": "https://linktr.ee/korpacafe"
   },
   {
-    "feature_id": "0x2e69f700481cbd23:0xe8d7f7f0bf6fef29",
-    "place_id": "ChIJI70cSAD3aS4RKe9vv_D31-g",
-    "name": "Maison Origin",
-    "address": "Jl. Kembangan Raya No.79-81, RT.2/RW.2, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.1829655,
-    "lon": 106.7398595,
-    "rating": 4.7,
-    "review_count": 47,
+    "feature_id": "0x2e69f7003b1d9645:0xf4dbea9847ed7184",
+    "place_id": "ChIJRZYdOwD3aS4RhHHtR5jq2_Q",
+    "name": "Hanny Cafe & Resto",
+    "address": "Jl. Akasia blok 24 no. 20, RT.8/RW.10, North Meruya, Kembangan, West Jakarta City, Jakarta 11620",
+    "lat": -6.1971966,
+    "lon": 106.72464959999999,
+    "rating": 4.9,
+    "review_count": 269,
     "categories": [
       "Kedai Kopi"
     ],
-    "phone": "0858-9118-9982",
-    "website": "https://www.instagram.com/maisonorigincafe?igsh=a2c4YjVudms4bndt"
+    "phone": "0877-5794-3692",
+    "website": null
   },
   {
     "feature_id": "0x2e69f79472c6871b:0x494c4462b3d8261",
@@ -127,7 +127,7 @@
     "lat": -6.197853599999999,
     "lon": 106.7288284,
     "rating": 4.7,
-    "review_count": 1149,
+    "review_count": 1151,
     "categories": [
       "Kafe"
     ],
@@ -135,18 +135,18 @@
     "website": null
   },
   {
-    "feature_id": "0x2e69f186dc8c6a3d:0x95b5830192bbb5ac",
-    "place_id": "ChIJPWqM3IbxaS4RrLW7kgGDtZU",
-    "name": "KATARA Coffee & Eatery",
-    "address": "Jl. Joglo Raya No.11, RT.7/RW.2, Joglo, Kec. Kembangan, Jakarta, Daerah Khusus Ibukota Jakarta 11640",
-    "lat": -6.2190571,
-    "lon": 106.72718569999999,
-    "rating": 5,
-    "review_count": 65,
+    "feature_id": "0x2e69f70032969cf7:0x50372c3292051bf6",
+    "place_id": "ChIJ95yWMgD3aS4R9hsFkjIsN1A",
+    "name": "Di.Antara Coffee & Eatery",
+    "address": "Jl. Meruya Utara No.98, RT.2/RW.11, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
+    "lat": -6.1922676,
+    "lon": 106.72651119999999,
+    "rating": 4.9,
+    "review_count": 58,
     "categories": [
-      "Kedai Kopi"
+      "Restoran"
     ],
-    "phone": null,
+    "phone": "0853-9898-8472",
     "website": null
   },
   {
@@ -157,11 +157,26 @@
     "lat": -6.1813889,
     "lon": 106.742114,
     "rating": 4.7,
-    "review_count": 479,
+    "review_count": 480,
     "categories": [
       "Kafe"
     ],
     "phone": "0812-1000-9258",
+    "website": null
+  },
+  {
+    "feature_id": "0x2e69f76653e2d031:0x857f15a3fc60e9e",
+    "place_id": "ChIJMdDiU2b3aS4Rng7GP1rxVwg",
+    "name": "Nit Coffee",
+    "address": "Jl. Meruya Ilir Raya No.50, RT.6/RW.5, Meruya Utara, RT.6/RW.5, Kota, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11630",
+    "lat": -6.196621599999999,
+    "lon": 106.7562768,
+    "rating": 4.9,
+    "review_count": 192,
+    "categories": [
+      "Kedai Kopi"
+    ],
+    "phone": "0822-1316-1402",
     "website": null
   },
   {
@@ -172,7 +187,7 @@
     "lat": -6.199293,
     "lon": 106.72732169999999,
     "rating": 4.8,
-    "review_count": 3153,
+    "review_count": 3154,
     "categories": [
       "Kedai Kopi"
     ],
@@ -195,6 +210,53 @@
     "website": null
   },
   {
+    "feature_id": "0x2e69f70ca643eaed:0x88f901d136eafd82",
+    "place_id": "ChIJ7epDpgz3aS4Rgv3qNtEB-Yg",
+    "name": "BeaBeo Cafe & Resto",
+    "address": "Komplek Daan Mogot Prima Blok A2.1, Jl. Daan Mogot No.Km.12,8, RT.2/RW.1, Rw. Buaya, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11740",
+    "lat": -6.156045799999999,
+    "lon": 106.7385181,
+    "rating": 4.9,
+    "review_count": 143,
+    "categories": [
+      "Kafe"
+    ],
+    "phone": "0815-9991-207",
+    "website": null
+  },
+  {
+    "feature_id": "0x2e69f9eacdc31e0d:0x9ad6952e7b211c17",
+    "place_id": "ChIJDR7Dzer5aS4RFxwhey6V1po",
+    "name": "Cafe Six Seven 67",
+    "address": "Apotik Yobel, Jl. Kosambi Selatan Raya blok aext 1 No.88 Lantai 2 (Sbrg, RT.11/RW.13, Duri Kosambi, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11750",
+    "lat": -6.1739774,
+    "lon": 106.7129538,
+    "rating": 5,
+    "review_count": 32,
+    "categories": [
+      "Kafe"
+    ],
+    "phone": "0878-9475-6069",
+    "website": null
+  },
+  {
+    "feature_id": "0x2e69f75cfb79f431:0x352c6c153b383e9d",
+    "place_id": "ChIJMfR5-1z3aS4RnT44OxVsLDU",
+    "name": "Blink Cafe & Eatery",
+    "address": "Komplex Perkantoran Taman Meruya, Jl. Batu Mulia No.12 AB Blk M, RT.6/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
+    "lat": -6.1921038,
+    "lon": 106.7398575,
+    "rating": 4.8,
+    "review_count": 100,
+    "categories": [
+      "Kafe",
+      "Kedai Sarapan",
+      "Restoran"
+    ],
+    "phone": "0821-7014-7880",
+    "website": "http://www.instagram.com/blinkcafe.meruya/%20%7C%20https://www.tiktok.com/@blink.meruya"
+  },
+  {
     "feature_id": "0x2e69f71a0f7ec8b3:0x2b166ea921828d6",
     "place_id": "ChIJs8h-Dxr3aS4R1igYkupmsQI",
     "name": "Sicara Coffee and Tea",
@@ -202,7 +264,7 @@
     "lat": -6.2011427,
     "lon": 106.75563319999999,
     "rating": 4.8,
-    "review_count": 435,
+    "review_count": 436,
     "categories": [
       "Kedai Kopi"
     ],
@@ -280,7 +342,7 @@
     "lat": -6.208324999999999,
     "lon": 106.7589019,
     "rating": 4.9,
-    "review_count": 294,
+    "review_count": 296,
     "categories": [
       "Kedai Kopi"
     ],
@@ -301,6 +363,23 @@
     ],
     "phone": "0812-1949-0205",
     "website": null
+  },
+  {
+    "feature_id": "0x2e69f7c6310f00af:0x316364defbbe7b49",
+    "place_id": "ChIJrwAPMcb3aS4RSXu--95kYzE",
+    "name": "Sesame Coffee",
+    "address": "Rukan Puri Niaga 2, Rukan Grand Puri Niaga, Jl. Puri Kencana Ext II, RT.5/RW.2, South Kembangan, Kembangan, West Jakarta City, Jakarta 11610",
+    "lat": -6.1905553,
+    "lon": 106.74579999999999,
+    "rating": 4.8,
+    "review_count": 112,
+    "categories": [
+      "Kedai Kopi",
+      "Kafe",
+      "Toko Kue Kering"
+    ],
+    "phone": "0817-142-496",
+    "website": "https://www.instagram.com/sesamecoffee.id/?locale=(URL%3AKTT.bet)%F0%9F%8E%81Sweet%2BDream%2BBonanza%2Bofficial%2Bentertainment%2Bwebsite.wrxy&hl=fr"
   },
   {
     "feature_id": "0x2e69f7ca0456c639:0x73a53033eaaab324",
@@ -335,21 +414,6 @@
     "website": null
   },
   {
-    "feature_id": "0x2e69f7001469e729:0xa78a68bd05330808",
-    "place_id": "ChIJKedpFAD3aS4RCAgzBb1oiqc",
-    "name": "Brewedition",
-    "address": "Rukan Grand Puri Niaga, Jl. Kencana Utama I, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.1904783,
-    "lon": 106.74901899999999,
-    "rating": 4.8,
-    "review_count": 295,
-    "categories": [
-      "Kedai Kopi"
-    ],
-    "phone": null,
-    "website": null
-  },
-  {
     "feature_id": "0x2e69f771de11927d:0x5e07a5e433408ad1",
     "place_id": "ChIJfZIR3nH3aS4R0YpAM-SlB14",
     "name": "KAWA Eatery",
@@ -379,6 +443,21 @@
     ],
     "phone": "0878-0006-6262",
     "website": "https://plusenamdua.id/"
+  },
+  {
+    "feature_id": "0x2e69f713b4925c4f:0x9c70fb401de134f7",
+    "place_id": "ChIJT1yStBP3aS4R9zThHUD7cJw",
+    "name": "Say Something Coffee Roaster",
+    "address": "Ruko Grand Aries Niaga, Blok G1 No. 2-O, RT.12/RW.3, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
+    "lat": -6.191684599999999,
+    "lon": 106.75125089999999,
+    "rating": 4.5,
+    "review_count": 680,
+    "categories": [
+      "Tempat penyangraian kopi"
+    ],
+    "phone": "0811-1686-004",
+    "website": null
   },
   {
     "feature_id": "0x2e69f752f29dd9c9:0x1a5e69609c5489d0",
@@ -411,6 +490,21 @@
     "website": null
   },
   {
+    "feature_id": "0x2e69f186dc8c6a3d:0x95b5830192bbb5ac",
+    "place_id": "ChIJPWqM3IbxaS4RrLW7kgGDtZU",
+    "name": "KATARA Coffee & Eatery",
+    "address": "Jl. Joglo Raya No.11, RT.7/RW.2, Joglo, Kec. Kembangan, Jakarta, Daerah Khusus Ibukota Jakarta 11640",
+    "lat": -6.2190571,
+    "lon": 106.72718569999999,
+    "rating": 5,
+    "review_count": 65,
+    "categories": [
+      "Kedai Kopi"
+    ],
+    "phone": null,
+    "website": null
+  },
+  {
     "feature_id": "0x2e69f70a736d30bb:0x2ac32a2735f506b4",
     "place_id": "ChIJuzBtcwr3aS4RtAb1NScqwyo",
     "name": "Teras Koempoel",
@@ -433,7 +527,7 @@
     "lat": -6.1707871,
     "lon": 106.746101,
     "rating": 4.7,
-    "review_count": 170,
+    "review_count": 171,
     "categories": [
       "Kafe"
     ],
@@ -460,21 +554,6 @@
     "website": "https://business.truechefandbaker.com/"
   },
   {
-    "feature_id": "0x2e69f781599d42ad:0xbf206b024e0e902b",
-    "place_id": "ChIJrUKdWYH3aS4RK5AOTgJrIL8",
-    "name": "Eskopi Indonesia Puri Kembangan",
-    "address": "Jl. Kembangan Raya, RT.3/RW.9, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.180663099999999,
-    "lon": 106.7423304,
-    "rating": 4.8,
-    "review_count": 69,
-    "categories": [
-      "Kedai Kopi"
-    ],
-    "phone": null,
-    "website": null
-  },
-  {
     "feature_id": "0x2e69f78454b1bdbf:0xde035e28684f307f",
     "place_id": "ChIJv72xVIT3aS4RfzBPaCheA94",
     "name": "Three Folks Ice Cream & Coffee - Puri Indah",
@@ -494,6 +573,21 @@
     "website": "https://www.three-folks.com/"
   },
   {
+    "feature_id": "0x2e69f781599d42ad:0xbf206b024e0e902b",
+    "place_id": "ChIJrUKdWYH3aS4RK5AOTgJrIL8",
+    "name": "Eskopi Indonesia Puri Kembangan",
+    "address": "Jl. Kembangan Raya, RT.3/RW.9, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
+    "lat": -6.180663099999999,
+    "lon": 106.7423304,
+    "rating": 4.8,
+    "review_count": 69,
+    "categories": [
+      "Kedai Kopi"
+    ],
+    "phone": null,
+    "website": null
+  },
+  {
     "feature_id": "0x2e69f700716bd877:0x745ae8c896b039ad",
     "place_id": "ChIJd9hrcQD3aS4RrTmwlsjoWnQ",
     "name": "flöda cafe",
@@ -501,7 +595,7 @@
     "lat": -6.196313399999999,
     "lon": 106.7284981,
     "rating": 4.8,
-    "review_count": 416,
+    "review_count": 263,
     "categories": [
       "Kafe",
       "Kedai Kopi"
@@ -542,36 +636,6 @@
     "website": null
   },
   {
-    "feature_id": "0x2e69f70ca643eaed:0x88f901d136eafd82",
-    "place_id": "ChIJ7epDpgz3aS4Rgv3qNtEB-Yg",
-    "name": "BeaBeo Cafe & Resto",
-    "address": "Komplek Daan Mogot Prima Blok A2.1, Jl. Daan Mogot No.Km.12,8, RT.2/RW.1, Rw. Buaya, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11740",
-    "lat": -6.156045799999999,
-    "lon": 106.7385181,
-    "rating": 4.9,
-    "review_count": 143,
-    "categories": [
-      "Kafe"
-    ],
-    "phone": "0815-9991-207",
-    "website": null
-  },
-  {
-    "feature_id": "0x2e69f9eacdc31e0d:0x9ad6952e7b211c17",
-    "place_id": "ChIJDR7Dzer5aS4RFxwhey6V1po",
-    "name": "Cafe Six Seven 67",
-    "address": "Apotik Yobel, Jl. Kosambi Selatan Raya blok aext 1 No.88 Lantai 2 (Sbrg, RT.11/RW.13, Duri Kosambi, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11750",
-    "lat": -6.1739774,
-    "lon": 106.7129538,
-    "rating": 5,
-    "review_count": 32,
-    "categories": [
-      "Kafe"
-    ],
-    "phone": "0878-9475-6069",
-    "website": null
-  },
-  {
     "feature_id": "0x2e69f73d4c583f39:0x684e8342005ee0d4",
     "place_id": "ChIJOT9YTD33aS4R1OBeAEKDTmg",
     "name": "Koffea Meruya",
@@ -585,23 +649,6 @@
     ],
     "phone": null,
     "website": null
-  },
-  {
-    "feature_id": "0x2e69f75cfb79f431:0x352c6c153b383e9d",
-    "place_id": "ChIJMfR5-1z3aS4RnT44OxVsLDU",
-    "name": "Blink Cafe & Eatery",
-    "address": "Komplex Perkantoran Taman Meruya, Jl. Batu Mulia No.12 AB Blk M, RT.6/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
-    "lat": -6.1921038,
-    "lon": 106.7398575,
-    "rating": 4.8,
-    "review_count": 100,
-    "categories": [
-      "Kafe",
-      "Kedai Sarapan",
-      "Restoran"
-    ],
-    "phone": "0821-7014-7880",
-    "website": "http://www.instagram.com/blinkcafe.meruya/%20%7C%20https://www.tiktok.com/@blink.meruya"
   },
   {
     "feature_id": "0x2e69f71cfa2f91cb:0x61e0752d1ff5071f",
@@ -651,6 +698,21 @@
     "website": "http://www.three-folks.com/"
   },
   {
+    "feature_id": "0x2e69f767aaf78387:0x542750392acff889",
+    "place_id": "ChIJh4P3qmf3aS4RifjPKjlQJ1Q",
+    "name": "Sinilagi - Food and Coffee",
+    "address": "Ruko Puri Kencana. Jalan Puri Kencana Blok K7/3U, Jl. Puri Kencana, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
+    "lat": -6.1905244,
+    "lon": 106.74761199999999,
+    "rating": 4.6,
+    "review_count": 1165,
+    "categories": [
+      "Kafe"
+    ],
+    "phone": null,
+    "website": null
+  },
+  {
     "feature_id": "0x2e69f70011f4b557:0x809d11b7d377713c",
     "place_id": "ChIJV7X0EQD3aS4RPHF307cRnYA",
     "name": "Es Kopi Rimba Kembangan",
@@ -696,23 +758,6 @@
     ],
     "phone": "(021) 58902217",
     "website": "https://instagram.com/kopingebul.id"
-  },
-  {
-    "feature_id": "0x2e69f7c6310f00af:0x316364defbbe7b49",
-    "place_id": "ChIJrwAPMcb3aS4RSXu--95kYzE",
-    "name": "Sesame Coffee",
-    "address": "Rukan Puri Niaga 2, Rukan Grand Puri Niaga, Jl. Puri Kencana Ext II, RT.5/RW.2, South Kembangan, Kembangan, West Jakarta City, Jakarta 11610",
-    "lat": -6.1905553,
-    "lon": 106.74579999999999,
-    "rating": 4.8,
-    "review_count": 112,
-    "categories": [
-      "Kedai Kopi",
-      "Kafe",
-      "Toko Kue Kering"
-    ],
-    "phone": "0817-142-496",
-    "website": "https://www.instagram.com/sesamecoffee.id/?locale=(URL%3AKTT.bet)%F0%9F%8E%81Sweet%2BDream%2BBonanza%2Bofficial%2Bentertainment%2Bwebsite.wrxy&hl=fr"
   },
   {
     "feature_id": "0x2e69f7b84cabb31f:0x633ff9a8dbcdc8ad",
@@ -797,7 +842,7 @@
     "lat": -6.1907448,
     "lon": 106.7452392,
     "rating": 4.8,
-    "review_count": 182,
+    "review_count": 183,
     "categories": [
       "Kafe"
     ],
@@ -835,6 +880,21 @@
     "website": null
   },
   {
+    "feature_id": "0x2e69f7001469e729:0xa78a68bd05330808",
+    "place_id": "ChIJKedpFAD3aS4RCAgzBb1oiqc",
+    "name": "Brewedition",
+    "address": "Rukan Grand Puri Niaga, Jl. Kencana Utama I, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
+    "lat": -6.1904783,
+    "lon": 106.74901899999999,
+    "rating": 4.8,
+    "review_count": 295,
+    "categories": [
+      "Kedai Kopi"
+    ],
+    "phone": null,
+    "website": null
+  },
+  {
     "feature_id": "0x2e69f0b34ac7d4b7:0x64aa4dc42b7b050d",
     "place_id": "ChIJt9THSrPwaS4RDQV7K8RNqmQ",
     "name": "Terrain Coffee & Steak",
@@ -857,72 +917,11 @@
     "lat": -6.1869179999999995,
     "lon": 106.7337541,
     "rating": 4.9,
-    "review_count": 22,
+    "review_count": 23,
     "categories": [
       "Kedai Kopi"
     ],
     "phone": "0818-0509-8707",
     "website": "https://www.again.global/"
-  },
-  {
-    "feature_id": "0x2e69f77494cdcd99:0x714317938e35d880",
-    "place_id": "ChIJmc3NlHT3aS4RgNg1jpMXQ3E",
-    "name": "Candu Coffee",
-    "address": "4, Jl. Pesanggrahan No.54, RT.4/RW.6, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.1858495,
-    "lon": 106.7549638,
-    "rating": 4.6,
-    "review_count": 99,
-    "categories": [
-      "Kedai Kopi"
-    ],
-    "phone": "0877-8159-4952",
-    "website": "https://www.instagram.com/candu.coffee.id/"
-  },
-  {
-    "feature_id": "0x2e69f7a7c3161d4f:0xf5a2edab39b2482b",
-    "place_id": "ChIJTx0Ww6f3aS4RK0iyOavtovU",
-    "name": "Reverend Gallery & Cafe",
-    "address": "Kencana Utama III M8 No.32 D, RT.3/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.1901221,
-    "lon": 106.7519456,
-    "rating": 4.6,
-    "review_count": 104,
-    "categories": [
-      "Kafe",
-      "Kedai Kopi"
-    ],
-    "phone": "0878-9042-6157",
-    "website": "https://www.instagram.com/reverendgallery?vrfl=b2ZlY3R5Y21xbmp4"
-  },
-  {
-    "feature_id": "0x2e69f7005c2081db:0x901e1ee1712e919d",
-    "place_id": "ChIJ24EgXAD3aS4RnZEuceEeHpA",
-    "name": "elocc coffee",
-    "address": "RQ62+WXR, RT.5/RW.6, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610",
-    "lat": -6.1876444,
-    "lon": 106.7523949,
-    "rating": 4.9,
-    "review_count": 14,
-    "categories": [
-      "Kedai Kopi"
-    ],
-    "phone": "0813-1837-550",
-    "website": "https://www.instagram.com/elocc.id/"
-  },
-  {
-    "feature_id": "0x2e69f728e0bd2c01:0x8333ab1a4415caf8",
-    "place_id": "ChIJASy94Cj3aS4R-MoVRBqrM4M",
-    "name": "Kopi Kecintaan",
-    "address": "Apartemen Puri Park View Jl. Pesanggrahan Blok CB Lantai 1 no.5, RT.9/RW.5 Meruya Utara, Kec. Kembangan, RT.10/RW.5, Meruya Utara, Bara, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620",
-    "lat": -6.19208,
-    "lon": 106.7563062,
-    "rating": 5,
-    "review_count": 29,
-    "categories": [
-      "Kedai Kopi"
-    ],
-    "phone": "0818-330-023",
-    "website": null
   }
 ]
