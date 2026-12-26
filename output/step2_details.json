@@ -19,12 +19,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "08.00–21.00"
@@ -59,6 +53,12 @@
             "times": [
               "08.00–21.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–21.00"
+            ]
           }
         ]
       }
@@ -74,8 +74,8 @@
       "lat": -6.1971966,
       "lon": 106.7246496,
       "rating": 4.900000095367432,
-      "review_count": 277,
-      "review_count_text": "277 ulasan",
+      "review_count": 285,
+      "review_count_text": "285 ulasan",
       "phone": "+62 877-5794-3692",
       "website": null,
       "category": "Kedai Kopi",
@@ -83,12 +83,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -124,6 +118,12 @@
             "times": [
               "08.00–20.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–21.00"
+            ]
           }
         ]
       }
@@ -148,12 +148,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 19.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -189,6 +183,12 @@
             "times": [
               "07.00–19.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.00–19.00"
+            ]
           }
         ]
       }
@@ -214,12 +214,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -253,6 +247,12 @@
             "day": "Kamis",
             "times": [
               "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "Tutup"
             ]
           }
         ]
@@ -269,8 +269,8 @@
       "lat": -6.1938106,
       "lon": 106.7422862,
       "rating": 4.699999809265137,
-      "review_count": 1093,
-      "review_count_text": "1.093 ulasan",
+      "review_count": 1095,
+      "review_count_text": "1.095 ulasan",
       "phone": "+62 21 58903569",
       "website": "https://www.instagram.com/upstairscoffee.id/",
       "category": "Kedai Kopi",
@@ -278,12 +278,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 23.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–23.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -318,6 +312,77 @@
             "day": "Kamis",
             "times": [
               "09.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–23.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f7e79d826bc3:0xa0aa9af8fc912145",
+    "name": "Korpa Cafe",
+    "matched": true,
+    "details": {
+      "name": "Korpa Cafe",
+      "address": "Blok D1, No. 43, Jl. Ruko Jl. Pulau Bira III, RT.13/RW.9, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
+      "lat": -6.171192,
+      "lon": 106.7462383,
+      "rating": 4.900000095367432,
+      "review_count": 189,
+      "review_count_text": "189 ulasan",
+      "phone": "+62 819-1988-1957",
+      "website": "https://linktr.ee/korpacafe",
+      "category": "Kafe",
+      "place_id": "ChIJw2uCnef3aS4RRSGR_PiaqqA",
+      "hours": {
+        "status": "Buka · Tutup pukul 22.00",
+        "week": [
+          {
+            "day": "Sabtu",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Senin",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–22.00"
             ]
           }
         ]
@@ -343,12 +408,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 20.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -384,70 +443,11 @@
             "times": [
               "08.00–20.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7e79d826bc3:0xa0aa9af8fc912145",
-    "name": "Korpa Cafe",
-    "matched": true,
-    "details": {
-      "name": "Korpa Cafe",
-      "address": "Blok D1, No. 43, Jl. Ruko Jl. Pulau Bira III, RT.13/RW.9, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.171192,
-      "lon": 106.7462383,
-      "rating": 4.900000095367432,
-      "review_count": 189,
-      "review_count_text": "189 ulasan",
-      "phone": "+62 819-1988-1957",
-      "website": "https://linktr.ee/korpacafe",
-      "category": "Kafe",
-      "place_id": "ChIJw2uCnef3aS4RRSGR_PiaqqA",
-      "hours": {
-        "status": "Buka · Tutup pukul 22.00",
-        "week": [
+          },
           {
             "day": "Jumat",
             "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
-            "day": "Minggu",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "08.00–22.00"
+              "08.00–20.00"
             ]
           }
         ]
@@ -471,14 +471,8 @@
       "category": "Kafe",
       "place_id": "ChIJG4fGcpT3aS4RYYI9K0bElAQ",
       "hours": {
-        "status": "Buka · Tutup pukul 22.00",
+        "status": "Buka · Tutup pukul 23.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -514,6 +508,12 @@
             "times": [
               "08.00–22.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–22.00"
+            ]
           }
         ]
       }
@@ -538,12 +538,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–21.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -576,6 +570,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "09.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "09.00–21.00"
             ]
@@ -604,12 +604,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.30–21.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.30–21.00"
@@ -641,6 +635,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.30–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.30–21.00"
             ]
@@ -669,12 +669,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -706,6 +700,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–22.00"
             ]
@@ -734,12 +734,6 @@
         "status": "Buka · Tutup pukul 20.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "08.00–20.00"
@@ -771,6 +765,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–20.00"
             ]
@@ -799,12 +799,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–21.00"
@@ -836,6 +830,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–21.00"
             ]
@@ -864,12 +864,6 @@
         "status": "Buka · Tutup pukul 19.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–19.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–19.00"
@@ -901,6 +895,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–19.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–19.00"
             ]
@@ -929,12 +929,6 @@
         "status": "Buka · Tutup pukul 20.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "08.00–20.00"
@@ -969,6 +963,12 @@
             "times": [
               "08.00–20.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–20.00"
+            ]
           }
         ]
       }
@@ -980,12 +980,12 @@
     "matched": true,
     "details": {
       "name": "Cafe Six Seven 67",
-      "address": "Sbrg Apotik Yobel, Jl. Kosambi Selatan Raya blok aext 1 No.88 Lantai 2, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11750, Indonesia",
+      "address": "Sbrg Apotik Yobel, Jl. Kosambi Selatan Raya blok aext 1 No.88 Lantai 2, RT.11/RW.13, Duri Kosambi, Kecamatan Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11750, Indonesia",
       "lat": -6.1739595,
       "lon": 106.7129518,
       "rating": 5,
-      "review_count": 32,
-      "review_count_text": "32 ulasan",
+      "review_count": 33,
+      "review_count_text": "33 ulasan",
       "phone": "+62 878-9475-6069",
       "website": null,
       "category": "Kafe",
@@ -993,12 +993,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 20.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–20.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1033,6 +1027,77 @@
             "day": "Kamis",
             "times": [
               "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–20.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f75cfb79f431:0x352c6c153b383e9d",
+    "name": "Blink Cafe & Eatery",
+    "matched": true,
+    "details": {
+      "name": "Blink Cafe & Eatery",
+      "address": "Komplex Perkantoran Taman Meruya, Jl. Batu Mulia No.12 AB Blk M, RT.6/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
+      "lat": -6.1921038,
+      "lon": 106.7398575,
+      "rating": 4.800000190734863,
+      "review_count": 100,
+      "review_count_text": "100 ulasan",
+      "phone": "+62 821-7014-7880",
+      "website": "http://www.instagram.com/blinkcafe.meruya/%20%7C%20https://www.tiktok.com/@blink.meruya",
+      "category": "Kafe",
+      "place_id": "ChIJMfR5-1z3aS4RnT44OxVsLDU",
+      "hours": {
+        "status": "Buka · Tutup pukul 17.00",
+        "week": [
+          {
+            "day": "Sabtu",
+            "times": [
+              "07.00–17.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "07.00–17.00"
+            ]
+          },
+          {
+            "day": "Senin",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "07.00–20.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "07.00–17.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "Tutup"
             ]
           }
         ]
@@ -1049,8 +1114,8 @@
       "lat": -6.2011427,
       "lon": 106.7556332,
       "rating": 4.800000190734863,
-      "review_count": 437,
-      "review_count_text": "437 ulasan",
+      "review_count": 435,
+      "review_count_text": "435 ulasan",
       "phone": null,
       "website": "https://linktr.ee/Sicara",
       "category": "Kedai Kopi",
@@ -1058,12 +1123,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 00.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–00.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1096,6 +1155,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "09.00–00.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "09.00–00.00"
             ]
@@ -1124,12 +1189,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "09.00–23.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "09.00–23.00"
@@ -1161,6 +1220,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "09.00–23.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "09.00–23.00"
             ]
@@ -1189,12 +1254,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–21.00"
@@ -1226,6 +1285,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–21.00"
             ]
@@ -1254,12 +1319,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -1291,6 +1350,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–22.00"
             ]
@@ -1319,12 +1384,6 @@
         "status": "Buka · Tutup pukul 22.30",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "10.00–22.30"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "10.00–22.30"
@@ -1356,6 +1415,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "10.00–22.30"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "10.00–22.30"
             ]
@@ -1374,8 +1439,8 @@
       "lat": -6.208324999999999,
       "lon": 106.7589019,
       "rating": 4.900000095367432,
-      "review_count": 298,
-      "review_count_text": "298 ulasan",
+      "review_count": 299,
+      "review_count_text": "299 ulasan",
       "phone": "+62 812-8624-2474",
       "website": "https://instagram.com/ksatria.kopi?igshid=w7ki8zviwlp5",
       "category": "Kedai Kopi",
@@ -1383,12 +1448,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 00.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–00.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1421,6 +1480,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–00.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–00.00"
             ]
@@ -1439,8 +1504,8 @@
       "lat": -6.216861799999999,
       "lon": 106.7375418,
       "rating": 4.699999809265137,
-      "review_count": 635,
-      "review_count_text": "635 ulasan",
+      "review_count": 636,
+      "review_count_text": "636 ulasan",
       "phone": "+62 812-1949-0205",
       "website": null,
       "category": "Kafe",
@@ -1448,12 +1513,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 23.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "12.00–23.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1486,6 +1545,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "12.00–23.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "12.00–23.00"
             ]
@@ -1504,8 +1569,8 @@
       "lat": -6.1976836,
       "lon": 106.7521099,
       "rating": 4.699999809265137,
-      "review_count": 30,
-      "review_count_text": "30 ulasan",
+      "review_count": 34,
+      "review_count_text": "34 ulasan",
       "phone": "+62 813-8029-955",
       "website": null,
       "category": "Kafe",
@@ -1513,12 +1578,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1551,6 +1610,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–21.00"
             ]
@@ -1579,12 +1644,6 @@
         "status": "Tutup · Buka pukul 16.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "16.00–23.30"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "16.00–23.30"
@@ -1619,6 +1678,12 @@
             "times": [
               "16.00–23.30"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "16.00–23.30"
+            ]
           }
         ]
       }
@@ -1643,12 +1708,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 18.30",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–18.30"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1684,6 +1743,12 @@
             "times": [
               "08.00–18.30"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–18.30"
+            ]
           }
         ]
       }
@@ -1699,8 +1764,8 @@
       "lat": -6.188003,
       "lon": 106.7354227,
       "rating": 4.699999809265137,
-      "review_count": 134,
-      "review_count_text": "134 ulasan",
+      "review_count": 135,
+      "review_count_text": "135 ulasan",
       "phone": "+62 817-2345-690",
       "website": null,
       "category": "Kedai Kopi",
@@ -1708,12 +1773,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "07.30–21.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1749,6 +1808,12 @@
             "times": [
               "07.30–21.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.30–21.00"
+            ]
           }
         ]
       }
@@ -1781,12 +1846,6 @@
         "status": "Buka · Tutup pukul 00.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "14.00–00.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "14.00–00.00"
@@ -1821,6 +1880,12 @@
             "times": [
               "14.00–22.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "14.00–00.00"
+            ]
           }
         ]
       }
@@ -1845,12 +1910,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 23.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "14.00–23.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -1883,6 +1942,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "14.00–23.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "14.00–23.00"
             ]
@@ -1911,12 +1976,6 @@
         "status": "Buka · Tutup pukul 18.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "09.00–18.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "09.00–18.00"
@@ -1951,6 +2010,12 @@
             "times": [
               "09.00–18.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–18.00"
+            ]
           }
         ]
       }
@@ -1973,14 +2038,8 @@
       "category": "Kedai Kopi",
       "place_id": "ChIJydmd8lL3aS4R0IlUnGBpXho",
       "hours": {
-        "status": "Buka · Tutup pukul 21.00",
+        "status": "Buka · Tutup pukul 19.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–21.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -2016,6 +2075,12 @@
             "times": [
               "07.00–21.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.00–21.00"
+            ]
           }
         ]
       }
@@ -2040,12 +2105,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 23.30",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "10.00–23.30"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -2081,6 +2140,12 @@
             "times": [
               "10.00–23.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "10.00–23.30"
+            ]
           }
         ]
       }
@@ -2103,14 +2168,8 @@
       "category": "Kafe",
       "place_id": "ChIJq3dvbpj3aS4RFxNZD6DI_MM",
       "hours": {
-        "status": "Buka · Tutup pukul 19.00",
+        "status": "Buka · Tutup pukul 18.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -2143,6 +2202,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–19.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–19.00"
             ]
@@ -2171,12 +2236,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "10.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "10.00–22.00"
@@ -2208,6 +2267,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "10.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "10.00–22.00"
             ]
@@ -2236,12 +2301,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -2276,17 +2335,16 @@
             "times": [
               "08.00–22.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–22.00"
+            ]
           }
         ]
       }
     }
-  },
-  {
-    "feature_id": "0x2e69f78454b1bdbf:0xde035e28684f307f",
-    "name": "Three Folks Ice Cream & Coffee - Puri Indah",
-    "matched": false,
-    "details": null,
-    "found_feature_id": "0x2e69f7bb0341f9cb:0x556ca9535ebaf2b2"
   },
   {
     "feature_id": "0x2e69f9942967276f:0xc7d75b7be5bae76e",
@@ -2294,6 +2352,13 @@
     "matched": false,
     "details": null,
     "found_feature_id": null
+  },
+  {
+    "feature_id": "0x2e69f78454b1bdbf:0xde035e28684f307f",
+    "name": "Three Folks Ice Cream & Coffee - Puri Indah",
+    "matched": false,
+    "details": null,
+    "found_feature_id": "0x2e69f7bb0341f9cb:0x556ca9535ebaf2b2"
   },
   {
     "feature_id": "0x2e69f759f98ee27f:0xf21dae14e8540837",
@@ -2315,12 +2380,6 @@
         "status": "Buka · Tutup pukul 02.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "09.00–02.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "09.00–02.00"
@@ -2354,6 +2413,12 @@
             "day": "Kamis",
             "times": [
               "09.00–01.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–02.00"
             ]
           }
         ]
@@ -2380,12 +2445,6 @@
         "status": "Buka · Tutup pukul 17.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–17.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–17.00"
@@ -2417,6 +2476,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–17.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–17.00"
             ]
@@ -2445,12 +2510,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "14.00–23.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "14.00–23.00"
@@ -2482,6 +2541,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "14.00–23.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "14.00–23.00"
             ]
@@ -2510,12 +2575,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -2550,70 +2609,11 @@
             "times": [
               "07.00–22.00"
             ]
-          }
-        ]
-      }
-    }
-  },
-  {
-    "feature_id": "0x2e69f75cfb79f431:0x352c6c153b383e9d",
-    "name": "Blink Cafe & Eatery",
-    "matched": true,
-    "details": {
-      "name": "Blink Cafe & Eatery",
-      "address": "Komplex Perkantoran Taman Meruya, Jl. Batu Mulia No.12 AB Blk M, RT.6/RW.7, Meruya Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11620, Indonesia",
-      "lat": -6.1921038,
-      "lon": 106.7398575,
-      "rating": 4.800000190734863,
-      "review_count": 100,
-      "review_count_text": "100 ulasan",
-      "phone": "+62 821-7014-7880",
-      "website": "http://www.instagram.com/blinkcafe.meruya/%20%7C%20https://www.tiktok.com/@blink.meruya",
-      "category": "Kafe",
-      "place_id": "ChIJMfR5-1z3aS4RnT44OxVsLDU",
-      "hours": {
-        "status": "Tutup · Buka Sab pukul 07.00",
-        "week": [
+          },
           {
             "day": "Jumat",
             "times": [
-              "Tutup"
-            ]
-          },
-          {
-            "day": "Sabtu",
-            "times": [
-              "07.00–17.00"
-            ]
-          },
-          {
-            "day": "Minggu",
-            "times": [
-              "07.00–17.00"
-            ]
-          },
-          {
-            "day": "Senin",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Selasa",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Rabu",
-            "times": [
-              "07.00–20.00"
-            ]
-          },
-          {
-            "day": "Kamis",
-            "times": [
-              "07.00–17.00"
+              "07.00–22.00"
             ]
           }
         ]
@@ -2659,12 +2659,6 @@
         "status": "Buka · Tutup pukul 23.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–23.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "08.00–23.00"
@@ -2696,6 +2690,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–23.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–23.00"
             ]
@@ -2724,12 +2724,6 @@
         "status": "Buka · Tutup pukul 18.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "10.00–18.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "10.00–18.00"
@@ -2761,6 +2755,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "10.00–18.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "10.00–18.00"
             ]
@@ -2789,12 +2789,6 @@
         "status": "Buka · Tutup pukul 00.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "14.00–00.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "14.00–00.00"
@@ -2826,6 +2820,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "14.00–00.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "14.00–00.00"
             ]
@@ -2835,64 +2835,64 @@
     }
   },
   {
-    "feature_id": "0x2e69f767aaf78387:0x542750392acff889",
-    "name": "Sinilagi - Food and Coffee",
+    "feature_id": "0x2e69f70011f4b557:0x809d11b7d377713c",
+    "name": "Es Kopi Rimba Kembangan",
     "matched": true,
     "details": {
-      "name": "Sinilagi - Food and Coffee",
-      "address": "Ruko Puri Kencana. Jalan Puri Kencana Blok K7/3U, Jl. Puri Kencana, RT.11/RW.7, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1905244,
-      "lon": 106.747612,
-      "rating": 4.599999904632568,
-      "review_count": 1167,
-      "review_count_text": "1.167 ulasan",
-      "phone": null,
+      "name": "Es Kopi Rimba Kembangan",
+      "address": "Jl. At-Taqwa Utama, RT.6/RW.8, Kembangan Utara, Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
+      "lat": -6.1762495,
+      "lon": 106.737355,
+      "rating": 5,
+      "review_count": 17,
+      "review_count_text": "17 ulasan",
+      "phone": "+62 822-1338-7976",
       "website": null,
-      "category": "Kafe",
-      "place_id": "ChIJh4P3qmf3aS4RifjPKjlQJ1Q",
+      "category": "Kedai Kopi",
+      "place_id": "ChIJV7X0EQD3aS4RPHF307cRnYA",
       "hours": {
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
-              "07.00–22.00"
+              "11.00–22.00"
             ]
           },
           {
             "day": "Minggu",
             "times": [
-              "07.00–22.00"
+              "11.00–22.00"
             ]
           },
           {
             "day": "Senin",
             "times": [
-              "07.00–22.00"
+              "11.00–22.00"
             ]
           },
           {
             "day": "Selasa",
             "times": [
-              "07.00–22.00"
+              "11.00–22.00"
             ]
           },
           {
             "day": "Rabu",
             "times": [
-              "07.00–22.00"
+              "11.00–22.00"
             ]
           },
           {
             "day": "Kamis",
             "times": [
-              "07.00–22.00"
+              "11.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "Tutup"
             ]
           }
         ]
@@ -2919,12 +2919,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "08.00–22.00"
@@ -2956,6 +2950,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–22.00"
             ]
@@ -2981,14 +2981,8 @@
       "category": "Kedai Kopi",
       "place_id": "ChIJH7OrTLj3aS4RrcjN26j5P2M",
       "hours": {
-        "status": "Buka · Tutup pukul 20.00",
+        "status": "Buka · Tutup pukul 17.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–20.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -3021,6 +3015,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–20.00"
             ]
@@ -3049,12 +3049,6 @@
         "status": "Tutup · Buka Sen pukul 09.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "Tutup"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "Tutup"
@@ -3086,6 +3080,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "09.00–20.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "09.00–20.00"
             ]
@@ -3114,12 +3114,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "11.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "11.00–22.00"
@@ -3153,6 +3147,77 @@
             "day": "Kamis",
             "times": [
               "11.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "11.00–22.00"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "feature_id": "0x2e69f9c02f5a18d9:0x5d710f6683635ad6",
+    "name": "KORE CAFE",
+    "matched": true,
+    "details": {
+      "name": "KORE CAFE",
+      "address": "Jl. K.H Jafar, RT.003/RW.006, Ketapang, Kec. Cipondoh, Kota Tangerang, Banten 15148, Indonesia",
+      "lat": -6.181801099999999,
+      "lon": 106.6920801,
+      "rating": 5,
+      "review_count": 36,
+      "review_count_text": "36 ulasan",
+      "phone": "+62 815-1144-5833",
+      "website": null,
+      "category": "Kafe",
+      "place_id": "ChIJ2RhaL8D5aS4R1lpjg2YPcV0",
+      "hours": {
+        "status": "Buka · Tutup pukul 21.00",
+        "week": [
+          {
+            "day": "Sabtu",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Minggu",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Senin",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Selasa",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Rabu",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Kamis",
+            "times": [
+              "12.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "Tutup"
             ]
           }
         ]
@@ -3179,12 +3244,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -3216,6 +3275,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–22.00"
             ]
@@ -3244,12 +3309,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "09.00–21.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "09.00–21.00"
@@ -3281,6 +3340,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "09.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "09.00–21.00"
             ]
@@ -3309,12 +3374,6 @@
         "status": "Buka · Tutup pukul 18.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–18.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–18.00"
@@ -3346,6 +3405,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "07.00–18.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "07.00–18.00"
             ]
@@ -3374,12 +3439,6 @@
         "status": "Buka · Tutup pukul 21.30",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "10.00–21.30"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "10.00–21.30"
@@ -3411,6 +3470,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "10.00–21.30"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "10.00–21.30"
             ]
@@ -3446,12 +3511,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "10.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "10.00–22.00"
@@ -3483,6 +3542,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "10.00–22.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "10.00–22.00"
             ]
@@ -3511,12 +3576,6 @@
         "status": "Tutup · Buka pukul 17.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "17.00–00.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "17.00–00.00"
@@ -3551,28 +3610,15 @@
             "times": [
               "17.00–00.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "17.00–00.00"
+            ]
           }
         ]
       }
-    }
-  },
-  {
-    "feature_id": "0x2e69f7005c2081db:0x901e1ee1712e919d",
-    "name": "elocc coffee",
-    "matched": true,
-    "details": {
-      "name": "elocc coffee",
-      "address": "RQ62+WXR, RT.5/RW.6, Kembangan Sel., Kec. Kembangan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11610, Indonesia",
-      "lat": -6.1876444,
-      "lon": 106.7523949,
-      "rating": 4.900000095367432,
-      "review_count": 14,
-      "review_count_text": "14 ulasan",
-      "phone": "+62 813-1837-550",
-      "website": "https://www.instagram.com/elocc.id/",
-      "category": "Kedai Kopi",
-      "place_id": "ChIJ24EgXAD3aS4RnZEuceEeHpA",
-      "hours": null
     }
   }
 ]

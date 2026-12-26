@@ -19,12 +19,6 @@
         "status": "Buka · Tutup pukul 21.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "08.00–21.00"
@@ -56,6 +50,12 @@
           },
           {
             "day": "Kamis",
+            "times": [
+              "08.00–21.00"
+            ]
+          },
+          {
+            "day": "Jumat",
             "times": [
               "08.00–21.00"
             ]
@@ -91,12 +91,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOWP56Y5RXuETKxzJ3GYkJ3o9aXLMriYsLo8-JMPyblUt5Cd07wfkvDB7KqrppG2wee_B7Xo4F3ijHZkEbt8pSnWEFRCBgRqs9oMk5VTfPsJf5ZAHHMvEAH2OTXEuw4BxrvhSPlQCsWcLc=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaigvGGbczGvu9R9DqEYwWo5q9jnpowcuX2-el3MwfgftdJi82bz2mYtJbk3p0BxUy6iTAMI5IhqJO4l-pJpGGePKVQHvdfdc8Zm8-N8nM2w7oTCabQhRU7-P3e4i6Wjxg2Zrq_wxZm0cB=k-no",
             "alt": "Modern cafe entrance with seating"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTk0xtYxwfXFae9pXvBQK3sEpZjxJ0pAWZGv8A_R68TREL-uXZpEknzIQfFXIkcQBquXheddYxQ7rFrEw4VMZAS6aCyVFs2wCXdEGuqf0CFgHxfFFaKZL86S64T1JdIz-jifIG0KwmJf8m=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgr0RYzBLxgzKxtx6dIyqyoKB3bzvy441PsWQob2Ua7YHQDik30nPyoEvLJz-VKdNDWmt4QFiSAjELJsNXzCZZd9p7QUWzRIfWB-EpjcFfxIBPEW_dCYo2xnjqIjyFZgPNNlc3-0ypi61iQ=k-no",
             "alt": "Outdoor patio seating area"
           },
           {
@@ -116,12 +116,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWUEJlNMuVnlKUW1hEK1Ws2SacoXCHwIOZNvMH_ismy0YKtf62glQ8awBQuSTUOpsVBvsaxAvMdB3FSpQKyNR06-KkF79GHm2NDdA8Za99J7rAmUI_mlfxuogm-T4_x09sgQ5VfXE88VYm=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgONJjMgFluZiCWewyEWOWZflAPgTeadEsgIUZ5aT9VsroDEQCwGTOcIbXj07eGXFt_ZMV5Ln_dKB0As_g-5cvlOtm20fxZP4oauNLCEfiq5-3qE1JUj28H1d2rs7CcpX9Ii-0hj81CVWUT=k-no",
             "alt": "Professional espresso machine and grinder"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjRf9iY9ulFvMDU9_XyBSc6AqJhmei9Vm_elWxsBgLDqw65_EJXlGVCLuqHOdcBWkM6ehcsEjmrQGbV48hSCimsp5GoMx05KvszZMgYYJY4U9kmYao_4C6GPq1IDwPcitjVLw-ih01x3u2M=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3rLzmtcRKU0WR5Vfl3krJeTGBX-DDAUz1Sm9B4gcbsG300xZ0YHegzDhO7HHQPATFlvGIaHsoY6hTDxeWyDLR0MJQtHzL-vnp3o5AMv1Eake2YuJW69SomHE7yLrw2GPhoiE1kxYonrvT=k-no",
             "alt": ""
           },
           {
@@ -131,7 +131,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRGJlmqNEof_STvhy5wgPhGa84AYMAg_jyC7mhGWYMXYqwbq8T7iNIWSNOC7LSB0SCmKd_FSnTR4I4JQ6Ep3N80VD54PbGKmFEljGK6lex98Mcur5XeIOpyKvwmYZkAISU89_6pOViQtur=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcJ7Y09JIDaB5Tl-QxVdA3fRLjEuCHEmKT_NTAvKftESlKMlXBk0EotMS--6C_MPX_qKM_Z-O_J9913X9GwhIwaw2MaCBloH0eRcBtjhuuaUp8nqHEwpfpH-oocncYg3ZqYky8g_UHLsUm=k-no",
             "alt": "Iced latte in plastic cup"
           },
           {
@@ -173,7 +173,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMdmsqlG81NuCybj3vSBnQkYs7YAFpu-K9SFZgfibl1dZwmRtHcxVLVdXrCMDnz7x6Mk7xvxo4S-O2T41TlQxp6sS0tF1PqzlKUxjcJnKffvVrU71C4Uwz4jhVbMGsR8OVO3ZpqfP802-J=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWce1UVH90wrrN-sI0sOfURh6naO7fiqb9kkKEX7e6sItp5-7QNsIt6_ydhRGdmq_tpx-tPWWezrlP7lahZgj1eFRbBoxKpA2OwGzGtfOZJlNltT_nvofYm7x1tMUJALFSya6wybyp_M4z=k-no",
             "alt": "Iced black coffee"
           },
           {
@@ -183,7 +183,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifZBcJT0iAFSQn41-yBZP0vw0IkvsWOMgTbG_WJtOtQeSCu16uu_NSIMR6NoFT4WDOgpsK2O4-Zr5S3GVtzCDaYiryUqTjSDydVoXpyoYvOsVsPVMtapWlb_CIIS7kyye0An2vIHL--Zz5=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg815KPycQAx8KDHOR6_TDATs5qk3_Jyul9lR0co9afNbIuoUQOWTWg8UAMAV_gmH7fAQVQxTAeHJaxVVL9--lMD6SbhH5H2O99OnmBjVRxeSZTZLDGnTrjqnwWl_ElVwMIe4MGsewzBXjf=k-no",
             "alt": "Fried chicken with creamy egg"
           }
         ],
@@ -225,7 +225,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXRPn1SF3YvEDaVtykd8zLOVk9kCpQ77p1wgtq9vK1pQR4W8srXNdHdriCB_tiuXmL-_wlNDeXUkBnaMvoKY2vs47yzwPR-da40n4gMaWxT6n_DqT7fvFiWkAcUiZdnJe01y1ynMm_QoEn=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-2DGKNItYV3PmVCgEbscCHgKYXu5xddhRVVgaCDHRmgCSJXMePybRZeu07Qu2TXVAaoh-519XCGRrZHArDSHbTBq1XntfRSo_kRpsyLIyeRe_njVuYKB5uqYsbr3Uy_gshLc2hP1Ob5yb=k-no",
             "alt": ""
           },
           {
@@ -235,12 +235,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-mGasnpH-3tr9-U4obM-WScSkcwdkZ4O0leLBmso2K53oHOOnVctnsRQRu2sR5a9sVPXH-0qVKod3RmbZyQO1vT5q-MStzvGPVnW-LTeWWpolBOLsZOGs0TVDFLgiY30b9fx-bHZUlvY=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQmIe4M97goZGVVbPhsOfPqZl-FCmKiGZ2SGVXSlylzpQLvhS1M9N_yQo-bDihtGA2ru3rlKvTZN9GkFMLYA9r9gTUSBVNnaHC8nD66kjVfcYdClW8CB89Y5i8lohCwt0NNmxaTieg7EY=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whb2Em-23xNYSBfRozLpsWJkToNbL1umxRgmiTONpu6izbYGmk8LJyeWzI6y8stnrHETTiROtZTKl5ePsV8l9G0fP5JJUx5Yb8jDY80rJeiCsPJ2rINlEC5bf5KfZqP3FIAC5Qsiv5VmDU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiV2L2ac-9ou9n4Z8y_3Z2ueMt8JNKRb7fI5WGmpKv4bsH-ijHAD2hn5PL60m32CfmVMPPfzW9QXy2wGh9fdKO39hUC8pejOmth05-Xqjk0vJpj1G12xITHZbhTi7pbxPcisVJQhyjbObk=k-no",
             "alt": ""
           }
         ],
@@ -271,17 +271,17 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWb-5Hck4V-gK6roXOCeQoYV84WbjrMNYgbgThDEVivUBc641nhYR9eFqf17MwLM97u4me0SBrRQjFOWLY_E9FyVl1iS8OKh3RPK6Cy9IvpVY7gYDHfZ6hrob_bUCyCF_1W8VMYr28nPj6=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSdBUg2Rf6ek_kEwJ0Nyq5uxo7usMGqEx5UQBIV5aN-Z-Zc-gyWYUXVGDJrFpkxuaFuN1noNvDzZs5bUHb4rj7MBiRov3v4IygDUlvyOUHW0Dkszp8Pbd1kZ4o67MPBkhouoho8l_-xmYS=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFKTvLg8WVIiLBpre-5c0stYpwI3U3maF0Qj4z8jk9URNyLkYhKZPO1o7er8niuTRNy7F6hRXjy0_k4tUmo5s0Tkcun-RYfi_5ssznGjDE-tTs9bY7qtdV0xvhvOEm0bKfmV_RqGqe03Wc=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgayRgViQ5H6IiUaZNbHxNgzKh1KM7mpiFwRPEYQ1-eTY3GQZT48Pbe8ccBjz0gg67O9AK-DmCADm_027W5MlnnbgB-vVGCProlfbo2OEhEXN1qXXpUJ3h26A1deeXA1lvkXvSIAu-74vJj=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WithQ-w5v47I7gqtLHtU1r7WwhisuBMiAEB6BSUXejL5e4YafW-yrDXIshUGvwx98EWPY2dgMEQyMGUDlXPr-Qfq6lmbOhCiMPQg_ZfpmFGbcOCCYJu5ZqYp37JGqFYrWROOTgFTebt3CiL=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmHqHGIZ0uvNNTOWAdQpOOmPIt_MkIOZlV33aXb0bBoFpaslwghm8XyOywfZu6dDjYKUo9dki85y2reZITUz5gsjvTopfYS83h4Yz3t3NFw50TBbklDlZKSOFZbXdH_cVdB4VyqbWRv7mn=k-no",
             "alt": ""
           },
           {
@@ -317,37 +317,37 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1UCsN_e73RNlYaCyvHeoVtBL_3NxrejDBvwzHnZ2oay1En_RjOHWB2n57h_Tpd7FddiUrhzPY4baAdbSSWEPyhO-UR0fnIpz0FwPEzWB3MhHD7Ue_1WUZClssYlqwnxKKmDep=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHnxlr2WN8eWrVcplRwUuH_CA1SU-lP0BqbSbHl5AHv3s508VmrIpTmd3Bou2wFHDs_d44ybQgG5FG2T9Hp5BaVayhs-cPbubQBF_op_NJ9rBrPlMHvEwFsvChBnHLjJPYXn8m=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiw5S6T3D_xgzJ6GHJIPgtxmU6ZQ6Wp_6hcr8Ro_WwtSJo5tqzPjnkAFt_xzKB5T-xcdS4dkrwmMZlg4HH_qtMNHKQMEoM8LC9cbn2uBEC_IQHP2NCbzHW5KcynWkvKRg-GpieboA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjwv9USK3hERtBDGEQVLDX1IGoRTjqxC3UJVTtpEyGWs3dQZciN0YY4qiLI93IcsnH22rT3yJeRuNTm3aF3wtW0CG9XYicExvpCIiVY8S6AVszdYJF5j7HoajqCgwaU66vGsWb3tQ=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgvoot0DJ5SpzwCRLViq9c6V3tUM8jtFIdcoGR30iL5GsBS8enjptWrAU7qNeZ6QpFisGR9BrhSskfrE6dOZn6ZctWgosUMlLTaTSGFR9kPMfpz5skDxbbfq-CN_WozPZi6sMtB=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhHYNo9L323NSXTxz2rxgV9FVVyOWymO8bjn4S_cW6VuQH798p_0p2Pxl8r9SIVMayIiGJMCThVa2EcStLZ5TFtfd57ren7fuTri0FhLeFQQ6tOO9abYVSxpCpcW99dUTQTht3U=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgx3oSOo8PuBeNPjsp7X6qR1dTx7yursT3svnx4_RFjHDMA11W7pvr-vmGv7Lk6rMO69Jt_w8fzo5bMsFmUZU3emLfGBTamLUU2uGmk3UdkP_SzOxmd_TIbuBNeiy-VZJnLcZsi=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiABftyoTi-GMWeIlZ7e9Cs73krZ7BgHYOwmoIh6Rvjh0uZhtAPm2uI-SrCPVPlK5jZNfkjWD-SkGQ6YBh7wCi376JJGgLIpP4WlevL4HCazAE9nYP92Rb16nybdSXB2rjzZaCi=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjM94gSgLAsfs7FNUhh7aBwNkTwxsjHRJJwiRFKg8gXLb0oDzaCOvbsCmJnOlFkIrY5-GVTR7FfnWlE1NxINL-T3fb8iP_rTA7-lrGRcKsjVQJowBFHM_MHRVfenoAiaTQTCL4=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibDqwufSf5riyC0ySztnLkxVcfJ2k7B9yCop4FKrk7Vi9kWPUTRDniJdi4MaK3wVPz2vxr7Tu8VZpGKJ4S4hrxULyx5ngUDjuZM_SYcsK_4LYvmBXZACRWM2RjZSRXJMMSrgc=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjBOF43OEAG_1d-fhadCdsqgPH9UFOnq9rpcnVLzFwrcExkgeYBq38eBqaYCXKYzOjlfnWDJ8VfkYCQAVN9rHQnLFFKGKusSbIy7msjjqqhYx8QEXSHrvDaLt-jJgWAzqZghhf=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wieh90jUV0We7mQeOLd0NbVtrB3hqazFVWUgKiaXB-80xaH1yJ_oRodgXVqw4jXfOOQCM4qt5GeMI5ZfWpkQDAnSGkAsr7BOWZaYNgpJmli33vbxqHoG3quftWkrOEKDzSrIexw=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjpJqJccz6OxjQ3LQDVp8WdO5yUZ3tezoPsyR9fTaAVM2xpoC6uaN_awBlIeJyCEEnYpqLNNutnyDPBG4mH4-422e4mvSgqgFVJuYKMZR3NMuIp0g3NOQV55aOLqYm9pgNWY1zu=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWO58sGcHjDRK1TwPRLcRmNIGG4R--aSD2TBPduewFAx3IsS65NViKLghrjeVFIhSVfPQQcG1QoUo7kltDvsxyfTOKWnYAplL0l1JMcJ5pK5J_f5BrW_p2-brtEPjm6W0K2hf0=k-no",
             "alt": ""
           },
           {
@@ -387,7 +387,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj65nBmKydc-6BekQBeNLHg8doMCCiMqIRROoRrwEMHmunIA-06Z9HgzCjAOMtpCW7rfRLvunKmh4xIfL7O_VD9uJK5QobgeI6cXRgxn2KAhQsckmJu9rDIY_4tMELzi74GNt0=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimO2zQkjcwXYGsRhiDoI1PT9MamsVFPMswks3GeyFobgL7Ew2-bE0V2PsnSNDxWxUgEPWcdSlU9RlOdnj7IdfTdpiDSW-rwMXxIs8cXgtYZud-v6jCE3VAWx15cGvqQahNb-E=k-no",
             "alt": ""
           },
           {
@@ -402,12 +402,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXu8ZSccch8ZG0OrnSCWkDB7vzM-wyuUrKT89MaUtQZqGxFvR9F-gsUmWZRPgkvqejSGio2S0MT9IL5eoZCJ6K1HKRTXRvmqTpM5LwY0dsQlVjYS7H1LbzoWJB7l7p5uYjctQO=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiCSJv3BFmJYbsanQndO4sZCqvHarWo0p0coIaQqLJ5XTLwIXtfb_eboUFFKnjDNhfXMe5aN_zDdoAnFXKPAEtJUJjSE-pG1gI4opHizR1W2rjhlj9Abgr3GYB60hdGEOFFXw6i=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_BA18or6yKnKx0M4pkZO3O8oP4_QzncsJ3g057nYwj5mJ_0dnNbm8l6Go6yzrWifo3TkrasbhqBuZ3YWDXAB1Z00tNkriH3WNLKQBU8Rdea3Ubo-cek3YoK9trCe_weQXBRrR=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqzRpg9qG8lbJghnTJczlCWDv_5l0XO1RmiX4-ETr8-G4ClyxRJmZ-DVXsksax7x4ophJKiMxI-ZrGMXxfTMekBrtL0Ga6RhAks0z5cAZos9imgHBXi5SyJV9g6VooTzIJpBJ2=k-no",
             "alt": ""
           },
           {
@@ -427,12 +427,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkrnDBQGg2b4UiY2NqOv2yKW9GpdR-ZCIEAm2a2Ben6k-e46h33ovhSk9TTGA27-lrTNofrZgvZHmVVuw8peyKVyuE3i8KK-PtBaqDEnuWesRp1X-M-nN7-FLkJesG8h9QUevA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wij0FZf6WiAO-q1aHdcOUlhjYaVDF-5rcFv5o-ruyhX5qyejx7H_W2VdAJ02TuTEEx_kRGhG5cMfPDJKP3EAM5WMU8pomVmIh_RCguu_mqMfdfJkHS0rQ-JugTMcX-dWLmWcYi-=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgolcWTwwh370jffA2jurMrw1jg0LKW2MalkTd5hI9YopO_qsurfNIdlKbAlhh2wf5aV8Donb4pS6bwMoK1IVYYgjtquWEI55yAsn5_rSfGrkBsX-x4j_u8e71XW8LUP7P_PC6a=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi11me7jgPHxjT7CYIcY2wFz4wrUupaCCmsskgGj9mpNJ1q118e0sp_IPmfS4hXxEknkF0ExETiHjUJNnlD5sHg3slwTYpm_MJ8AHwDioBZC2lNnKFHWhJQkBhqoWRvr-RT2FN4=k-no",
             "alt": ""
           },
           {
@@ -442,12 +442,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiv7Wrxho7YW-L0OCNNMNejlddcPr1JbvCxwDdf1EnoLw4N3cESYhc-G1CuF_2wGRXD3CpN7Gz8UmHgLYv6W_fFj5Nh6oulpPZjotU80k5Who2hr6qHy7K-adp5F3MTuvZXMRpi=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgnqaWnEGZ4EHnd6oByX6v7sOWvQQCtV9niDo02_-w-izGzP658MOjBSEZsaXMvRBjH6GRuJkVc0mSbdS5aua5qKrZhVT0D9ORra7kLyTwyCzlrFnQSGWdJm7kvlJpR32nozcHh=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIqzEdTLA-r6DThcPGUCNjDCLgQkuwAkObW3qU5mrgI6qh_jEWsvt2QplXwzjTwBmSOfcqPWR3Nom-N7kjb44BXxHeuqLdlGv0eqUC6665WtUScOS_WkxPM1mdIWl2zejvJum_2g=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZfD0tDDcRjxtbGppkB0k6nWCCaWbj4cH3xmkJPpUc6xL1Q6gWCHUD_vcu25eGA0tPdIV86qmPy0mqJQNsBol1H5RdtTYP_PMEOli4hkTJlzXa8VfXzXAui4kVW18VAuPXv2NZGg=k-no",
             "alt": ""
           },
           {
@@ -457,7 +457,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8iAK2PKW8B-roC_Pp-psp1d46G0dE7ydBrs403Uqv1hqq63xexpv55TDG4lst5Bx9XcFgC9CXP0sknYxJi57ZKh9Om1w0CZWnPdwRWMnOiR4j4ojcJCDzeGqoTjiusO_AFGKYhg=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiOTCovtDdM4e2Yt9Kv-7UU9eYzqIE90bBZ0UFtn-rMgg74jpPWwe6l4KiBk2LHruEXUDtp8boJUl_fYjIjE0N88DPKsGjM-vRN-7qqamES71FG09CM7j-_oyydzjNdBQT7jhl6ag=k-no",
             "alt": ""
           },
           {
@@ -467,7 +467,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiFlxTLaW8E2fPfRBQ-YlJZk0f5HWqII34vD24LY2l6hwjAK5iULg5nZp8j1-MaHgy3eSp-fcVdvVeCuhSBfy0_3ZD4-JBRZKc-PXBuWL-n_dZxPrP_feQtN5t_BEUYO1-u2frH=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1_pUvMAG2r-WwHbkACl1w_Rg1hlTUusPPPhPNfcxXKmmrasQRPIsP4gjoc1QWLYcLqwZ7go8DuiJZhF_FAx8y8D6ZpdG7KjsW-GBXx86MfNXShktiBOceeiTbJSXucOUz10qf=k-no",
             "alt": ""
           }
         ],
@@ -500,7 +500,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzSGKrs2UtiBsDXStRomqqK3ITpi1TDb5DAOwhaPCkZ2mmLZv7wJo7Xc1Yl5A9vt62QazeqNyq8wUNCCiQ6rla-gZYsfK5ud13RKXEcqcDzRsBgqHNTVWrw_2msdewlZXNB-uiHA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiA2T7K_aqLrZ9SyJVKMXEp1sdU-ZutcEg9TQNSTUMSUPhAYGcfbd42H2vqpeUh4fX4wsVja0UGY0go-HtB-sKUO-YpDUMfXJ3Fulj959I3owwGMMedCCPYZcQDm-ygCE_HvAyig=k-no",
             "alt": ""
           },
           {
@@ -510,17 +510,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_GkqMFX5oJhM3e__3t3kA7tNuFvkpfwnC4J1j7RbICv9lA6VD-62e5VmS76uxa8nR4gh1BDoBJgvTzZbjkRcq9m0TVvQcivTggT3i-qN5zQmn5lwnSluRfTREs_RfoG02oUYKpw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQKLr8llSoZFidukP7O0CYrjzrcZm1G4Fg9dhYyUgfpEc5ebbTRZa5p76gmOpjy9TFzPcac0b9cJnww6jz_7Q6UIT1-73SL7DKDrd_BRBp4iT2awAzvKA_ojGSGu8UTCMfqb1O8A=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbqpfMnIhbNvtTmT6HmBgSn-lEjeVCBY0YN5pCIT30uB0E0opWDJ531E_HD8GGLjpOs-69aMoyG1oUNxbxRMX5JggtY2YwoZqmKFsWByn4xou9iwBX79MMNskUP64XrD9_xPKE=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiCp55VmuziLXhXg4zdATmNh9FMVgkgbkhyINlDaJR19PnkCWqVczuBkDAvq1w3GeuirpHTph1BF8Cth2EHeodnlKhfhfBsw2NOtrIMbKP64bkS2vEUmyUTe62iaJLBeX0fESGA=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpcv4UThpwFOCoMEb3Iv3Byz6GlIilmZ5iEIVMk7JJGRYTFcemXoNdWHVnbUBCbEW8-GMC1tyUGGXa_5i_jBwz17ER7K_W4lXJEcbnOdk31N2u-aqSVMMsbT8mFAIQ2JY-Ch2GDA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj29Kf3ULY3oMBtazi06CcWzqeihnVUAFclkacPcRj1A5BnYVbI_LwG0qZ94ay8ma2nFLt0a96avfSLGwzRNxZxOS1by25XeJmQhYo3-lbe0Ck0wumyIedLvGyxj4ob9_YDcwDZjQ=k-no",
             "alt": ""
           },
           {
@@ -555,12 +555,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtnYpszT9NekaxMLWtiiQhYTTFEKFSxMVa2UZStkPh2JRKyzw1_-v9q2pRpj2lClaNV5wUPyATnxyVu-GqdwkcujNKXeLimoaFWedcFL-RPznmqS1TxjoY2grHv_epLr0DgpnjU6iByKk6=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6slgR9Vx6619StN20OEOwVgkrEEAwoQnUZ2JfqB3YnVjx2WVYTWMgIfV6SQ7ZbfF1Zs_Jzk3Bp3RfuiViLvM--TOy57DdrtgPcEXfXQuxMNtPimL4HCmHkJD0TIHT50djdlukMIE-Lzo5=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNRzoGEYkGSFaxRLurRf5nvKZWTmpuWjk8UtDBEbAvwti-sbA1hoIEHPZrkQ4Re7RdZKEJLuJS_MOZfyAkioQvl_gZhvP9tULzGkSApFdT6GFYQjUTWZoZWGxn2J2N6T5B58Qq2AsynR_t=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYLnHgTtJDWNCrEham4N6JZQzClUhNscvOOfEI8Qw2xphktiUBOISPrPGR9qlND28WGT4l5J6QdnxDcLVG5coGd-HlYYwp0tHCoZPCBu5n8Ao5rM64gP0lN7gYQxk1okt0KVVbdLfXZ9Lq=k-no",
             "alt": ""
           }
         ],
@@ -591,7 +591,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJS1tmSj7osEsfwHRddsR9bGFABUk00PikSvr9ZyEHstYmyAKL4cAjU-eo5NkjN63bYn1SIkfBBQQMX0yktG4N3RNoOpAqIcYPAQ370o1cAbVc-ZZ4f4SfGVFXTNqHCs-jpy9R=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUD4GABA_qY4YpUgns_eDnx4vdAOYTPDMoHerKFwMzlb8x14ERsgAgEi_nW05hunG5Gdu7OzJkgo2R3yKUPFZ0nY1l8mCQP_f3rlj0XTDBt5WDZ5iyYx7PuDbGY-94g558zubk=k-no",
             "alt": ""
           },
           {
@@ -665,7 +665,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiqd1fNP-5JeC0DG1vW0ny4vksmaPZmflsKMdi02lEC-BBfrfmGkW1VNJhz8IaMJLlUYNnrPjgF2YMBMjG_T6u6uoFZynbtO5valigiIqRcDe1Q-Nbb_D76MUyUU6a8sWGEhxak=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgaMbvpLMcYOqD7xLuaVlwZPAggNvqJ3gyjPBCHsGVTzfiVV3bNjWmkLP2zNDEc4M9APU0DIsnWAfvlBbAv45ZMkW6v_jNuL7mt_h2KC0MN7tOc85QxAjw6RphTKrooaAqEw4kg=k-no",
             "alt": ""
           },
           {
@@ -716,7 +716,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whpl3ISCxAqDmF1-cjVqDSF3ef0SvAH3A3XQ4uw59bbcNQv9T30ebRgweS0sX0U_pG88AxHwwdYIRbROUioD9DtoZsjMOIxJJCo66UsVQkTC8B6EE3YTAM9TfaBp0TMnnbwEwzq=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUvlB9pIn_7PZQi6t5ORpk36X85oC-0B7IF24PHm9C9wngZWD9xOUVUrdmq91KvteSfmusiDhDa8_rlsXDiX1H2VSNps1M3MTYZobR_gs8-uqYusTQPbrGu5rnq4c9YPyNjrQ1=k-no",
             "alt": ""
           },
           {
@@ -752,12 +752,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNs-8F04GUCGVchT0RPJL2Ln4SehPkkW0RhoiRLwI61AsLR7WL_n0j5dnHxtodIUq4-4fOkqxvoIpxxldfVzi8tpcrKjoeKWmAAGrheDMU3EB9H4kaUskc0f3v4KEf_ghJ6pJPebaCN7Ob=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjibJK_xh0DD9aAec2s6e69VHUj8erdDWTzgPmJ4slMkQLEx66oNHJSpW0PoTHOQy3GszE9qsYW_yr4lmt0F-UZqW_Je9pHTwO0g4arkW4qT-2wCBFDwIIzFdYgRWoMool514_SjDkofTlE=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9_sLeu0OunHtdLT6AUm7FdX7Kf_DV_YqoQNN6ypSA8z565HKb0b-TPJBe4emQd0gasVKOgb2CeQL0EfnDed1VxBLThYHM5XeYMEfVM4SL0BxsquvipmNfDA7Bjms8bG4agXQjXJc2UkjJ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhyFqUIQ8Dj2ikNuhCUXr9sxIWswko_oMy2QqV9FjT1K1cs-O-xEfhcM5-daYjzaxDjZmQK4Qyl-_2-RMShKY26kuWbT84sJjmZyd0j1XVtgyvStFil6qUw3NlJLOmbdMLlkcqnlL0DzyiG=k-no",
             "alt": ""
           }
         ],
@@ -827,7 +827,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2qBZcuQ0g4PJdReA0e9DKf2Mq1c5TNv2TWshJ-j5xwkXw92FfahIYuIwRz2L67k6NkxseGPPqQwUu8HHtmrhX6-iBowdCYtyq3rcTgJXl1VsW6YouHbgjIg2ZQzAS40nScGqq=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDrZCijnVjHbBYBtPKgi1Erkm5ABF88KIEedrt5w5aJrsYIcTl69M3gztT5X5JPYr4eanUT6_fJdaAqVLvsh4szBrkwacjnCVDPczm7iHfvDnzXlZYy8ZbqMpWPEr88EiTSW68=k-no",
             "alt": ""
           },
           {
@@ -837,7 +837,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglpqIKwoLI5nwkgykxbmC98oeq3M4PJxWc86Fhz_Db5fpS2fw5R5qaDAPmFKzApo7kYgdY0T-HXGSatMNREl3nsHq6L38uA6hyba7vpDAMKZJFsXP82rCKhnlbM8J8L3kWOQvyWA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrgYQHP08_mf9Okt3KjTF-EK4Zl49ak8ARNw-6m-_gXmbKRouJXata4lU5zXlakSlBhq4lXixu7XCNQ59JhfkhUtdSeGP3AGIG35QyzZ3XYl_KEb1sAqmV7_J2W1DwmuCEk_dD6g=k-no",
             "alt": ""
           },
           {
@@ -847,12 +847,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeKyD26Qi7NdPJdTOM9VTAlUsb0hdhEwLfyFoJcq6Nj-mlwU2-J5GSHgfBIYrx6b2N8wrrZQNERmwRZfkaTwBh_heGfHnpP6Fx7_YMLshRiNbv6a43pUgwN0Iv89b5a5Thk1TD9Q=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLOTuh7kja7OKuB1-EovCGbB-9Cyyl_Fo5fxhRJ_JWvrlcVN9qGGnP6DgSvJ-o9VKgklH2d0OFfTMeIcG8PR9aAMCBR182-nrwEgzSKTJ46dcGwpWy44UO4c5dJMhHt_NkB2ZfVg=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeYtLo4NtdHXMk-xe9XISsIofsGdE1kizOq1paW1wGC1j2sQGf9yxRxYpbSJA02TPJD6j7wzBq2J2WAyQ9UILjmh06TWOsAflpK75yeznv5prn8nUiXk7txEpDoXLTFiPLAxcO=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiypfSTJutaQc2foh8_DFtidIjHdAq0Gmo4EEOYTJVUa_3VaeK0kMe3UmEV5JmlnzYfj4rTlNq5bo7PPPENrjr3nlQ7qe5f1VRV9yYNAU4S4VFefFfjhIaUke6_7bMxcR481OBy=k-no",
             "alt": ""
           },
           {
@@ -862,7 +862,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxtMcb_ALPq7tkWIFg8-QfOOZKn6ifVrRLbmXyZ0QtvAvggbrxaPGQGWljQhnJ19HXRUaQc7ooeavfUpITFOYEyLB7SLyQQsNwPV02b9qfBvaEVqblCnKWwQxJKLKqqpNkc37L=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_qxlobcHns1wAOaRncsMtWQ2uUuOz6TRUe8MTbgwee-ens4WBZnbA4D7VsLq5HRsWb82_savA2MJ17anyCmPJFeZqh38wztlKaDoe1mC4snqRWlhLdSR9Af9Z0JdsCgM6y83n=k-no",
             "alt": ""
           },
           {
@@ -903,7 +903,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh25cSxfE2uNAs6ncae6H5zt4pcX1Jo1z-_GaANg4Q2H184TghZIVbnSahChhWwptJqFmrYiZAYTGoOus4xj3wrLvNEfL98O0qZJK8fbaTy5XftYUN308ruUpVG4vqZVJ2ADmeBVQ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMSUb7siicaDA6ZxFQQ2h_K2SNWtuq0EOhIBWZMu0cI2umb5m11WeGMF-ZjS5wbYlmTvl84OKzmiNHDDMLnXjoZpjH6qdN5zyQDCyM5v501MaHpmNWLqikDNdUOkyf4u75qW1mLQ=k-no",
             "alt": ""
           },
           {
@@ -925,7 +925,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocKXGFl-_dCTG6k98U9bqAcO6YZHIuRQbGAJFXOevBGT1U8wvg=s64-c-rp-mo-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "a month ago",
+        "relative_time": "2 months ago",
         "visit_info": [
           "Meal type | Other",
           "Price per person | Rp 50–75K"
@@ -968,17 +968,17 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjbRU56I6bsWEkUPZaZd-uptRYnJ4hvZjQ1Uc7uACu4z1tyxkI0zpnm-N360VoP1BItvouyvkULG4oy8csb6eXL_QLZJxo5kBjxrNJqItnGsMbooH5REpwH9N9QIYh7n52wxPBk5X9Bh80=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgaLKrCfRx30F7ZZHZJ5Yrmoh8ebcvi9zXPN4dURzFeSuoxDSK79YtYIRS5NyXMPzGJuIp28rDJwDAXs-SlpVN0u3oyfw4TxVPqdIavbTMU87uNbPgyuyOGo7FyqkgyfTmewrOz99UgKQQ=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhSDZZouaXk_iIgaWiyuh88vaspzuvbUdkhh-4_mVftkcMdYtZF8qNMhwm0olOvLEXG_8nFutkSGcfcWTel2ozW03jzQLgVkgsEinOXJzt1khpoRrFVxsB1ZxoQfJvfqVBwlC-lUXjMWBdP=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjKrgiJw97fHU9CNHsnd38whZwIgdhfRLu0_loE_Ue-u3T8GfLaoovkDnksAbvz5EWAz6IOAvp_Oib3wkna8sS8RJGe4jKFBImLX8Iol4-JzJZPagt3ulOiw8GdG_QL-Zgtsv_Tuts6uQuz=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCfq1w3rmmTJf6A37JVhkQQGg2jK6ZjiaRCSodHUN7yxmCFhxDTZ-giH9erloEtTbVAH-iGYjiZ21OIKZi4HlvfU15jzxNW7Ng50t3D0mn9nCHNPuE2kRn0HFl7uJhrk2sO0Bd27LuFm1I=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbMoGk_gxb_KWd6Smq4Mbvj-aJmPC4maR04MTRBMluou4yykdsVM0x2E77eqGavDKTW7xFw8_Jep4GIGxcJXzFLKw7-QycNIQnShCcqzemBpwXT1ryJfHUxarmYizXxOAm7y27BIwscMCO=k-no",
             "alt": ""
           }
         ],
@@ -1005,12 +1005,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHy-zPwy70BuR9tvhe2UlEoAUVqBwax-kXV9Hz1Woe0lnN-Jqs32Rycp4u4zkb237oJ1fsLe8xOMe1tBMVY4-T0103F8lrE90u36ZMT8zRXaYBR5_AWprEMgH9jpxGcX87TBfa5Q=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHw0C4Vnu8b1bv0C6Bpc4tjC9BQH9O06U4c3bP94wAOXVbIlfzBRsiaSInW7xb5__U2moju_MknNagw24y9LrVGHUedoEB3hVdHgS9Hj8szzIMT0yrkle9ErDbD_B9uorxe4eU5w=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGvBndnpQHNpwdB2eoG7aHP1MeHJfmxI7UnDgs3wd1AqKO2CcjZW--Afec8tQvCtWB1jKrI4yelYUgAKZOAjjxQAit8vy8GG_vSzIXf1Mlbj2oyoQbfFCu1PCR_T9Q8-5NHCp-=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghlRbxx5TGZcvPCwrXPF_dHogiIGshaEZm9UjZGB-oWUW1zM9uV2ErH6r2bQLpp-CF4Rri69Tprb_i1Oli2mDAG2S-7kjfK7GeiPYz43-vgE5ET7XM0TcFYRTkOgHXrBf_AbJp=k-no",
             "alt": ""
           },
           {
@@ -1086,7 +1086,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbqHGVGDaDAJ9HKamHiVlg26fQpmV0yKsG32dz8SF5qlMpBPxCbbOPrrN4rVrWbp2G8fG72OjT7GA3XkwtHEXaH6RP8qsNzTnqrxjflK_DnQ-3AZ0TWXYDy-q0brascgPca4b9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQB8PFbRXe9YDZnkG5SfshEp77xOSpiRYA3kxoKLvfeQe873oi8bJSJ2KtqCbnbNJXV72xwy3HFaImOEduoa4e33DKqvg7902Bo8LIQegAN4xy2zjaZKtMoTc72zzIHxXnf6co=k-no",
             "alt": ""
           }
         ],
@@ -1154,12 +1154,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgxxrGN0Bk2FNGITcCOKcahbEDUGrgd2c9T-V4Nvj2S7PpVFSnstE0m4DAyo_whAq0zN2UiWIfEtYUNHdfH9v2e32VIZoKS22JLaDrGEP0IP2xLo83k1GclC7ymXoBFLKfvj1vw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglUMnA4HX1Nr8Uu5dyq-ZXX0InjQ9MV8GG5aEJGv25QiJMg8H7Bq3D9iI24GiNzGnK8KKvBsUIVow82N2O93b3gYtZh5RoQ0Zgi6sppV7YpSgR9ne0t6xVsQ66G0ZoZ1cLOQlV=k-no",
             "alt": "The classic aglio olio and Lychee ice tea"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjddoPaol5e0yHx4_bxgP7CcP_rWhXvti4yhGQQiNQUcJ0BXTwA8mYKkEbos50bG1CwzKH14wVkXvCFkg7l22e4-fAuqdZv7apBv5X1VDNEbvFNUHgEL_SsMXGlrVZCvgXyrbjc=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOYzuifYaoo0dYNk3cE_KR1rn8mNMvDl92vAEPcv6GwA2EOxfRMmXzs5hRFsFOf0w4NZAoD-7QKFCYZ6A-3LBt3cMrFCUsjba-X2lx9rRZtsMxdxBJu7KJFpStPrYCR8Li7k_k=k-no",
             "alt": "Glazed Bacon Croissant"
           },
           {
@@ -1169,12 +1169,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhRuo4PVtKn-CJGfQQgiuBKV1cLCDL2-AO_cBeZKwEICBlhtX7GuPL30IBk6bBT63nZh5M5pFaOB19VGtnYFkt0x-KRh0g54RcLCQsxYIwHZ3ICGjEGbPno3zxF0vPWRONkshJ5A=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_SPPMcqGTmtp38Twy2jja_EIvT6wbeVGn2Uz2ZKy_pkNcxBMv3uWcglw0_Msdy-vF-EyMhws4-jA5CmCEPmA9OBPmaNCaTxMEPKOz6Ihjlfr4DJzNFqyc-wf9bhFKNu2s3QDqVg=k-no",
             "alt": "Nasi goreng kecombrang"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjt3HpYRAPB__MJB63OXFKorptW0cRGWKE13X9TdOlZKZ2CrlUgzqeUB0re6q-fegCF8GyvklaQPGmuFWGETw4pl3IVvfgkbBIiMz9zdSGLqzGsVe-nCLpwtJ-S0jN8MBi_7qY=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfBGa82gnvIUyflF7f9IVnqHIvyuKP8px16oUbD40Zk7_la1Tlvygpd8v3dnYLUkwBdstXd0CePCEvvjH9AyOUh2e6mxSTPH5H-LeTTXzOSm-wnf9r7T3JIiyv26ffwYj4JLc=k-no",
             "alt": "Matcha Latte and Violet Breeze (blueberry juice, yogurt, lemonade)"
           },
           {
@@ -1225,17 +1225,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUYDLm9yV1XgD0ptK-GHeFY6XIhBcatvGz2i7EWb-XVXdjfXaeL8tSHoOH4V_P0DN5sUTRx5LRqZfJsd7vK_fJhW2RZ8d7swJg_2qROCUnlju-bY2Hu87sfCkNaFpvf30B-Dlp=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgkfj_AStrp8fzLtd4a84opS_kk-n4vaevpDBKq1_ox_zIcWqM0jQKuIhH_ZjXOrMJKWeutfd5qOBmqoBqw6V0sF-_maX7FAe9EOnkAkwmK5s4mnFL89BlXhgJbmz5UOdTSY70_=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgJs5f8aFqsGn-YBN8BGlS4ZsrYhev7sNTKMMcYlyofrJB5zYTYFfvtqylMAgmUlFSXpjVct04ax68EelQxdBFvNYD8GTy9gtn1xCdWkPLIZTSF8kXz6hHCJRfopCHW7ZIHQSM=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wig-4_lfgN_Ekm31E5g-mt2B_YoY7FugffKvnl-r6rvdO5z3ewTeO7hUz-aT2xS1IUUIvCo2msS1bPXbgo7TPd6vLqj41D3PtSw06Wg2pOtXmoN0bV3ZyA2620s8VI62N3YzMc=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSJCoXoKO0waryn3Wr5QwugkOcraeaWqi3KwjWSpS98cvWr2kjF4nLcAXbD2Wbwbudi0Et3DkJQU_YpKx2JDBbvASdr75eQLXCqz5fBaIVJ4rcOoESX7QtqYpAXaBuRZMmzmRcVg=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-iEqlc1ZIiDq-sFVNKhms-UyK-8NDDZjBcsFnXL4_1INf0ygfr2SlvNFxNJa-ju4wnV_5IVSHIOV5D4mVdrvBqDzOj5dZ3eluisX37-dFnwudT4T9DvNicxI_3sb5RZjHiySrdw=k-no",
             "alt": ""
           },
           {
@@ -1255,7 +1255,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wir8OPLgtsi5g8aAxzCKUM-RdarcenmO5WieAMtvEHl3JSbkbiCogvZRrk2Wj3vBLzEpvGH8pnPAsAXCE7BDa5VBz4MeKm4Be01XHSfqCwnMhEkIF2W27pUs8y683lUKwh0aT8O=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLJWcokQlstBFYXVk-oS_JUBS_LxBvnm-nRG1R5YAERwuOxOIktAjNvixm6tS9sm6pXRsInrbfjyA7ZB-D4rACY1KSRZv8mdrexppKmiBmNT_f6Hf6Ah-HZPKSINjnFHssLVUz=k-no",
             "alt": ""
           },
           {
@@ -1265,7 +1265,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjc6ugZoxHppCMYF6xv-Z9-539H8T_Xi5_YOGy1S38TE22s2OqS5-xo23ZA-1W38UBow4HGl6J4ix1FqGx8OTSi9fcflgxorfTDPhEdVGQHcyIbBPuYrviyNI7s2RKCph9jo-6ruw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2mNp4w-dXDv3hN2fpzyhBcWjTZaip1wntIV3l1ExxA9c8kmSe5I0VcY1VYROohESrGvxeeJzcVTnt75qOL-q0uXknc5V6bgn1hY1czuMx4eDATy16ejlyZFlBRWjS4JAYTki1HQ=k-no",
             "alt": ""
           },
           {
@@ -1332,12 +1332,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_M6hIlAbwnEzeglp2OrTs6J6nwfI2LAXg31aHAMX4T5tYQBNJ-RzKCkiulY24gQtmIvVMs5GYm3Up36PltPzMzphPdKKW_CpdAiUamTVbKeQg9dB6zHXff6XxvxLyx5rcItyD=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgafTczFPJPEIsQalD8Yyv9u1TUXaXYn-Q7iO0uks3atrxpDSgQEGoCTF4Az_s9ep1XgcryWOr8ReBLN7y8-i0Qb6qLZEejD4x-GB2WY6JS4BaKzoTs6BUb8xXvt_4nkK4sXhg0=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WixBI4Wl0-cSHn1iE1C4JFjkhQ4rfbTW0etsQe4QPPv5G3E7c2VDNPtVFs72hHJRypn06N9p7GsyPTCd6-i5G7ZM2zTB3Z9Uhk3ZKoYUb_4qvU2LGZ2vHc7Fjas1H_YFcsmzd0kIg=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhN-86dFQ1KAuykhqagA05t25oKPcIrciADOB1qW0szNi_SnrnOvmhbuqdi5g5HhChiA5MwxXr2ezdbYUjvj9yWKhcuJjqGMT7IDkN53qk82LKGF2WKzhYywpy23u2xJ8D98HhF9A=k-no",
             "alt": ""
           },
           {
@@ -1373,12 +1373,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTIwt67Q7B0USP7gMch4-6hsz3tjkhEoJljofBMoFEZycGweSpjNWQihnJuniinvxTeW0yQvMXSXf_qktfm2uJL8-wHUntySMnIUGSFEx-iUFnSgo7fy1DjH7njWKma89kmNeE=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj5pKA4uK8-UDuie2F4mxmcLz04rHyMEG3sl60l4V9rWc5kDmTZJgXe6_gt4ZFXRfQwR1d1LUzrZgC09373LnzBZbIZ20rWDY_EAmXNTRTHEiipgnDcZV1cXLGWH-OyFSAGG55w=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhazZXPIN9l-meYKXirKageZ93P1KhEUd2oZOCkMQYIYxs-u2kiszremWZqsq6flpZJJrPNGn-Am4oRHvRaP_MWmWmi6wIlGxTrZFSi0mMzQ0sGvxNm6bGwvEmU1-3scAc7HamwdA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjwl7lNozd0kohHLNdUjvV2UGJBf6ZtFkPgQdLNRPwHtTaHPfbF3bep-bJDHfm3vdwvzQ-LPGEsRd9qO7w5bC8YAyqgf4uGKAVk-6W4_odGQJVESzOotKjVbNnxP_x_KH38UZCS3g=k-no",
             "alt": ""
           }
         ],
@@ -1479,12 +1479,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjf5DPEjclf7naEUb7kXSD5lMPel28vcZp4Hmj3Xm78d54IMCrZqnjbwOosITvhNE_7Min-LpvPlJ9_QyGyQnJB3x4bIkbQ0XWrCkkB5guLbtKf5d8WVdNxfxiWUhXEmAFjHZZJFQ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_B4hm-_dzXEuw_ATctaj7nlTXqvICHZ0Uf6dG8r35fHqo3CP8e9wJZW4ee4zHx3YmL_pPWxzuqgrdjUP_8C9tLxgXvqpupyQwPjI01nIn4dQtP9FJ0lKgqEtKulpT3_rymCqOuQ=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_iy8bODhMMpDozfPkZXFkQdFAcYYFMqnG9TXX1pRihEtRGPTl9Yjr2InBiNGIPsB8vXLyN-wq1cksQiHy3BnMCQq1smp0dRm_mhkk2ywIbBTBqAVPCc_Otjg3TsL9x-ZD_f4i=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCtfDucZgwBUXaLKSAcamGRKRKB9OpPidLb25Tg6bAD1bVaxftN4dACNQdg618uKwyCCEVXQQgorxkDeURaueLm4PzaG9E63evC0dTu0xfu5ZnfNvvRGSqJ-SN6u6Bd1g1Ml4u=k-no",
             "alt": ""
           }
         ],
@@ -1545,7 +1545,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRssrAW94K2iObosmv1UKAgI6-IUoLcO1v0xOPkR2H4o8E_Oh1N6kRvHdXfA4GKxdhNhETRK-ZnqS6l33a93ZrptyNXu5XXDJCgmqMpikQfi7zkiY4JHo1WDLAzMxOLrF6WHl-mFcA0TPJ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjpibQRK_WTLx5t2hpU091GhL4-h2zJgYtl6SkP-_ROZS1gxi393KLOWJ9JeaMGZIvOFeUCxpyCucldOe7gl21XUJTSIqV3oGm6W4l7ELVMz8jDL67p1RWuJdlOXmYTWxl0AzwvV_hqBL86=k-no",
             "alt": ""
           }
         ],
@@ -1572,7 +1572,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgncWf5CRidYXqD9cEUcXpuV793rg-EjuxHpHgE3kAM1mIgHFaQyHhcaqhDiyJI1Jzr10SC2YRc86Rshyo9dLjTfARTFMQrdI1qCc1zQJm4W9NAFFSohQ3cv2xYzc1oVrhmHiWt=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLi4ra21dxULOIaaYFM4ev673B7KWpzZRmYPLJIUg_4R47XIVq_pWzJq0zCBuF7c-X_TM7tL-o2-4KYbO3Bu3FffEELga-UQ8kkla-pMxRAmtSbACx4lQvHnHFPJwcEGL6Rawo=k-no",
             "alt": ""
           }
         ],
@@ -1637,7 +1637,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIsZTuhqKue_P8NtAJYLurm1ZzC4P3lJNTCEfKUGAL6jBtQmjO1KmOllg_4Ik8A0kczFjrNBR6IZ82Bq8bUqcM-NwMkPC8mug3LW2-hw1VBcrsJpOiLaB4GuudPvdPe2QWrn9PxA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGg1eIiizOPZ1_tla6NRItNUWgyMLTXS0zXlsNuM_jRdeyR6fNLHsG-C1CMObvWUrWlX6CKVWBlNWUfATazZ1SybFOhQ3BNI6ThYgUN11X-6dXLmUhoAGH58gCZBbNzcsX65pEWA=k-no",
             "alt": ""
           }
         ],
@@ -1704,7 +1704,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjySMaRp5zEoPgnUOFxpsWOKobaPFZrh9C5zIWAwLa7sXExlv1W2rVSyPJaQFNtEDprDZQhAh6pgggTsELcqw9opGxt-VLCohsGelrvDlUjnSrBzd3AHoidCiBki8kyyrYFPJvE=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whiy1wswN5ZAHDdbtMI4S-ITZF4qFKQjKZ9K0ubE-jqMXrRYRgT6_CBU3KjULcGIjdftxwRvZZjwivbtzunOdr5scQHoL1EW7Yq-7oDN_QAk8JWwExAsc63Hr6qjV2K-SlA29t8=k-no",
             "alt": ""
           }
         ],
@@ -1731,7 +1731,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wigc9Yu-Lp6_gfyMdWdjGBg0ZvdkpU3qG5kqjiZ0dh8R-C340LU2pS3kS-o0I3inrrhPfr0Y20LxA89UwjMKZi8Spbe_ceQ11LcEC8dIPNCX6TfRsI6nulJI9kXFuujnq80X0vt=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgwhxtdOsKyPq_i_okXWF-fsL_D20qGj4_y8UvJwOKZbssb0H9BY8RBJodd8CQa5WmqSOtgGaO6hrYeNL1e9j8980-3PaeN6QYMY_g-SvIGmKnaTkyxRz_yC6_czzPvoIU-ZsVX=k-no",
             "alt": ""
           }
         ],
@@ -1765,7 +1765,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZVn23ErSRXLBSWamv4NGhtcLfCF7VcrgpA84HiMhVVulF23yr6QARfP9Dyjb_qYtYJOO95kLvEVaneRS9eq9Q9TncjKcP4lb6-BPOHgODyeh_T2ZzPDnTzqJmMeqRvMrkf1PO=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiM9_9reg8M9e0rWV2vsayb3nyubjthULFu-T2f8jE6sQgqyJVWJZauZ1-lgaXwo4TI8zq3dKNP7CPzgsbCv62PeKj5WSpsY4zNNUrG8cuw2qcmpqJoEefgJIXZQQWP9WrcZYR=k-no",
             "alt": ""
           }
         ],
@@ -1819,7 +1819,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-GqBT-R9Lw5FiJleK-HTlKva6LFXcZDJDIzG6FwKpr0_U5A278vnG6Qbn5zbqR8nX9V0wt_gica7yaFtaBSxmBHX9RRdwWBlXmYOcASK0kthIxJ7fwl9siHtk8qGB4asE-u1l=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjOYYr0XjS8I53WwZbxfD8AryS3fzQpnx12X9lHoMEI89d4MHeho18DoYDuPFjRf2PdJt5eSjcAkfMyKJWjh7syz48YZWDnA_Zbh0KwMKsxQOUcKUG9XlPBjsKWWFVrx1rodQv=k-no",
             "alt": ""
           }
         ],
@@ -2073,8 +2073,8 @@
       "lat": -6.1971966,
       "lon": 106.7246496,
       "rating": 4.900000095367432,
-      "review_count": 277,
-      "review_count_text": "277 ulasan",
+      "review_count": 285,
+      "review_count_text": "285 ulasan",
       "phone": "+62 877-5794-3692",
       "website": null,
       "category": "Kedai Kopi",
@@ -2082,12 +2082,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 21.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "08.00–21.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -2123,6 +2117,12 @@
             "times": [
               "08.00–20.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "08.00–21.00"
+            ]
           }
         ]
       }
@@ -2149,7 +2149,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhEchtLw8Zl0UKu7V3vuMJTYCTClaaLP9upr_dZPpx7k7EnJr33ux5jL-y8jOI3NIdB7v5S5UqilDhZfRNXPLgKTKxEtXiuYxx88LQJ92iH-kUFD159SeI8oFmTtK1KYeuEP4pYlPbhU6HR=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6ea6mo1StmJjyorx8kamWZBLU54pz8itirWTHGAK323kctDt1xC66wUDEyb-9Zxq_jMeKX0X_FGhhWxpdj2t1HrXQA3ZY3C5y8JtQi3ErX2AZ-IeEfD0omoyCq6U1br3Bfr3DahET8rEC=k-no",
             "alt": "Fried rice and roasted brisket noodles"
           }
         ],
@@ -2188,7 +2188,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWN30cdnbNckpiuSMTp5CnQJ9Kky1XJuWHPP_jA6RAc8Q0zxnWDmg=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "3 weeks ago",
+        "relative_time": "4 weeks ago",
         "visit_info": [
           "Price per person | Rp 25–50K",
           "Visited on | Weekday"
@@ -2206,7 +2206,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjC7be9xTXHhaG6AGinDFsq8FRrXhyxF7sn9ibuFqUwrDECf_VwEynNytCMy5U0i4WctHrDSlapKm9Al1CKYNKOIvLrJl8AEk0Hg9j3gjgR1OId8aB7Dxpmk2iSSP1UfOpi62Vwl9-F5G-V=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh61zYjMh1bS7MUdry_YvbnJWUNj4-05AKqKRud0riuxSVQl0pdcTL9c8OLBa2hTuhYtMPk1VwgBwB991KGj6H3hZfwTXCNM-E8_PVVlXN-wQWyj1QhCkS4ZkO7RH9JiquHZw6sk8MCNG5u=k-no",
             "alt": "Assorted pastries in display case"
           },
           {
@@ -2216,17 +2216,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjC1d6RYjfb9Z0qAD_pvNYH2A5j7WufXeVFUAzwPUQK2cY4B4sBSk0WZyexjI5S8-8eAwqsM7luY9K3LghmfLrQJHC0BeKLxFcqSGYzx8R_DNw70irAzE2Kz0Ls03y0LohB9uYv9rSwGKWJ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjTR7LjpVg__bi-3KPLXOl30iIXSzBWOg8ZIhCCBz2EFTL08sAvhwr_idw2MkpQHl1ECfMIkc-HBnW1apTdb1dgltl-lpzKK5LBUqtv-qmLexriYwk4skY4mP0pZ3ryiGFZLAKLb7mSXt6n=k-no",
             "alt": "Outdoor seating with wooden tables"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgR4RaGl6qZ-4GzAqUM4P-RnuOkZjxz26SGLeXVjJqrl3XoT54vVwxTq6_iCcSx9PAI5lbtJnjoSmCJfvPrN1TOs1df-Sc7nn5BlobcgXNdY_FVBU-IPWASARU3d0r9D-fqXELCYGeyLzQ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXG_9sn0rn5ZM2TdIYII_TR0jG6s-h_k6H9NN_FOHVME5yEjGRpeS6rU15LIXCJ5JfT0uyyxOB7zXAwj7M3sK-_kL6Lx36pa7g6cWU7Qty9nb60RC3htJSQJecsGKlz0WTTG_NgKk3db4=k-no",
             "alt": "Lychee drink with holiday decor"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7nSDAZYLv2OYv_0cEDCqg3ijtehkNQr5TBuYbWsHItx3h-D774FeQH2ITjXK-O5FwJOLD8wgo3F-3MbHFyrP7jvmUnNYaIkqt1tKVyjxSGlT9BpFSR0S9DwSyQeElBMFQEX7sWc3NXP-D=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WituIlJ_W0dZIsumRIDYBPW7q4IaiLDy0_tqbsjpnVzNANFbex562cQj4pD9o0ni-Vfmbzu6W9tJDaEFhZsdskzmu95C9TJchzXIAuFEdYU4NXGfXGf3RXlB6tJv_9MMwkTInUc8vQas8NO=k-no",
             "alt": "Sweet potato fries with ketchup"
           }
         ],
@@ -2267,7 +2267,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjckpqycZaECnd5II_OiIUEjXkJw5qJ1lBVo85mOlkTwf7GsHP4twLe49tBqDLWz0Ug_HQqDJKWnYprMKQiSvm54o98vWVaNPTGN8Dy23f3GkeBTfljJoYE6J7fJj8Am8BTFabXvo6pVZI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVt0A3ElVp0-NMhNePwGdy0TllXD-lwEUgUtMnx18fhPsDQ1ZKqxsixalWvlAsboao4JnPdM23K2cKtuvzDSONymBYo1uRYILoeytQkeh5ETgAJjrRwlF6sSLaUQOxvlIL0vb6pT5vi4Q=k-no",
             "alt": "Pastries and baked goods display"
           },
           {
@@ -2302,7 +2302,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whbqp8Pik3B4ZEwCefRTPqRKALp_P4wN5Foa3BpmCJkAJJkYAuAPfCBnhzbLF_KNyn8OvJpasY_fdBGZp6M00jgCbFk_EyYfWHUzCbfvSMDV9R-kElGo-ljNr-YNDJtgVlsagTZk3jNBbhM=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRh5l5BcKZLFLOGzWoxWdPpCQxQEptsqDMUQg2WDlL08_2OPjp3ImuZkT1A35A5Xodt7Ov3FlYU0QFXevxzcGPg5d8c1X9N52GKaVQuEuWMLNUwSApXsaIdFflIboCr7eVzYIOJJ0ciY0s=k-no",
             "alt": ""
           },
           {
@@ -2334,7 +2334,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjuF3MiAScFWrp51JPWugPV7Y4kESYRiwLa4qaog11pvqLsHXzmwwib5r5Aylw2eeR_5Phqlpp2fKLRYisZHEXi35m-wI9no7fefBoh1-mFQoAVDNNX5ZXJ4eh48dQ0yewC3z6JBu4OIdVs=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZ0_uhJtfzL1dRTAij5cEzjcuaS9YFkPrsecVHbPGUmQk4bneE2M2cPfqYnx3FGtxvbfccHOL0x6lFVl3unpRMcvfaDjvKlqix9YspprAE-DDEISlQQvtGFCY-beIY27l0aHvu9eby0hov=k-no",
             "alt": ""
           }
         ],
@@ -2394,7 +2394,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFudQ9aO-UKOyUm4UTkqexJXnjzXVF_r8DrVjLY6e7u_7baiLg1nepQDiKFKL9UT9th2zt3A3tOVdJpQo2tqZclowTrn8RNtlNuN2vr3couegB_Z4buXMrTV63g_wQFoP-RH6mBw5hmD_m=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEQfdHcK7zDA8yHaMhKnmo7hVWyznP7n9dMoJQweDnksX_XbDr1p2LiXPtZy-DxHEs7Mme2ErrvRQATwUDGFwmqHVuvDvBcxErgi0MVOZvbIdVCjsXLBZuC_vXz6-wo94VtFMlv-ZQ_ROM=k-no",
             "alt": ""
           },
           {
@@ -2404,7 +2404,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikdNXz0CMBefjOCsm8CQmAHWvZ5qo2aRUnTyQtbFrDuV2o2OwlikogmPqYdHpgHTjdufOWMxP1hqGWT4tPNxCu254pondsAK1jVZLjpLYSFfOCSc1G9zz9jSYe3Y5w7kSOZsBg0KkPtMG9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjqskehl7LQU7cRnldS-2-kfyv2xALG3cVzGFNcH7K825IrtHwwPNVn2l97GKxCSpNBZGe28ME62yU24XRhIty3cUDrCA9x4wTnYxZYsQ7jbBpul5ZoLOq2CoA1hsUWCFZyHSvHyF6-CPWu=k-no",
             "alt": ""
           },
           {
@@ -2440,7 +2440,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhEf92y-vojpe3JOOlJcj9m3Q_yD4DUq1G7Y8y5oQmz_iYwQjwA_9S4aTZB5_9b5n2m7xlfHrncc3uUhkcT7EOhzeNueHjUzlylktGIJpxMso9fONd9P0LqqNlXMtmcr23YSQNczpbqj4NF=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhE0tmaoCBGw7rgAElbhIMuRDWF4hT_ZLQf5uIz9oTUGebDkqrkP9KVxTk5qmqhDAGt_eLbpKMPgczEpvU7RmrqzBR6gY6hH7eQiS_VZelU61KSYqHPKCrqdEohEY2_Nq3SSXEYXe74B03g=k-no",
             "alt": "Nasi Goreng Hanny"
           },
           {
@@ -2475,7 +2475,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjT4TSg6_hYPzzC8tR4COiAAsJkbgxDTWLjVzOSfvX5L30l_KmM5LPkcD-jqmA--sm9DkshQOpIieG04CXbj5kyCdg6CK6ekajh6AO4iM8ykzN6rgw6hMBPZ4ejpOnh11-BpU9DqIQqzHK5=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjG8UNbEk7oc-kx8oUCoiXwmbHsZhG5L-8XZ6F9xtPNZtDpS34X9vfygmPb25NTDwXeoQiH-UJXP78BmHeKa09TLjCGTSqii24JnK5p4lE3RdhOrRYr1_HN-5FPoFHeufCwMcUL8tK15w8K=k-no",
             "alt": ""
           },
           {
@@ -2485,7 +2485,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjU2wVAA9u8IvOgnpyC2mpwqtAio6iS0T4_EqriFhV-ugLNHpGWmlrDhZfZVyNuqz1sxPFPmD3VkAm5XdI4yAhILh0ibRdSMszHoVCA-s96waijpZ-_ByVtlYIYgi20u-BlFcZnIsCZKUs=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgX9elKZpoJlwHbK8l4Exy66-fY-1-ZReG2hXqQddErcKLvjss_jR6eSQpFY8S5lHAVCNDZ2JGrcwgc09gQKojvqtKmU-NdfdXDRWU6-V0sxR2-36Meek-h9mKOGNJZhgBARXsBN7vIBLIA=k-no",
             "alt": ""
           }
         ],
@@ -2620,7 +2620,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1NHwV4-YyCjCszuKA0IMfK0VhYccTGJYPgSpOsqGZDBuphuClObkZz66S9r-xdei5XRexBUM12-uIJX9UaXOpp-Mi0Eg1tEGAZNu6oWlSWZp0uDJprvs7aZ3fBQfybq8694Z5_rqjqNyl=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFz3CaYSJkI4AE4fXFg6PVZqxgLufiCQIVSrMI8yrc4QTg14LppNbITRaE8-Z6kwUnVc9lYWi9CeCX7SGYINmfhPt0OnmLwNKuQkd9c-YdUuecVqyA0lvBNYNm5ki72cB-EwgRwvFch8tu=k-no",
             "alt": ""
           },
           {
@@ -2662,12 +2662,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKmrM4zZ4u0d3EhmRx4klYkAQRX0PnuA_INicNo49vnEjjgMue0xae5zPCkbsKxsktDZLS0ENqTItiIPLMEpcJCOAMBvNBLoC90p80vSKWMIwJWmpXR5yzwBhaLOQcdLU9q0F3yXvvLds_=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEEH4qCYFNpuL0BaOO4MbHHA5yCN7Nfb80Kein6UurKNUkYEfZXzkih9pXK7PPHZzmBS6CpASz9HaWQi1Vq-CWhkUhcPKmRyZeG2E82LH60QCcjnrg_cNzz9PVA9JdyrW_qOfBD1RHrMoN=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPEhofCoi43eOkIVFYjuv2JyHFjBNAKMWnrfgmsRkXDAp-DtBMZaQ6qBEM4CDzAdu2nC3FyNRlW8_w7Lmyi-yutsa60t9bxoe7ZrDf6bUzg96ZCBOJi7ljbV6Xgc500LHGZZUPrHLSByFr=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqVvxPcFEMe4HFgBaEIIGflkX3Mcnw4w7wrbF28vU5zXhNN2r3Dfsy9HEAoIa-RbZyYUIp3GbiPr4h-LzWxDvvTxJlgg0570Za-LUsrG-02EWXtGsTCKKJsjHIhu8cIMduoH_e9fItEYmR=k-no",
             "alt": ""
           }
         ],
@@ -2694,7 +2694,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-VFGFUY0aQ-Qqdv-gUmrDPQ1NHwNZ_Ghpx5Xywt6s-p53NP3b8Kh1VfBb9k8DZMIN82BmwX_xun4GZHY2jrUnLvTswu34SNFWjHQDib_N6pGGQPOPOZzvt4Rtx-mYph9MctT83Sf6O5AY=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WisSguFOAA4kvVMqoRazW6SzpT05S4Jh0KNt08FmptOuoC-IXJTnL9lUbLraI0zOjak4lxaPe_eJbi93q53Z4EbkoFShi0e4uTHpq0_D7y2Bt5ATUEjK34I3655nxvcOwmkpfn8a1_LJ180=k-no",
             "alt": ""
           }
         ],
@@ -2724,27 +2724,6 @@
         "reactions": null,
         "media": [],
         "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSVE1GWm1NbVZzTTNNNFExSkRXbWd4WDBwT00wRRAB!2m1!1s0x0:0xf4dbea9847ed7184!3m1!1s2@1:CAIQACodChtycF9oOlRTMFZmMmVsM3M4Q1JDWmgxX0pOM0E%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsYVUya3lNMDlVVFZkMVNVeDNaSGxXWlhSdVNGRRAB",
-        "author": "Elgan Darrient",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVV1OrPLxapkFW4CwFVW5vmi6a-mnBrWF73DuOZw9xmoL6F4ZUU=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "3 weeks ago",
-        "visit_info": [],
-        "price_range": null,
-        "price_range_long": null,
-        "text": "Very nice and the food was yummy",
-        "extra_details": {
-          "Food": 5,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": null,
-        "reactions": null,
-        "media": [],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsYVUya3lNMDlVVFZkMVNVeDNaSGxXWlhSdVNGRRAB!2m1!1s0x0:0xf4dbea9847ed7184!3m1!1s2@1:CAIQACodChtycF9oOklaU2kyM09UTVd1SUx3ZHlWZXRuSFE%7C%7C?hl=en-US"
       },
       {
         "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkeVNVSjJUamgyZG10b1dVOXFNRWcyVVVKWGFuYxAB",
@@ -2809,6 +2788,27 @@
         "reactions": null,
         "media": [],
         "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKM1RVRk1lWEpyUkdWMlVYRk9PV2x2WVc5aWRrRRAB!2m1!1s0x0:0xf4dbea9847ed7184!3m1!1s2@1:CAIQACodChtycF9oOjJ3TUFMeXJrRGV2UXFOOWlvYW9idkE%7C%7C?hl=en-US"
+      },
+      {
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsYVUya3lNMDlVVFZkMVNVeDNaSGxXWlhSdVNGRRAB",
+        "author": "Elgan Darrient",
+        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVV1OrPLxapkFW4CwFVW5vmi6a-mnBrWF73DuOZw9xmoL6F4ZUU=s64-c-rp-mo-ba12-br100",
+        "author_meta": null,
+        "rating": 5,
+        "relative_time": "3 weeks ago",
+        "visit_info": [],
+        "price_range": null,
+        "price_range_long": null,
+        "text": "Very nice and the food was yummy",
+        "extra_details": {
+          "Food": 5,
+          "Service": 5,
+          "Atmosphere": 5
+        },
+        "owner_response": null,
+        "reactions": null,
+        "media": [],
+        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsYVUya3lNMDlVVFZkMVNVeDNaSGxXWlhSdVNGRRAB!2m1!1s0x0:0xf4dbea9847ed7184!3m1!1s2@1:CAIQACodChtycF9oOklaU2kyM09UTVd1SUx3ZHlWZXRuSFE%7C%7C?hl=en-US"
       },
       {
         "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aSlMwSjFiMnRzZURaU2FWUlhNVmxGYzBoUE1WRRAB",
@@ -2945,7 +2945,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wib7kjuxEQmtPEDcjoX-j2nMz2Tv8bO1etZxXoH1Sq4MJtm0MbDNMrBOeWlHvYhz6GvPu6_H9T65_pwOn3H5TRbgJR01JNXq2ptAMVD7qUNUbW6DItb3qtNrSeMKUQWBpyhoqI8pukejCka=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcMjwQ-DxZSfFjHCCLOGUhBV4K44qQSJhWV3201dHx5y8GVMJhe1oaeYs87wS_0-zPAZLstGkTHA7lCghp79Vz_GSylEhR0Bjnqq0cAuAQjSNXnFqOTHCvS6L2X0u9qzsrasWVfWYDduZv=k-no",
             "alt": ""
           },
           {
@@ -2981,7 +2981,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whc5FjwC0m_zfBjF7dH_KcP2qfO12rAo31bCDCGkl2x6kn9xeXjbf6fMYW4dxmtJa4jpx6rc2jv1UlmOa3lEHbAir5OtC44FI3e7KXWDFVyXTDp_Q-zb9uixnfq9T7pL1RXiKyXcRY56DlA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEn3yVPIjNX-PbzN0zQ3VnwsxiR5g1-s8dfFnoCdgulbk_liDE09lfQpWiK8gkddMshEwzQW7zJI2tCb8tFaGWoJSJnFfFjXpAF8KbMHiEFYW0MJkeKGfQEWEucffCtnQMyyRmjOCskcSj=k-no",
             "alt": ""
           }
         ],
@@ -3213,7 +3213,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_iKriX344Avx10fDkeqjHN45Cjk9YZt5onBeICsLEYUtlBq_ZMmebRM53EJEE5a_fWCkfA2sXPeAmR3xUkdxP7CHnWbh8FEpFd9wHuxK-_D50j5Hc4nlxOfCs_rjG7HHb2VI44pbREyBj=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZHZQnFTuGUG4YB9J99ypAqRGrno2Y1Gtxr7Mi7g14TLt-ldCjyoT7DVWaZP8S8InSF2eRiODoKuOvvuO3CCOTxn6ee953VeGszurBSuvadiiVcGTCs5J_14PWxB3-7vYBjpA6Ka90XpH8=k-no",
             "alt": ""
           }
         ],
@@ -3225,7 +3225,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocKmERMXUFVcMU0IMMmDRsGsUjNSsE2zYj8LkVegjUlTV36VcA=s64-c-rp-mo-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "2 days ago",
+        "relative_time": "3 days ago",
         "visit_info": [],
         "price_range": null,
         "price_range_long": null,
@@ -3271,17 +3271,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjIZZvLDWlfR76m9g_VUQqJO4dErEgBFtvQIHRef05CfMkVurpBHsmxeZtiB2c5kaCFZh4y8g5HjT5VQvP1n0BG_t9bhR_DAHuChBEbtnJmAuobFmf-ezGmQIph3ba1VZf5NkHr-08ulxdk=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4rqznY1ygJLBqGm-xxm9xDIC0IH4Tf8WmxkfLZXnGoowrX6lv57XC1zvWKLcLdRHvOOallNWszX8ZuBkPfUxgmU1VcjmKdQ3yt-Q897pjwObvUFvAMvG_ArOKjhj-tXgkCf_1q04gXf7_=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6Mvip_ptw6Wtu6-Pd9IH04kkDNRoJZ9wu0iOj8I_IDtUogqcmlXR5UbJME2rcmjW6ls503osiRQ4X7PltHeaqQqgZWyht834DHql5R_YIAe2ptkiAEsETNsV_ObPtjq7YutzGntv55Us=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-NU09baDFPQWHH8jy-Cn1NOsjRsZc0l2COQXG6LdSzj_YoMiE9i9WgpxyGGBdz3Ns0SAHMUtsAwFd1iqifw9uG1CGGW_OtVcbVmFiyKLAWCmgFYAt9xitPO7J4rq0P_SdGy2Bh6iYzvw=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhMmcc2Ex1la-1bwv5SZdX7oqh8yZC9IELk10V_2_T9tYlrBYopJVmr1KUNUNhpE4Umty5BF8LUW7V0o6U57kSd2EWcrIqzvjc-6QZegCZSNGPWbtAkEgz4YeXS4-F4kdoxyuuEEanbvu0=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgdCw6N7V1Y-e-6VGVY_ByhMvIengXf0wg2a3mK4_g7NS0J2Nz89QCeHiwh0cJMRXS7YZCXojuQyfmFc-s_5NVteFIg1g2vSeZm2n3D5dqxYGCAqgYvZ7hwtVjS0EslTdXj6RUiZdPjdTs=k-no",
             "alt": ""
           }
         ],
@@ -3321,7 +3321,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjW23DeO8Xg6OsFhuTv1ylCm-t4QC8YhnYF_yX1zSRF2vFLMZINDBUimZOLv-NjySSKnqcqeIsUAC8LmtL9Wn-IukpAyTbDfFDSl6O_N0QJm6sqLUZsgNWVllSIwdbk5f54LqrVS7V9196h=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGSOBYFQjPb3ewsx_vNFWl5BeTFTZ26buCKyCt6dmcWvYUzsnLV6ZrPOHwBiV5yypHHLkPjRyZf2JP2qxYLNIgdRn1nRKLRGEYAmWN8ifNmmFbMrbBxT-TSEoGidV6jOBzi45CcFbfkpa3=k-no",
             "alt": ""
           },
           {
@@ -3356,12 +3356,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg57IttPZa4qHmbTJefQyV7qQLLD95ZOJEBkjUj0nUL5DhBGubIwUR_T6xXMKRBwnXgRph7-_-FDIohHrLM_2cnNmi6lA7J7godHmsc9NQRgKF6R_qPUcH60iAx6q6pfKWOPr4_uIsiE7Tk=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgMGbIjm-ZI3ZpEVas93iITfsXna51txSsQmdmu3wiVUwqZ10tuvF9k1E6AbKy8GZmUT1U9PdzI6Hs8HySSDHobrjW3E9M99CLqI8RluO4iWHwmffcIgXZkMRrHE4yzaweL1o0X6SUnt_W=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhCaTmohQzQmUx-QFORw_wbdSz_ZD6EC65sFK_0JulhdzGHIgi0zxwhQvS_u7JjrXUEHwm9Y1BRgegHBrRWJugBX7tlVzeB3sZ5pfofNhFcsSkIy5LUhTOgs5pLiYdC08mHK_yJQZfXLvyf=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXshxtO6xo_ugOI28GRauHxLrV_OnVH8So6VpiHpYCgj7-WdvKHZwCrfKlAWerSCfO4Ob0f6EmxtCU8U8bCDXisu17WcacSgK-7b0thr771YD2wUdDd-3ETpQaFCyO2RGIJwUygAeAsqAF=k-no",
             "alt": ""
           },
           {
@@ -3401,17 +3401,17 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOz4WB6J0zDDqyGNvBPjhxle0OJbpe2pI3U9fyReNtE7bIuD7j3NlQBxkuEU4nVTAI_BZ8S4HoFySlXqzI4iL90bSEGrJ1T1tZXW4XrKX_ju1JnyfKInZodkXi3p81c7wjItc2v7phIzpE=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIc7PzcHnz4NjcLDz8Dj7FGald57PJpnF90AtGJyCTIipjPFQV3JrVofO7VANsDspcRuqnb2gI62M6dIPjqEK8g29RajTDsTKbhSdWUoDlvEL4ppZAIFy83lLjhpwsPEXGPjWfbPciYKlr=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqbSOococ7-JsMTeq9j4aUCpeXZ0Nz62yPEZfyao85nXAUdJF-fgwe25q44hD5x7bQk0lLDMSv23m170gogWGlI3DumC7BaR9J-pEtydGdu4LF42adXpf7dkwK-hqVp1hJFmX9VXufu0M=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjk-Oe5weSYA4FRh7UwZRsQc_LB0nmMIq8kyi0FD-KfrdyOFmN4i2zLnkAL7mb_izHwpcjhax-Oz3FjaRAAWWOfJKKLxL8usk6kvk4Y0F5asWobd-pm41bnW4Ej9AY-eJXq-fmoq_iUmsc=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiU98uhQ8LUu1JGQUzhMzxahdskRu1mxUxwsxyXO27tMlNW9Ec8INmxwmaN4A2c6s13z2eBNE5lajLIeF4Z2QLI0JtbRlRKxhrGAiaj3RVT4Gp3kZy0dJ_efyJzXjhyGYNaO9TqkFR26lc=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBlIabTtMh8MTZQA9h2gZdQwu78_S1uRLfTso-RFKWQdiKiKoLYrxlvQBWeoer71PWGyfiKH0G9Ibpo4V3eFeHmxWkpdwTV2OmBiqH-V0Hca1RB6ZXNt7XgI20So7AyjGRUWn6NuVV554=k-no",
             "alt": ""
           },
           {
@@ -3421,12 +3421,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyXDnx9Z0V5_CAd94Q1oAULDkwBVIaWVXAp-KeFmPFzmQk9AX2k6XVbmC3sF5iF0mVaBg7RHrzdL5YKYrLzxZoJZw3ik988Jyo5HAU4eTKTsKeJgQ78vLQCsYYUhceM75n_Q-DI9Bvrbo=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJS3kcx4Eahmw2UqtHMBxSSKu3hzxgoGwIcB185qnaAlapOwPt8yV76b8PB6wJIl51Ncxs9xwrLNSDLvOjSdmgd6c1r2KAfHxt0FjoVMoDno_rYs2gxzeBQh_9MU0h7Rm53GDXNfw9bd0=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5VxBPNeaGp-hEWIqDMcERElZ9hvXhY8EbtInbp6MJvibxMN2KYzEY6K9bJBSx82HbIT1HJaZ3zSve6_S7jc68L_bBthjZBe6aBI92n6xQaUiBUMjSsefVPVWzkP_RzxY1TnfzSiA5WKJ3=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whz3YGjHtGEO1zMT-lMiPEaq0XZjK_jjdv8hSnGEzWpWeLL12c4cVGMZVDwJQhQ_maHht084rsWkWlmzhvs3qUYYQJDzrxHxC7uzEuaC2T4E3R9C-pNoR8SP74E4Bk5C2A0JTzonnKoZIYu=k-no",
             "alt": ""
           }
         ],
@@ -3470,7 +3470,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWoKOXn8hnyiBUCtRbtSYa35VEHeVxqNH0PGEuP1RgqakWvaIyD=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "5 days ago",
+        "relative_time": "6 days ago",
         "visit_info": [
           "Order type | Dine in",
           "Meal type | Breakfast",
@@ -3500,7 +3500,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUEEuLxHpaCJ5w75_RXGoreR3L8AKzoaQbDxinLrPDONy7JrwWSraakhaW3PZa1c8jKn6eCxPfCMkFiyb7Lbjhn9OJEt3hKOHqw6uJ2TwCzllUtq1iv1k-hOt0QePxbcoE4VPCjq-LhKY=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiocmiOHJyTtg0BA3tT3t0CjBOd9f4dbkV6QjJRijvkhkzj1q8PiIWyg8cdIfUrRmf4TXCHqkMEfp1MPnbTslFHFnu65Ejg3FYjpGL74mS5KiaDqbS1njj1rZwYhylpAwFTQk_syUyKqsU=k-no",
             "alt": "Latte with coffee art"
           }
         ],
@@ -3547,7 +3547,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjnGKqM4gboSqrHpvrnagAto-1am_40sCV4vhvfgLE_pwyIRIYJSDIAZvs9XvCX8jwoM-BrwJVH1iGNwz5PxLKmXfbU2iq47F3GNbO0dxiXzBbtAh5ayl25JUS_D0b3Q26ruN4UBGJo17kP=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5jOyWZ69ScnxR6hPJaM9-YEA2Ijpy0YRnEO_NgRsMCLVrTZyuEsQvsRX-IwcLe9UpKL3veJ6H861aqW-Y4qFv_Xxdq9690xIDo75Is3Kqzx2LwnLnqbq16ChpzJu3HX7CeDMUA9HmFb2V=k-no",
             "alt": ""
           }
         ],
@@ -3559,7 +3559,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocIyrnMKL1t0zNAn-Ny0B7WwAo8XvWpg-ZTX_XHQRYgYMeINbg=s64-c-rp-mo-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "3 months ago",
+        "relative_time": "4 months ago",
         "visit_info": [
           "Order type | Dine in",
           "Meal type | Lunch"
@@ -3577,12 +3577,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WggjMoRlBI2u8H742HvDFOmR9vouSahfGgsbly-vYaoIQnR3xJ2BnfEvaAKiba5bq06uyDbErKMEyTYrOTO_kzFG3SDNJ9FA4F-9LPpU88sJgqLKeYrQ7gPuSP96EL0eI4Y1_22tsRfShl9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDNTmPN-OR8D4uh-pQqZ4yrmXDOZLFkfTY42wFQ8lNngsJoAemxaFtORdAlzkaiRY5A-xM_QXCS5SXQlIcnClthX5ARSzvD16cezjrXEn_OyoM289Qd8f-xzcU7y1fwMQtED1bTwQjrFU4=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghhTzqbJ2uTmuthDV_e7fvbBUnvvAEnHvDzLK8HQVZXD2TORMGYSwIPXuEFv3UHmE2syT_dEeEHl4lQOkhr7KKj8P37NxHZ_Cfy9hsr3twsBWQel4k-eS3mxROH_KEEuo3iSheDzur_nk=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WisIee0X0yIR8ymGfHT6Mwc-lsY7l9PVlPKB2QXAlPy7K4UldLaATOM39kdYygLzurpEzA_HjFuNlGebOahHJ1Vrd2iiCC51_UlaFb9eV27ikOVOpcCj-DqUzJP6X0zYXQJU3AdirhpF5g=k-no",
             "alt": ""
           },
           {
@@ -3592,7 +3592,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi8UvQweWDVsONjbRJwfyZQ18h1L5xht-9By_zW3VoA4yfrPdlg7lpJDGpYWxcD_uemZO6r5Ub-6r_iZxJGTZ3tqTdkELFEkV5Uj_hABargaa1Ui_nGtjskBix8XZYmonNHFbaBReAS2Ho=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4Wu9JT-zYLKuj1nL7VKT536p16eU8ouShwBO7_clqWaW7vpdBhl-PxvC9PWPzcNq14gDY3GPXfZJsrabkXhIfSJAdO0Qzax2LDDPbTEcQ2Aa3-Jc2MiP2pH1D5oEW32p49o2O1FL1Qxs=k-no",
             "alt": ""
           }
         ],
@@ -3619,12 +3619,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg__Qag41BtJzawSd2rYr3iAmh909zniCq7_MmOL5eztr_Wo9P8T1esOPTmjWR2G46B3AYYsq8fuidyvyr-wTR8dR_zknBeoTQbWQKF12JByGdISAXzKwgEbwlOKmG5a271OtQRCVXniq85=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNfPurJ-AMus5HkjR5yP3QEgcV8p9qfpLLbk4SuADlOT8_8zijIjaEVUoNdyWbjnHUmuofK0HyIfZoZwL97cq4o0QAoo7phx5T54loOzQj_mxTYbB981hDzY9lalPWZgxMNJOo0RK12VmA=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDSRjSDhBc7pmTgTaGE08ooUQoGEez2GN2AQCvWefUNByA6HnPbp3-qozTEIJ0VogxWE4MRx7HUSr-jgDC0FgMLnZ-HE6grDPtgja6q7RxRVtsCOaM6LZcxpG8oTNnFBhDxNuzDW0H0yI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilhE2hCWisH7A8Qlp_IYazVUoAoAuJQVs6Ohr_VFygoftxOwVoKibnarS2ypr0Cpr22hfSmEh6GRbacJz_NHHfA0zkOY82-W9474U5ugkTColFDfzkf7t8peyMsI0rkTYe3DYmdVzp978=k-no",
             "alt": ""
           },
           {
@@ -3639,12 +3639,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgGxiI5fdYujQ9vhIo-G_hRFMFuEBlX16L-N2io94EuJYkNFiLrTWngeG74Lt6HptDwjiLgUz9ec3W3zsUVogSymTYgx78kDgAoTmupGtVAjg2kgot45JxVbkn8_y8lHekxcbDZT7i6oqFW=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhYcOzyP2yV--tuVjJ2udnrc1U2mLCYr16Tbpq63otcnsJZfeeBpay3wRdW1k867TkWWb8mg2oS7AMeaDE5iMFvwP3Pg2CWB41J5QWgH6YhLrjlcqc5I0pKZ1lpFNwyp06SKN6jbB49AiQ=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgROZZc6m-jaWq2PZ9WhDCSJMHYwpjxryCJrF5nGY-f50sPUofuavgUP0RyhUhoxcuPdvo329yA1F0P4W9PKl89HjE29qUee_EDbW01WhwFXy55Xm5LiNT7VbC9D5RF4Bt6mw15Ws-yhy2j=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKOU8nnRU_Aa3r4ogoJf8-dsES1DZduGOfv9ORgiP7uPFIRMBeOsgtn94MJEIcN_vFzEsr7-QLeTwcznYXvePiSAfOSx0lfjMRJX8krO5Q8LRQHSfpcNMNyds36gwyv1Kei-MPDYR0OSfn=k-no",
             "alt": ""
           },
           {
@@ -3687,7 +3687,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgA4Qkf0TRPGnqBnHyrVSpcM34Aq-HKwkqi6nMHnwxcQse7lOdHEDZLyEwpHPy8TWWnOsW7IV5S_ng6bGTe4H918S6ZB2qqDLCL9jNkoLC4dsTGtAk_bafYw8mJMQkDgYJKKvuDf0db2HWU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglI-bdsZOD4tTV_k1SNIlw0ndcFcXB22Lt_qlupoJ9QoKtfDDgbnK_uOieIb6NVgYnGGxB2a_CBdbUkY5Wz0LRpDjvnb8-gZh6rAj5PX6mP3pgB0dP88BwitBhIb2T81Yb90tSwCoT5OTS=k-no",
             "alt": "Beef brisket rice bowl"
           },
           {
@@ -3697,7 +3697,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeI29POd02Cxisn81re9EU7owPO167w4Ppc4itZuzVDCMj3WOc745QSvkp_ndypmbk8wj5766JwKWRaOgd2KCfDNb_2I0r_2ZnMYzaU2KUlZONeJdQa0vbzyBbCs8hAthpTmNIUQL4oIyw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqlzBhT-_mtMGTIt52njq4lpxrsuaK1XgrqnfcPhhJoQ6igLhtycpHZ9Vfd1NlzoeLiDsqHaL9yCz6uxmaWv4tJ5PfksLXO9oVuUNf6QT5S-VhWKl0q-daADLLzLIv0v7S9G95aW7lzIWo=k-no",
             "alt": "Outdoor seating with Christmas tree"
           }
         ],
@@ -3724,12 +3724,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 19.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "07.00–19.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -3765,6 +3759,12 @@
             "times": [
               "07.00–19.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "07.00–19.00"
+            ]
           }
         ]
       }
@@ -3791,7 +3791,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhOhN2hc1J6vQI15-BhCD78zmrfBR41dwwd6Bxy_gC04-Vbn9XJKZ7Bo68kXvbensvTK0GTjDpxhKCiJhkC0I_RIz_AOBTJFinCWFAkyhCxRvwpKiCsCZzqiEQe7wAGO79qjuDB6nWg0fB9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8NioRX6xwcCE7hlpRnIrbChAe6yw-gPxhcNj5mpvAgjdmNVyf5N7UQbwhanoL246EjGUw7HOM6w6ogjqyVFTxvNghHplkntKq2vGatL3TpVJqHN13CYYMClv184B-_pl8HxeExWHLK6cx=k-no",
             "alt": ""
           },
           {
@@ -3811,22 +3811,22 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWWRI6rUJBn-5-hPN1kr3QhDea5glo4IKsBm5b4qbfg14FCrhuaXG4FrohMMmRG_Mqba3BHpJbAxocI3cf9TWdooZ4gCxTJMYYRwCCIx9XgwIZnobZmdOsr87HZqhYifvug8qOJgguSvFO=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvnLjJ5U0Fw6HQWm3znypuqeZCRvD47-pqqWgpkXSCLaLdR7IBKraUtmA1Vgu0EA6KdcFF8l9bb1XETWhA1rpWAoFikBxboht88BRQj96wRWFWwWx9cEwNDUwpJY899ygwg-r6n-PtjlF_=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1475TUQw_U3jnNKVrorNGMslsxLQhH4VUhu5PwyXr2TT42O5eY79UhoK92eIhhXY-5ZOqttzq7TFuIcNqDFC1KZ2G1WepfVHUaSoGUfJWNpC9eBD9KYdO-uVZnzuDbzgoamuQTgnFFBmF=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPF-2wtjV9W38_LwzKKH5hAjifL2MtG7VYujR9x0AWX16FTFv2hKkXraFbs5toi2GT871P3K72E7v-W4E7K_ft9OMhMI3d8HT2GSqsxVaPw2SbzjBTHMixBOiirFuvo71XfqeeyqyxlnYr=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicxbqmLDeogngriovLuLMCo8TgEDtkxPMkf2PToaEc7dletdo74EX7Y3V1zytxr2AAPHmNrwTutAXXAcP6OcgR7E2qiN3YFFag3EZ-FDedtWyPbqOwPiLmuAwPyWWQqumwXa6xNkgPE__h=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVdhcD_nOK5-XRwj4el4NEObz37tU6JwNKocfOguI-0wo_m5veHQ2XMuY8ZCuei676COyv2fGT78vip2bADFzdJbBd1_exilgPYu_vX_XzxVlEt3Pu5dSE0fiILIUQA6VGTepLRvEnDdHP=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSvTvC9mL8H4ugoo7Apy0EKEUDpjrxT1slrzWcpNKfQ763Z4dXhkVNzfREZuKqNnho6H6e-oyW0vPz-KMf8hhqPUdviG1cuGP9v4sMYiRCtip4rZ7NXCKjQ2ljnKq7GSbjw6Sa9v1Twb24=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjhO4nm2_2aBGA0iyjTxf0NkR3srpvE28zJLgXmnZYmCBfspOZvwHwaFdqmsJSMAD5ro0lUgx8PIgJWgLmDN1kqJjnA9qfleWjHksV43XUsY1TfAdn1GoB-xVL2zPH88UP0Ga-DJXgQ0oCR=k-no",
             "alt": ""
           },
           {
@@ -3836,7 +3836,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWEQxusrlzyGdHxmMZ7N7y7ozz9wZc9Rv-_i6VoK13VsTBALqGcgWQdUjS1PQnTYTZsaMyKeZn4pvc1RPa25uHtnFa34SMQCIOb2f0hSXJFXi0jQC7T-ruJM5QAAoJeKzrD72OGf2geXhU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjfhy4yyNRNBalgdMwjBywpGoK7lSyDhnXNg9g-2dDp8Si05SoiUThRnZRPK8H-c61s8r0e6p3sLD_y78qsozcxVWq82QYklkm0XtTaD9xpl1u-wUsSmJstYZ8m-EIWnitE_B6wzeIEjbzg=k-no",
             "alt": ""
           },
           {
@@ -3851,12 +3851,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjq9jmx7uN2dPAdhRp5yEplG3MMLNGP5ny_k9cjR-6kc3Li_jpdc7Xrg-TuyquSttDijRFI6OlyrKZBuileCpzn-DErcf_XsncmXoK-JLiSN7JRk9txJ-KUqvbtR2eUlCchs9ghwqlIYfE=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNfiVopxKN7VwNTJShGElTFTLsVDUkVGZuPGrYvlKS2_1iTavtP9PT7VDWmedDnlxcsXqxDKgjRdGjIgA-49G3gcgkLikkuJyIFH4vAQBQrT2hD8-4AIi73UxOz3W-6G69251DwqsqpnA=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZg2vpq7dcQENy3XyfHKdlUeOQJiz59rQSglPMeHPYeMRpyGa_AEoSopLkTuD-_Rmh1KtEeQe0eNDJPUDCpT3XHUJ5t7xxkALlMWxk-l4Z6Ujqzh3y8QwwofSCdHj_NWUxYeEPSrSUDfwT=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVqxDGWnXSBgBRvMiXfchXKOBHRujV3YEZ7-VtoiYRJnnQZOGW8Ec9NMBXaOkYmnT19putOJ9CpYILSW2oHPvd-ulakyXdHNKijri_gGBxGmbaN9KirK4KEdCHWurrWVnC5-8c-_xbQ4ch=k-no",
             "alt": ""
           },
           {
@@ -3886,7 +3886,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghblVxmgBdH99ccgGZ691DRcoU2v4RCHFGBvZclRhWoSfCAD3K2Ko6ppRp-SfrOBxBSYHotYlsG6ggw5HLZr2TyqBq0uyNnJiEuYKC2s1iNj4nYY3n5yMbiP9yxLBnYIQs1CedCL4UkS4=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWQp-qPZ_CL4dSnL3ACNckojLl3gaIkn7W2os27_GZ3IU053E61mh-g6lNQH_3ynEMURalNESjbqGAxOiOWFbRH779TxTI0bUDo4zUIvUW03DYendxk62JYo_SUkZP9MWerZ-Yi2nhyX8=k-no",
             "alt": ""
           },
           {
@@ -3896,7 +3896,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibUIvotx3Fz74VC9UR-5q2F9qkrKZ1vvtGaKG67A-vLNDa5dnNNCTFtqOv9HsCMvu8MHAtDVl0SXKIqro4ROPVb8jfJG73VrS8ddIwuYxqaJRAsxxnAn6yC5Cfiztl34lS2sTuDgJtL8k=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhCGeYxP4-dRBQt6yHMMrzZmz89opEBtL3KXWTCDvOIYqgVbiwtP4SYefsJmmm-9LYr7dMs5RLoq48ayCnbQHTylbbgu2uSNZ1DDQmK1zlkLzms0CRzDf-G4IbF_T-clBusQ_0hMmqYR0=k-no",
             "alt": ""
           },
           {
@@ -3973,7 +3973,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaxFzKUQ1Yvy7qNR_F1rZeK5uRmMMT6fnixzhTFDJSAplNdc9hAJuKFtqccnDJAjarltpQzJbCOWOc0kmtmsVnRyl8tQHH4G4nGuRQwvR9fzP-QC1qQW7zL5ZUmo7DbRGt1eeagb8DP7XV=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNIOa1iqkJ5Yu-au5Pv75q-OvwMzdzV0qzb0CJ3cLoaHDKg6Njf4r1lsVcTBDRg5tYKOJcz8GOeTIbq4vQH0TsycgkjUGfJyWw8_EGQp5XQ2IXw1KEk7RP9NA-t4LJ2QbZJgLKcI_QVRnt=k-no",
             "alt": ""
           }
         ],
@@ -4001,12 +4001,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1oa1NSu8aVxjowsexfbMjfFoj7Av248uSm4rLIA8dL7REZgJRlVa-3vM6bw0XjwN-4v6Fzjob1tppvGzbVgzHjfGC1G-h-Rmwxj4kVo7ltkzZMI5D7KRQzt9NnY-BmuWC014o5oSe2Tw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijqOkDIo43SUOR73aUeqe5rmK6NOuq5C0TKG3g9-roy4tGnSzy_9eggdkbRhKrTj3Ftx2M-KOG_wtHYhPtiZMmHVnvFJeuAjOd8ZcxOwjEO5KI_e0halcXt6iAC38OZrleO6nxdCcQ5ZA=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrO785iqU-a8SM5YLgYes5_CBmp9ydZW_X5JfGONgsIsdAOgQNsZvLiN0wkmpRyR-ksMoSF1SEbsr_SZChURnBwDIWeUhawKxMpqI_08ZRC7Bc1njy4sCdiFOB8FrI5cREtzh-4CvU1QA=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikfCda0Ctuclcw4rKgzogz60wMWNz_pN2eSEVCWde6gsaMsFAAw32Cdwb6SXDJp3vmf9BENp29D332oA5UIa1iGhHv9nUtiwVj601KgZ2N_LPObo1nXP1BqL8BoB2KgrD7XQeBUKPnsi4=k-no",
             "alt": ""
           }
         ],
@@ -4033,12 +4033,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtuTPx0MwqLLffaPjARPvsW2ZCcbS2UY_9BacRPJvLl7zMj9ayrmKx1R4F9-NANN3itrKXnivp3yMGbdzxHmBioxTMMKSXFVvby29EGnfoU4QvfgFj5Dhnh8DLtpJxKBxVp89edGiJ5zUH=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcBkdkK54or_jmvuslhAHx-W7v0JYCEJhlxyl-EWEJIT4xG5enlSgza9nK-J2H8Q3X_fniOtQ1r7XTKoYNIczxAZUh4_-9J6Jl6KU70pN8RrZpffshH8sa8r5U_Y1LCN6_rj94kiPhvHdw=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTtDO-fv8GQeMzWBhJUo6XdLXme55TjBSIV1A-OsZHydboQpA8mjIuC1-hkD2smCCdN99SFQtJjqrOS5UQnMRGfdozOQP7cGisuwcGu5qXEoq6-6cqn4OOzMSjA_lNgoN1t86n4fieC29r=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WioPePREt-yAx7WXJE7vWFEipTdu_l0swmq20aL-KnnMbNIybssXIdfdV0Mbz96sDLyO9Va80_EUXfRTGgOqEHWWS7iq5wrn3BtB5OIwCGDaiTCi2AkZyCcEonh6FYjqit1HpeuZ4y-itfL=k-no",
             "alt": ""
           }
         ],
@@ -4371,7 +4371,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgO0t2HAkzbOhdrOVwvcluxat9sqX5ylHuNRW2arfully23dgLdg5u3mipS5M0vGiHxF-fFGft8XMsmBYch57j6feaiD8CGzPj5NL9hRSPaX0F8e16mC45NCFXq591wEXHwX9YMJYXxMA5r=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3QbQ32tmL9NXLJlYW_t0PDaumNXDJxcPV3iQhsxe0MM58nnGBsbTIPcUDLv2flTCIgxDEZ89CzMQIIDBqlaXnt_MNg8EHJ_uBZxO46rW1Q5-SxsxJyEyHASiOekFJTkItlhzVMm_EjQ7J=k-no",
             "alt": ""
           }
         ],
@@ -4475,6 +4475,27 @@
         "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGMWNYcGtNR1l6UWpOU1ZsVTVaM2xuWmpWb2VGRRAB!2m1!1s0x0:0x58489487a0b2db46!3m1!1s2@1:CAIQACodChtycF9oOlF1cXpkMGYzQjNSVlU5Z3lnZjVoeFE%7C%7C?hl=en-US"
       },
       {
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ORlEyeGpNVk5KV0ZjM2EyRnRkaTFsY0ZFM2JFRRAB",
+        "author": "Arfan Arsyad",
+        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjX1Avx5LNW26r5elNWq3WSraJIO8c9nqNPRKFl2QxKPgZthb-S-=s64-c-rp-mo-br100",
+        "author_meta": null,
+        "rating": 5,
+        "relative_time": "2 months ago",
+        "visit_info": [],
+        "price_range": null,
+        "price_range_long": null,
+        "text": "Good",
+        "extra_details": {
+          "Food": 5,
+          "Service": 5,
+          "Atmosphere": 5
+        },
+        "owner_response": null,
+        "reactions": null,
+        "media": [],
+        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ORlEyeGpNVk5KV0ZjM2EyRnRkaTFsY0ZFM2JFRRAB!2m1!1s0x0:0x58489487a0b2db46!3m1!1s2@1:CAIQACodChtycF9oOnNFQ2xjMVNJWFc3a2Ftdi1lcFE3bEE%7C%7C?hl=en-US"
+      },
+      {
         "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OdGVEbFlTMjFHUWs5RFZtUlRiVUp4ZFhkRWNtYxAB",
         "author": "Sabrina Raj",
         "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocJ2jDKelTv_emk3zQSIal64rMes7QaDKFefstllb-rT8HGvOg=s64-c-rp-mo-br100",
@@ -4498,27 +4519,6 @@
         "reactions": null,
         "media": [],
         "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OdGVEbFlTMjFHUWs5RFZtUlRiVUp4ZFhkRWNtYxAB!2m1!1s0x0:0x58489487a0b2db46!3m1!1s2@1:CAIQACodChtycF9oOnNteDlYS21GQk9DVmRTbUJxdXdEcmc%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ORlEyeGpNVk5KV0ZjM2EyRnRkaTFsY0ZFM2JFRRAB",
-        "author": "Arfan Arsyad",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjX1Avx5LNW26r5elNWq3WSraJIO8c9nqNPRKFl2QxKPgZthb-S-=s64-c-rp-mo-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "2 months ago",
-        "visit_info": [],
-        "price_range": null,
-        "price_range_long": null,
-        "text": "Good",
-        "extra_details": {
-          "Food": 5,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": null,
-        "reactions": null,
-        "media": [],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ORlEyeGpNVk5KV0ZjM2EyRnRkaTFsY0ZFM2JFRRAB!2m1!1s0x0:0x58489487a0b2db46!3m1!1s2@1:CAIQACodChtycF9oOnNFQ2xjMVNJWFc3a2Ftdi1lcFE3bEE%7C%7C?hl=en-US"
       },
       {
         "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201cWNWcHROM1Z0VTBVMmJHRkRhbDlLYm1nM1RGRRAB",
@@ -4589,7 +4589,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocKUEO9sOR-jJVeJx7QNybco49e8eTLApVvXfzu7MmDkmblW_A=s64-c-rp-mo-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "Edited 3 months ago",
+        "relative_time": "Edited 4 months ago",
         "visit_info": [
           "Order type | Dine in",
           "Meal type | Lunch",
@@ -4658,7 +4658,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhyxR1WZhKqsbcZXOULOk1q_1-8ockruDUm90Q8YUktASrG_TmYZDtucbmURsVjwPUVIXGapfG5OGOLnJF8FKSK0qAsxBsmPj2DHXune7XSn5adnKUnquodszutdpxtmrqZ0eXaPcfXr-Ke=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgboyD_QD5YB6TGxYtIFnMOtwbfRbsdKqfhIO8ruBt4zMGH0L0e5B520lABA5rv5v3uyN3VzHVOA_9vlOFmJ4gVRceMmoYPOPuxTpIg4e-EdH_DeRYZYTftO27Wq6bca7AKsYqpuAkMwRPs=k-no",
             "alt": ""
           }
         ],
@@ -4744,7 +4744,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Why1wLHiu1tuXiyHxifUO5bc_Wx51ZvYsImvIg5gSUtUISL1PHJNZ5tnpbuVOJJ18hfJEmvk0CpF3c6aecv-LkV2Drr7ZNVDw-VRomg5C9zfhsvYM4TNva4Fq5V4F7b7gNbU39lkvxL8PqZ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3sPDFHGzRXofaluVhp9O6zF53Hth-9aWVvvbU5KsfdTZKoHdY_nbHivXNIgO1UaIdVFsrUo0J8OQldTeM4qwfACV1TXk8ImIsQvw_VneaaD62Zak_VmFsp7omglyeheG0Lb3sSrhkC-fN=k-no",
             "alt": ""
           }
         ],
@@ -4774,7 +4774,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFVomF3IKqSwRORXbbQ566IqCLoXBnRakvuy0-vq0t7ETiIZKFRwX209b-shugIPzrWbFT3kCCEOhnGcOmSvfHoX-lm_bWVNiUlIIntpWzJ0PmTMHI1eM8zTxaMX5hhJb1vaO35XFci0lK=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjonJ5kR-bT9KblLfi7dcUKsArR924ZAMFGbG_yEsU_GCTAdH9Av19ed8RQSqA2jASLd97GuMe8jGDCKzgXW6cvimoTp1lC7FvF09IXHADPRVm3JPDhZZlOXRKz5Iq97Eucc749sin7d5xN=k-no",
             "alt": "Coffee bar and pastry display"
           }
         ],
@@ -4801,7 +4801,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2jHAJtzYtMiMhpuBYQOegGePLzCKPQ21jLlEeY0K8T6yWrkVhpcgeJBGjvXEMFCqcrxk3A4o0rq0Pt_GZkM1rbl6QjSzBqYBKH5LUhMJJYFk3HZKtNo-d2sWVoR0jONDgK-OcWmot3qI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjS_5dwh1mczfzzgOr0_bmEum3YFWxW1_VND6ObI0L3FU9b2mk7MD9TD6yOvYJCtqJp7DjInDGMWs6HwKPx29QlOQtBCcaETeH5xD835tHhaHUjoGXYMRW31xbhMEWsjZYcR2yvYVGUpRw=k-no",
             "alt": ""
           },
           {
@@ -4833,7 +4833,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKYt4ZJ4ruL4uxCVDKncEwgS32LxemY9rsUrPTUP7k9JmxtCS9kvLqpIPfBXdQWGRtWDiIgnfVBFMiB3Q3GXIMz_pCS95onuBYfGhd-D_FW1LCErnywO3xjBO9P4shddk31q5hF3IsPZw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjRJSjRa5xuzmygUfsQI8mYp9YcTwOt5cQztlos3oXSr84dZcA7Ub_ATYcwDbgDDRSh4L6vxD6f5Ol_nXmfT9wY-AlAKjAxYNY61aVhd2qOU1IGAMONfL5J0tFVToOJlQncXvnXATe6v0A=k-no",
             "alt": ""
           }
         ],
@@ -4865,7 +4865,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiO7axsj81ZRuSWkOQOzA17Y_rr4CPfUCq49rK2hymrinRfpVQkd_ZSZ68IkAn7vNiYbDvpu1uDWUlZLEoRoClnP8hhM4ynWc8z4OSZP0R0JL2wcZA3iedmFbQhHfvscAE6bpJp_p7UvXKQ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgc_BkY8Lu9Qkrhlqb3u9tkDIUaIMSzs2k4fGRVDC6Dk4Oc83FcRWdwmpoDVKzyZ0Mf77gp9xD0i69dKwJG0kYd_qtjO1UAhXzGbFbc6zEJdl6K-yOISSp7TtE7zngJx4vBFVGk7f9CO_3e=k-no",
             "alt": ""
           }
         ],
@@ -4892,7 +4892,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWN34tuUyDCRsXASeAGMBOawklsdNmIzfNk10WV2Kp1zAvqtn2NAW-KEezXNJ5dC2TwFem688BQedy5TlnufVZx707TThpRjwayJ61AGEO_dxpMDmCRJR1usT2UtRsppzMYY8n8TZ1gMU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8OIoeQSM4s9Afzs_EyP7Z1wtINBqbxJZKUI8C8CYqbvPZpsmi2xm7ehYCzNSCCfCK8KSX-V-3-F8X8DTYYpBINXzkadec8tP3kXE4OWDH9-7baqAVTPi2Eb38lwt68L3BVpzDk2EC3to=k-no",
             "alt": ""
           }
         ],
@@ -4931,17 +4931,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVz0LAeTG7z-hHQe5bZ3PlFPiUU-PfLlTrhLIJuMyH6QPLFdXNPJU7pit8T3U8Ibk0i-MFldKRDGoc3jtNRgdhc1XX8HG_dILm94PZBad8fDx1av93QH48PKoiVCer5871b2eLIuHNwrua=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-cQHVl0k56wV_7IITen0kJ-KyKCKQjSNE6CkeUKaEbhCdXRKosFCWV_X8AJykWbQoZk_V_6pfNDW01fNUBAT3NfVQNr4ObREcyMniWe5oPhYsSiCXWNFdSxfAPECxmLkqSsTu9GVvI2bu=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFMX-uwNiw3i3v18_yYof_9w6-p7zotoU0bRSzowKPRBpS8fcLQc6OpsBiSlC1PrZ2GQtZa3eJH7BiPfUm9D0grQWhx2bBXb7NabUY_Ug4V3kYg6-cboGVO2-fLcMVA9IlZPEJP0vBQYeZ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whowy7y2KdXNO5xg4BEq9a9YVOjx9ySC9CVcDtjUZRFcih8Vs3o03GdaCyqXwQwwAzJopPfJRVxfPHyo1BujskCd4oPF4L92O5m-ca2s9088scap_8iN6WITOznTJOlAPgucNIQ7usPXkyI=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiq6y8GiCk5E_B_gRgFmymE4hjxqupmiw_gO2xhcHFUTJ0cVCYTIkW-9Qh4Hx8wBIe07RPgEBpQhYNTlQ1I4dCsjrPeYRrsaSh7PfDVrZ9H9f51YLlZu9Hpv9HLarChn5Mtt1DSm1owttr9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZPeBiajLxx8ek1fZJvlA5KH_szOKXZMs8jxDY2KOdMCVeWzkpriy1h5E5pRm8vcKLNoGd7cfONnHf_SCz3A6d5lyrncreoSghsu-BimOuB8wAetn2DOONe5yfOIuRinKloX3dgG8fisKM=k-no",
             "alt": ""
           },
           {
@@ -4951,7 +4951,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_r1ItEZbhBl8wBgKiVevBfvIbXFIu-QDMxaZPKVOsgYc_E5B9hF47J8t2_3Gg6V5BSEHjL-5CoRzedWO1_gjNySp13XaszxQyLuTDDFwih3elZ_FobNGo1b_fwhWG6dQXJux5pT4EAbBJ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAjV43kOVY_ORKXf8OWsZ4T6k002tdqrORBtSdf45i9IshmNNRMxWIKs8KR-yrWk1L9ZVGd8Kqf7Q2sDs2xL-7g_5fTwSwTkShdd1ioyQvm-NMPKNGZ4Gp8i-07T2GOhhnAC0eRYf97MlZ=k-no",
             "alt": ""
           },
           {
@@ -4971,12 +4971,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibwUfip885OMZ79M3rMqLAiBoiyhUpvKSwhgM5C7s-bXAuGxfg-KNYc3tp76R9pAWNW1xLKjqQcRvmg8t81M2xUyFvl_cYPSWqhrI-vtdqxL43dZbHUobuBbsW5J2BnHKwhV7-wbaFMPLU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-dihOLsTwMqFcJ12z6-cbhUo8MzYHaNV9UmPNGpLV9HYK4gsrZ8knd3PctnyFvtumvhdnOxV1MzonFvxIHk5AcmH-3F7EhxmuJvTjZK8wpH6R9rkkwYUdfKL_eZDhpNh49_N--7M2WHT8=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEoedr34o4tJLrs3hqsoVrdDeG5AiGtHG-hMz64RzNquUBwHtBiraVY6GLawNk251wPVxy1vvUJ87BIOFu-3xHYKjZWiAgdVwV2hHUIaPVWrXuvJRD-lMKjknhXMrHDWAkhwjkWq-7zup5=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWdWKZKIqO3-1NRdZs-3vVXgcX9vQepvxVUXJGkBNbOYbQBOe3siam9AEmpGjXJ5-cy323XO_PHhI6P_s9vOG50-74g1iYtcXYiYaBVOdMYJfMX35g7EHSjA31oqZDpcJrRUv7_p7u4mqR=k-no",
             "alt": ""
           },
           {
@@ -4986,7 +4986,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiuVadLGu3n0oj7Mbf1KZC3xe7_5naCwxyAim0WUeLlmZZGsXlTe-JX7lU3gB7uVMzE49mKkE0CBBj1uk1FOtUZhE-Lvbl0m49hy7LS6HIn7pHpIvrwz02s1KeYvg2jGigw9yxB6nZM7scw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4KriVEvuAbXVEY_vIK5os8bWdHlHfwe_QY_xL_RvUk_viLCaVqbozp8g9OZLcIzBwjK1WakBODkVwpuGY8C4doffWVDMqQuVjkCgbwbgLpfqAnDdHCDqPFGqjmOHPmZwZ7wpEIkqJzoUj=k-no",
             "alt": ""
           },
           {
@@ -5077,7 +5077,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigEnE73KTjWPozQmj45bHAfEwgV7Ym33lDGResywvc6j2GywJ1gbO9itBiL3dTjWg52AOVcpaRhDtHZ8lHTz-30Gyfx5TxcoMKRPZjFXYChSPM5z9TLpcc3zeFlXqnLbJMjMi9vZw-GO_C=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiwBwNSpiEDsdR_7I5q4bMhPYiPg2Agdy8ZFClYKgV_bmBEf-AKH7s9AUi5tlmE_OXk7XSZ-2N_1fImse-JnYhjuJJKOjUIPIlVkduOrhVjjB4hE2a2Ruh3gR1sBtYMC1gXpWeOWqNWv_Y=k-no",
             "alt": ""
           }
         ],
@@ -5173,7 +5173,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDBkDN_25fvLcnTdVUfHc0RORShq80FpJLjco51UOsV2vJqjbNmx7FVS-XbLDrGysB5aqYD5okPiBkPcErOQN-vWC6yFSq8IAqniB_MwbgwAGUsMSkp2AcoRp4hUISVX_45CDKV5-HsdfF=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigPmnYp0ZwtKIcwPFzxlPPOygnEj40z33lCd6lR05f_j56hjVQowR5sAgYiM_xdUFBk50qObKB0NO2a3A1oaj81tIoVFES_MHbiFSYDJcIMk-QNDrOHxS1duG_adfi38x1YX-KlOOS35Hz=k-no",
             "alt": ""
           }
         ],
@@ -5185,7 +5185,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVi_njcLTkdDXBZX6lK_1d8262maTGyRQnmObPo6cUqH5-U9uU=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "3 weeks ago",
+        "relative_time": "4 weeks ago",
         "visit_info": [],
         "price_range": null,
         "price_range_long": null,
@@ -5222,12 +5222,6 @@
         "status": "Buka · Tutup pukul 22.00",
         "week": [
           {
-            "day": "Jumat",
-            "times": [
-              "07.00–22.00"
-            ]
-          },
-          {
             "day": "Sabtu",
             "times": [
               "07.00–22.00"
@@ -5262,6 +5256,12 @@
             "times": [
               "07.00–22.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "Tutup"
+            ]
           }
         ]
       }
@@ -5295,7 +5295,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzEgdNL7mu0UQB7e06QcCG4OU8_Owatp4ALjOCECwOu7LYF8GR3R21Q4qqPL6Kb5MSpKooWRL1DpAoj_VHQSmx0chI9F0aGJM0-zOhKHK4UY9i9R8Y3KR4H0B279C7ZywvmW3HvnbJmwJZ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvQ8jJmFVseDNdCWADxpFL-nvne36YY57VXO0mX89_LiEllCf6lPUOA1B7nbdw4hGh94S3QWVKzi4DV_AifKGa1GiUE9Jt5tIjyGXzNgKcIzLRMORCb7ANf6jZevTECNfCzy7pDQz_apIg=k-no",
             "alt": "Facade of Titik Koma Puri"
           },
           {
@@ -5335,7 +5335,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHINmb5m93eMDGejFq2vX8m51uOdp8ziPE7W213Uf72QTF2PsWXiWa1VpTKkQ3EMP37T7fDfL0Ayz9nR-9oUN-hX3RzR6DjUYXNtIyihZi2yRLbSdx_FIX3kxM14rEtXyAknV-9ih5uyN5=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKmCyuUWerHO-7fOqyoZPlGs1JLcQWcEVnRvm1uh1sGJsrQDWSMA387lvelZDiMnhHNo_2sFBSZxkY3wimy3ifd5EtJfB52zy6UnIfAEAWsEW2eB1GVZfhJKWhNG0tqt-J8JXeqX0883bw=k-no",
             "alt": "Iced drinks and chocolate pastry"
           },
           {
@@ -5345,12 +5345,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiKd9urQK5RScDIQf9gkqpYcXJsxrv_BU5pABmTUAm6jtZJBf29Dwtjp8_U_OAvWOFLZ-m9e4FsvFrpBevM5n8EHRI0DvtL55EiVdXH7vH0uEVtQrxiT4arXrXmF0DUnt1UvsPu9y-FUfo=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLhrq2DeM2O_DAp4m_Q_Fu7erhDIGPIpsXqErMDKFcjRiBfNQiCd9HE900pfZYTW5EtIq0i3vCAKT_pLp_19ypnEypet2ume5vdAXVEvTzipS3iw0jljtYpaDzEFMjSC4ylvoJi3hLrZ8=k-no",
             "alt": "Restroom with green tiled walls"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFIJ4JgVuDPjLsxLScgA9udKm61IuzdpbLLdj6AK8F_wRS-Y0Ir9ywEZBe6Ix2nuB5lbmd6Tg6REZ3Q8n3Q76MlEa1TG_x0EFkbylA4l28hok_JapM-8crEGL47qtAk95HkkZtzpWBUwi0=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wglsc6_QDx8V3psnmZq3lIuj5cAloAupkXfRRIj0m3MpRwSs-fb-Uuxzbj2wsEyt13TJ3-xEqXRonSh2Szpt4svVr_tYQWadkUY-v9NWFmjhluRqWpME6W1ruhCFjiDfwuBwOfPJeUpoXIe=k-no",
             "alt": "Restroom with toiletries and amenities"
           },
           {
@@ -5360,7 +5360,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhHL1R3Nvg5OZy1bs5XdDaW8wkNRBFl5u-lnI-ibMkDmCbf5VnqD1bi_r64Uau3xBXTRDR1hJXR80V04EwWDIZxTqXZlYRVWrVIPdIPe6tcQxnaMqmpKoAv4VwjYW_GmGPciM88x0mpJv6=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgnHMsK6lnf8I5pbiF7Rlt-SC_dZlo9WNPtrOCRSA4B00PT4mdhKMzA184YFrhOx9KknkrJ9JuXXpGhg2KEnymHgMjmzqDF2SBrozeBr3Hwvot1LzutUYvOPInKt5imch0xYHT9gFghizvL=k-no",
             "alt": "Branded wet wipes sachet"
           }
         ],
@@ -5391,7 +5391,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghMNhTvcRAV-b4AGbenDBI9X6bhspIxB7KILJ3Tgvt_dKYhOFlBIjTwhQctm5Vw5cFIc-JffTYgcT7E34IY1tZTcjNYHs7Fg4280lNOt0Jp5OVaJVJJdgKYeKLh4Zzacgh7_Sir6IySYw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgl5acD3Es7XdSDZPLozgMmNRwdfLNkD44MXbz9PVkdgYrJvBzlW1hAenygX9PaXoqQqxK2sFd4dpxJeM80zO8uKY2s0AJ5UdlVOGKBeyHjQ072_V7REou068VjvdzHAI8hvKIGMoIjieM=k-no",
             "alt": "Iced matcha and roasted sweetpotato"
           },
           {
@@ -5406,17 +5406,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGeqiDPPFFq8pPDAuo-DqHeP42L7dItyXEOM1tK_SdDC_NvUZ97PnTSyl_mqPag0dzfYc6u13NUdVEfhl-jGbthFrQoJlLR_OIL-Zqg12DM3UdTHOJLzWSowfprnWxB1Ym7qPyUrLu4R9Q=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHZ7SIugNB8afVjDfCq4Zj9vVTxrz-eFsIrj9GbPF2o6FJG3Lpz9S5ehk7iahvo6vcEqhfgVkcSLdZvf4dzRW1fFMWtMqOtRQKDRjlkOcnQTnZCXlM_yxWDSuwpEUeP1WRwgsBSjtBqvkb=k-no",
             "alt": "Coffee bar with service counter"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg67vOfnJBwwQzePO_qLeqWkZ3UFG1HANPKG2V7I3ceQ-tjQGdqVQx1jImNFreMfhES0ZzjHA4QnSVgvbBZNCigLM8TprBaqpFsIhSfaPACVW_J3z-GWTtDi0X_4Q0UKhe8AZ6-g0NnLr9a=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgC2EiJueHGN9lyESaKGLpMv_ZJ6mUG22IGIxPsq2r6xxEBq4Jbu9h8tFRMRWc3_pbr0JNh-dHgT4bktqm8cLcNQ7j_BXndahDLsXZ1f4ESKe8ADXc_kyHyV4QhCi52wNCsMM-kJ6rQDYke=k-no",
             "alt": "Modern seating with coffee grinders"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzERBu2gHUBNIJeVGmze73RzUc7qGJAT2XdoPh2EFhMuBpJmK1hNN8bhp_cBLXLk0FqFqdVTsoFSDiZLGtVUbz5wmZ1rOE7E3WQ-KO7xMFD4lxH0YIUqXT2aNzWcZ2acwxBeYtpfDYJtj6=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjdfqcSqeLL-ofEoM41c4j4JJrqxSYRPomPBoYNpD-xESRH4imkqDrBYTAojp2Aa55qRhRZVSV1bpSOUt7Wr5hDwtBWJjA2GBP9eIGY795syIIHBeLtpbvpIzYHxL4wyY3i_E09I7ezQjA-=k-no",
             "alt": "Wooden interior with lounge seating"
           }
         ],
@@ -5454,7 +5454,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiwy3-LPz8I05sH3zbmmufYd89qtV9r44_9L9q3KeS58n0V1PwZe99Py6QV5116Fy8DyIkj88p-f0TcsNCu_qPxyHuEovcjmm52PA4lgVxQ2XGbxgGCJXDv3bWuLSUco8jwMSBZ6V0hipL0=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5_ncoDp_C4ycpVC7PCXbO65QarvntbEfKHtvLT_WSlgR_lKwNADGfY6sENF1jirgqznWK9MliUYy4A3TFIgurjEcJRR6txXr542QjnmdWnpyoNjdZwZFXwt2bEIV0lOF5zPKzG4K1FFdo=k-no",
             "alt": ""
           },
           {
@@ -5469,7 +5469,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZr3RfYq0g3Ni1P7_12Q40vFPar5V7xMnNlIv3L-QXBS6K8ftAUiN7r5TKH-m5M2__JUm0P2aIyiKffwl3jlLzOYZXdNAhAA2YDjUGyCAW2mHxsFFhTchSvNq44IxTRb4k-CWLAYfuyJ3U=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGStMkKhppmZj3x7D7DYMPdpfloUoksG2CD4duLOXMbZmYprcUnRsfuf9vJ9hHX9y6Qqggl1gAn_d2-8fst56l3Nfe05gUDkDsp_P8TfVVxbGSplSOOubzUuof8TRt7ARCj0-1-RzmcVPS=k-no",
             "alt": ""
           },
           {
@@ -5479,7 +5479,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjrIfTXwADZdXI3Nm4Ll0ERAFDYweii43y53_aWE3ieGxEmmBqW6x343J0IiKwJ__G7vBkBZP0FjGDjRfzrSgOXz-r7RLat3UGQdHGH2nkargh8suUf1IP0p20WC6zkOfj3rNOCY0yuzqiS=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjswTBVYB6q_B1LZCYfkwG5AS52pNB11Ot3eSN0MSo9b567bPY0pYNhkHjeKCM15UhswRkLrJWLZimmtqtf4lMvbo7C9wKm9ymqY-2VFFPhA3_YaNidQRU2jFti4kr3XdFXD8QAjeeOvGAw=k-no",
             "alt": ""
           },
           {
@@ -5489,7 +5489,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhSHk8aBxtu1auym5FlP4pvQatFo2V5SgKxKOkTBxMVit1oeDIfDZbWnRrO13ZPZ7UxaWyQo5d1_EC7LEzERgcQH3cwd8SsKAtsk_3otQul4TzL2cFqumNz8BP2O7KUwqWqfloLe0cI2Bj_=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgLESeviPOebijdpthYMYG_HKUhShkFxmTmgXkfQ94VTNsd5swqukC0F9mDvPqPdbct6ZEEVgwKT6ZdZZddlFlaF26fTb-GTiihKMbHBog5dS_wzLcGH-94mbh7gm7dvZVyrVdiNNVECn1F=k-no",
             "alt": ""
           },
           {
@@ -5506,7 +5506,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjXeL0dHYsfUnWtnt2xyeFOD7H3MeKY3V9rRs1gIMQUJfKrXkBRzlA=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "2 months ago",
+        "relative_time": "3 months ago",
         "visit_info": [
           "Price per person | Rp 50–75K",
           "Noise level | Quiet, easy to talk",
@@ -5534,7 +5534,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCCe44KzcIhKSg84PNIBYwHrdyiFIVzaS4ZdRSS9fhacFZmNjJbX3y-S30op4Vyy1q_DUiOG8FZW2OdIUnysjYCU9joPgpsJmbUc5qerdta8aaXxVg5urK8CJ6X-Eh9krLVaVhGhe22Is=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjTFI_bKXLmLT2jcnoG6xCnsXgvMHtDLXK1e2NphLbuDQdSWFasLNr1fB_tym9w3OLqdXTe7ml_RqBEeS9gdi2d4SFJ-UzGinOpygtiUKb__BGEV14neIlPGIGlEudv-XBI49TlBFn4jNI=k-no",
             "alt": ""
           }
         ],
@@ -5565,12 +5565,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-hYdVE2SOe_446l-3w_Dl3SJB1CZUuu-DCoJNpCFUIPgVJI1d_3fAXVRKCnj6Bsq4UWi3P7RnC-xal0hxs7oVGDw3g9ZBN1u2I9wq9UsXyKeSepSI7tjy1xV6vQ0gRQp0E-kb26LX8-s3=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi2tLbri2EUb7r9EgN1NvN3GuJIId2pEip_ptsavuGF8VWA3pk5De4-xcNJq_7N16KGRFsR0QZRrIx0EveS1f9DflNsrRp_53RCqTU6JqePBmKD8Ncql0ZXJi2DpZ0aY784W3SV9iSMHj8T=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXp6nOW5yGyO8qnzLxehXbJuZPKrV224uyU1wxpQKTC9BtZFVRbcbdSwL20bPfDBu-0TCpNV29ODQt4b18C7T-tuEESx8WU8QDCFGz3yMVjgy7IgQxoBxPWGuWQcXRXOTgJ2jOILjnPwGg=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiGZSvqq2WrsJI_z0q22NRtfFeOlMgidjgDRD5uD2GpNJNynbfiXlye18QArhncbcrpjxlfXPWgJAbIVrhMcNLiS2oWU7akGpb4mjsfR_dk1qFK9BM6okg79sHHJjgE-68x1OlMaorqvrD2=k-no",
             "alt": "Magic coffee and lemon water"
           },
           {
@@ -5580,12 +5580,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhSW0H3FgQJOou1sCn0aXhkZpoFaOI3tmigLIekGTCcbE8n_r8skkCnUCBHXYFAyfDPzH4Ni8I2JLW-WQUL7PnqkHzxxREvSKqVj_LX6eAOdX8maKP15izsUuNObUrvqj6vsOUf8NX7GIw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1HLfEDWuY0bDsu5A-M7fFcREPEymyKFlE5yZWaSOwuLmI59RCnhBrml4fCVYweaW-3lLvofkak7Ap4VMBMDwDo-GJWLVtdLFFWgySpArgPeA35iJDLq7tB5uqgrc_w3ZuWGd_I8SZJnM=k-no",
             "alt": "Barista preparing coffee drinks"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhyGMSHAkIvFu4q-v3d7mYSPFA6Dqy-FfyUsnT1r9B-UqMJJz3s9jagS9SmXlHYsfGoIf0OvLDLperf-ZSwcoZBYDL96vpygIBJO7FPJllXvjPQ_aP2ZsQviENZLlXitay4cXh8WwQodVM=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiU5P2-e1aH1P7O-GdhuJf_ut9ZOd_6ZriSxY74wtxkgTfMzbHVwItHkySsvAYasspp0_-DoUBOEU4htsL6kOsPwxQ6HI60NfLZf9Ekowhu41kNfy8lBMWTV8JUXLsYTeIxai0rMiwkUa4=k-no",
             "alt": "Southern Cross coffee house blend"
           },
           {
@@ -5644,7 +5644,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrV8bpbcbZC2UKIPxYyRqvyf0-mjOIVCRBlUK8s2jmOGZuZ-5R0bvqQGrffg-dRPMRYIxWJc4FQPZqMLowaRFxs4J85TSeBZbiJ5otS2A8I97JlzlnAghmgVngXFDHdKY7dsMihHF3RfPm=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqbXAia8jXj-En2zEAdXq463hJfVAMMJJkv08c-YyUGVZ1YkNg72AfEtEPHUK9RRkxnWhTbHd9uzwS8987lAxbO6Qy_IG2hNOvzZua4IO4iRXzWq3o3RIs0CnXtUYrgUXlKQBAT64vIPcu=k-no",
             "alt": "Painting"
           },
           {
@@ -5659,7 +5659,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHuPQluL99ehAlDJhqE45WPmxAON9rIPJDk2Q0d0nI0f9aWdEPSxK_zHqXBGGRHaa1Ma-6o6qgRoM7MdSN6aw9SXfKwP5iJv5CC5hZfVn4yIG1wIBj8KCX_XG0Zt-yfPkDHGAVhZsB9Cly=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCVYLxKOALTFlf8uEQn9bXlyTvs8ssn7i60g3CxPJPh_G3Lc3Ixj2lWZsKjwLJjnIhTk0Ftr9cLOIj4G98NaKuoS8hxLBIovcuZIs-pWmDtYpS34SvYwj8IPwFcfmIUSwxjnhdwyXREPSg=k-no",
             "alt": ""
           }
         ],
@@ -5693,12 +5693,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjKi2_XPJqtbcouRHQaaDoPRodCt0zh_dvfQmRaDSuTG76E-CvF4AA0tWqyKEpJJBo7cKRSzZIxz-DLpkthSlqy-CN_CS3grcH_YS3dMY6rX0YtztD4Sf-hO2JYG9UUZrLdIJ9zCxoxDb9S=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKOXyV4Pi-_jmTFTVxLUOgDpWL12t20KpSh7RiUu-86RvY-OKf1yucetFuJzI6vaabwyT0P6OmuNXBfVpd4JB-1m-DsHpLc7wymg7WChMrwuJ307Nz0our_XebqLAe9G1ZceSOXv-anIwk=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjp4wUc3VNZlETBf76bb0cwt6ym15rIX6TC1YqTyLPcyyZ88zYaxTuW12J3FNnu37c-mf6mzXdJDeG-g_PjKkOcoQr9vzBD8TVDf2kt9OP9ERSsuahpqkoG6gCRjqxQF0W7aZvyGWLz4P-3=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjpbe1ahMMtS7gOWPCgivSD9cY58Omay5AwP8Kqieqb5qpSdE_F4kJv2mSQ_z5bRWjV8kxGVW15XeZ4ww5QQLX8BSAibBcZ_O9Zoj3iItgsCD8p5j1wRrV-FhbjiCMnYnWlBOpMJ8RVhmUa=k-no",
             "alt": ""
           },
           {
@@ -5741,7 +5741,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiS88tNyo3g3lNeTiqmQGjY7-3imIQRbeA2K6QSsNdDsq3rkn4S9poxa8qxKlaUSlwzDzTgN0g1FO5hu83JzatyBCe-ayDvtgqqElWY1MlF_mCLDCqmyhvEEAJ-Uipq5hEHHZqtThpHD8I=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9o_deHRBhZfQ_65g0-FrxSj1RzkVsagl-f_NrjP-KaY5VPJpCevlA0Jj4LIk53WM25fBZAut1SAR1fwuD4p4-nE3WOdOzgvwI8-O5DBVYRPUe5mayzzyW9ZlZFCR10p4Tm-4L1d7HBJk=k-no",
             "alt": ""
           }
         ],
@@ -5775,7 +5775,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj9d0JNZCWLd4s43R-8z7YFxCq4CMALSrbllXPGoXGRq2gZSkuEBFf53SyiCdlwyWF61XtY1b2ZVa4OFtaMJpMtIYzN6QDjcrYv-kgWk7_cXgEpK3vhQ0XYzs5ZWO-UFy6kK-hr-3s1Lw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRLjSbKvo3VKnka1wWP9uJnQlKDAKD3gTClnDF152wSiCrwEP48JuqGpJFDzBr4D8GDIq6BGZ3bN7DWhutQKW-naZgpE8gSS1r4VkYoRO1e8owOMkqAsefNlWEEeUHhLIY7FvAOHcbag=k-no",
             "alt": ""
           }
         ],
@@ -5806,7 +5806,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjn8GtItju6Nu0x9MkQMHcMNDvHkkX5urTY5r2tOhpBYwE7a8349DhJ8oW7LRBxEtlJCJMpb_9stj3kFp75YOGCzlmfXruZkyzIp_KHW-MbYyWhTI1uEGUcXEHIY12DS3oDSQ3vN98nbmKu=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmQljSPPsPncwRdpwwmuTu2FCi0PgqN4Rx3EdMIhBX1cMrZIsCGH7LfVGXQksay-c6BXg3h3BdEcDR2nKZuXC8jSZYBWLNml-CsZdGjzZVPTOVKrqhIo8Hm6TBY6kbBIKkBcfiktSimJEv=k-no",
             "alt": ""
           }
         ],
@@ -5840,7 +5840,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiviDMsXgQU93AptaLzUfeY7OKexn3q7J2wCiSt6J4c3Tla_hAA_fFsqTjEFudKjQ3BsfD3CD0rh2T2-4_29CvTlDf9xOla2gk9PDDE_ubMUx8WP2XNuKAkdJTMipo4isbAP6X3RBFI-you=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilJkrNygnYrcxPBFZe488qU1-PeqRZqIH9WygW1gTMfFzhKvJ3IwriyfXDzAJmXtK6NVm_nVb8u1yTzKt2zr17sYN378rZj6dSUKVaKDNhNXEor4f9ow5G9xJHKL6sl0dluYq0PwBsBUz0=k-no",
             "alt": ""
           }
         ],
@@ -5852,7 +5852,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocLCAG2tWNEbQ7ePoTNo5W_zcPnpQiIPdXW1zRUR7eKbeGJWqA=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "8 months ago",
+        "relative_time": "9 months ago",
         "visit_info": [
           "Order type | Dine in",
           "Price per person | Rp 50–75K",
@@ -5887,7 +5887,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXkVIMUKT7bwBkRnAUrMCbTVYuQeP2TnUKWCH9Jd7Hp8MfEy5QvVRsfYMdtjNemW20o0JovswKNFdtvvCxo_H6OwwsJy-1gdQ71tD-qGQuCVzLo6qrQne9OfrqJ2T-UlmVMPvgXbszV9D4=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiF65luzu9NypkMJY8M1054spn_4nGraDhVUQ6Oq3W9wEAMsUU-Mqnt1dJBaZWR0gJYITYP_9Tqugb3mCz3SMiJkNu8SLJYDn7jQ5xU3Ey20Qfy1UzXbCsldR0kMydHWiuBKYHKZeP0cctM=k-no",
             "alt": ""
           },
           {
@@ -5927,12 +5927,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiAN-N-BMSM7BNAlZ5stTV5ot3nQ0rb_ozEPz1fgeFmMfkna2gIUKthLbR2NJDTDSQp47ZrG2sTlEPc2_aBudpNRtsW4jzNvhsrwa760Q7hyzpvfMGfFbI4FQoOhQsFBK9EtigDuCVJZELZ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7oNHRfd5tlffirCYoOnxiA8ajzr0hH8PXKGw99vOXKApE5ivrGMeWm1dGsSfekO0aOIxSQPCz4KHZnDuyI44KlJ733uGjAyQLb-va-KzXrY16BKFA5Y8vQkw1KCOcIi9AfKE58bwK47RZ=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhzrcgZAL7hdS1ZDV8FocEJuqAP5WWJgrgQa2I13NxesOu2zbvbaXF_z9SZRzx1Dur1qpBHL2wfbtiX9uXY-F2vCr7lmNYOrO5vaIT0JBQXCb5fc4_t9HKco29QHsYC2ieKzPmnQOxlL4w8=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVSlwuQuAUAfIz1QeGBFRioyefqtYibTwRoTFizfBLepkoHPmBBMp8kSvQk_R3bnIs4ywC2BQQvSzrEODqecE9PPwSwrmQbnK8Ax4JPQvdT0kU6rGbEavU4G_NAAWDp0Az-wPeUjkdd-GR=k-no",
             "alt": ""
           },
           {
@@ -6045,7 +6045,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgjOpgJabCsUOWLFaSh-bqu9jeUPqsirNtokXq-rqAkPb86AZluvgyNomv_ytLrtzFr1LaYIPuLEs6EaJ_ZxNWUQCZplC8UA2pbgSzAzR99D2H9FAOOfFkT0xyi43pKhR4cNYK92l9mU4=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiu_Y7XPTivAWgg-9hICAbUhK4-8wBbodPv0e0wWDC9FC8xFktmigHpqh1p3o_sOkgdoisGdCcDFg9uHqQhWiW6ik9YeCCdSngndi_j328dk_Y-hU8PoZai4j4GQkl3wIXtKaGdjnqY6o0=k-no",
             "alt": ""
           }
         ],
@@ -6203,7 +6203,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuWTcDAyO13xAeNCdNGTy8Bg0Rm5O5siZGQyjLA87eIj50I3YKY4zfpvGVKcgf-mkOg-BrDCcX5_4PWSb99UX6Uhl3DuyepVv9h32Wuzsf--D9aH_iYPQniSubOcGjHLyTV6KFUP9ltXCu=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXjjzXTgqZuCdM2q3UvEmFKiDQLizOmHp-O60OPSDeis-n_9BeqEE1ROEk4ZnehPstWGXWSxAj-3d_-Lo5rFOhmsT6BfDi0a7uAeSmN-aqWPimlAsH8D_R1bF1YtoW5wvYaN6zY5kKss7s=k-no",
             "alt": ""
           },
           {
@@ -6254,12 +6254,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgktX65bafNuqUI4V2M9b_jzYfocnOCTSvbyIP9CmOIzGVMEiWAAibC2fs33dB6IbCqjfZxDnEYD-cGt35Xb0Z7UonvevYwYlF4HzzyYDxJPjwuZPn9gcBgO3WlpQ8aQmGrgXn-AkYsBcl2=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjIr7gjSr5cGgyGOglYtd0MrCh-9e2HD6URaWaYteT-Se7_ybk0XmGbWwz8XR5gP3afhNkjkY87OkdJXMduN6rbpxws59xRFyd8qCGfVPOgmRcrs5JN6VAWnMqGKVWdli0CIXmbyhvH9bOU=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjff7B3mhnFIBsME-p3s5ekY5nkMMAYXvbLib1M9MkqwDDy8cW16vUOZ-2Mif5puRgQPKXZEJjLb5ur_jS2bFhN9wioTfsfY9Zm7xAzqliF8FHiwzRaQw90k5rrRTJPa2nEBnAb5KQm0WFQ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0bqlpcyVi-yIfApEg7-3CzTUGJV2K7fQ04EQC2TRmixJ9l1bsqBf9l_6aDbk9htX0VnDXlWaDPz30jfLif0TL75vahhjlF7oB8TcFibPKmpOlDGdrN0ZdWCHkVqncwXP04whIR2-XfpP8=k-no",
             "alt": ""
           },
           {
@@ -6269,7 +6269,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgE8kfNsTFKk6S8YzuYp92QTCMGSRjIwkHkKyUENZ6imkMLsbNQGppgBE-FwgSWf-IeXv8u-BOmAFRDU5emCcOgfYR9W0_u4LE0nhLMl7MW81QnzneVAF5gjaAnuq1VN6ZwrCjKkRld3wN1=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WidOmQ1HU6ljiu5NQfq09vRr6w22ZvtXPB7R5pJMAedT8TKI6fnAQ4_rMxnjcfHZC1TBx5m8y7NDZafgq6TY_Xm7cl19D-wVv1cHfMmRuryluQkXan7Y7MqUxnfgblCc7SKAPxdyn9CH7Vl=k-no",
             "alt": ""
           }
         ],
@@ -6331,7 +6331,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhQcu2ld6-_Ce5eBa9PkTySofPIPyMP9_oevsmqIxG-jMHMUv1dWNhq8h__o7lr4JZ6UPXvy54MTaIMatmA1JAjRDbxu4L6riZaf3sfpIksAd5kFMUns9JHtXk5vDVMvnaBjXxlz18KEloT=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHbNO8sBfqTwfJBBFkGOny0LbTA91MfHFBDZgY7N7wPLkwyt8db5R7EskpHE76nNlRJKuKPnoaJ97iKUMphgC4gZOjUrCXk0hWvrAls4FFCSOGkqv5svqQZy53l1VdDLwJq8uy9DkkeCHa=k-no",
             "alt": ""
           },
           {
@@ -6341,7 +6341,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhAuXBP3D52kq3XgXh7vHCw3_hKe6SMBlX-Puti2BPKPJn8hE3r2nRL_VK4Eky_Gt_iXsD6SXIbKyKxy91pPG6TBoqR1o8OW94Db7lH_2jDypctYkziV-020SvWD12wLWIx92uCvhdf4UZi=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgrKX-Y-RaGyayhkGNVZA1iJV316nGCK5X_VF_TSPGb9FQLrGfl65xFKH3XfvCP0iXWxWoPS_2lVmFHu59FJv9B4zxwZJiUvGPK_kiyJ1VDeBjlPAud8OM3WCVi11AjwWICHn0HUQOyAq73=k-no",
             "alt": ""
           }
         ],
@@ -6467,12 +6467,12 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WieVZ5Vzqh5TtY-LZIM0mKYBXIX1wrHpIMRSZRuXrCB6brvYA3fTXJEcAEWUOxR8sqWZy4mbQs0me-AgOYa0pLv99lSIZmJy3dulfz4fN7zOOCXOt2I1-zaUnu9tZ-qtoclr8ESpcknb-SC=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEkvb3GF6yCIfrcnNFC5-gKTj6ikKLPptLoqLJaM-UlI8j9Akp0ueyeAwNv8CfTOKGyCvqWNoR1-pF0xH8EqNYac5ILoUvA8yoI2cHNoX17y5ar8SpfKSxqXvxxt-GBshZJjCym6i1c8-v=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-pyQ16UFCwn6EEutDMBXB0m-AYC2E1MEc4HNhmrXIdsR9kMQAR7-dSiSRw7dBiZbcLb_bDBwfAd8KufAayjHT_5BK2QIIVgWTyFmaWp5gdt8UTL_5QGvBAvWotAy4kVuhFG4TGScg99Rg=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whs1f86nFYwLRljGKjCXRjtKPz32VcZ9pxGyBurHDX8WNpbejWob6l3dBEyRapuswG2sR8uARNzEZy_4K-uhfyRLI2R61HQjjeyuXQK6BNjoDvFsJSZIiYqC37PpQsUCTQ_n3X-HDVc09H4=k-no",
             "alt": ""
           }
         ],
@@ -6678,7 +6678,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjXLSwBJKbMsFs5bA8IPletumCBSpmvO3CjqJEG_GrV-QcgcMes5Lg=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "Edited 2 weeks ago",
+        "relative_time": "Edited 3 weeks ago",
         "visit_info": [
           "Price per person | Rp 25–50K",
           "Noise level | Quiet, easy to talk",
@@ -6732,12 +6732,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiav9oynQgxMTiiH7KOANUwT6ZNL5dJgXTOQD7ctDnV0reQbgN13ZKacB1O2bwiy9s-KlPAJ9Xt9QdhVGO_v07dul0_pJsNL2WFiwPZHmmWJD5ylK8TAqS627s8ILJRi1-W8kJyxeRXksmh=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbzRy7CIXwFWoYLKjMCSDSw1CwklJbWzuRkOLg7KK256wokr0K6VeIS7V8vCfinD05TsNIGiDjo0mZDdpXIbR8TQ_vr_7SHisRrTB81h_ig9lIoDFxO06_f9EdWtJK6f662612FIdy-uxT=k-no",
             "alt": "Etalase"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSlAUSAUwK8awpgHRx45fYf7u-9FNTC4jWBmdkx21rwfyt8WLN6GyRJloJPgYZhA4scfsOv7_Lxd1xRbJZ91AuSTcSdF4ODp7-kZyQ0XPcVAkSrAF25pGftdrI_wZIZPDP4ni4Jz7YW1uU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhML7S1nT9yLkQu3eYMAuQZY6d0y1gQKAPU7xC5JYrrMnKY7D3RFb71k3HB-vglmK1h5EVeLMpONexDxNCmtNDzc2ebc12bddsVcOJblU2aYDhT0p84KHfVVJQOFtrVon0hs3glvkXavfXZ=k-no",
             "alt": "Kasir"
           },
           {
@@ -6747,7 +6747,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSwovsZ4i8H7Gyy8ML7EBJ_MKZfzg_BKcLrKvQnIAEkMpvMmzgZuxctfCEScxa0b5sAzZTqbHYYeArxCRT8fjiid2tdukzIzJppqK2AH79P_b7eHqAGUr5Rdg3OaZYfBO9AIABw7HteU55=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWC6zbUtY4NyIpUH7_AA7ma1nxsWDHm3DFM3LrMg2CBzryOuDxx55DbmoQecxk7YchBQA7mhnaEGvSTPQW29TrpOZFhUzw9lH5MFsjUNTlcVLjEOVv306J9LFvrAIq50wzShHHyZJS5u-I=k-no",
             "alt": ""
           },
           {
@@ -6757,12 +6757,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whi9L5Zjp9rZalPE4NZPW0Kon41jPZzLII4ZYsWXXGHXQJ9eZeymHpANsV5ROy4d7r4nAsghy4--Zmp0vbnJ_bKOXVN7JLnPXNhBlKfCzM9C0YOrDsSHkRQL49jRBVsiIcrfCEpIA_1zgw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjH9RK7txPY8YQtGWdmPUbqsrfF1i6myfHied6c5fCL4_cj0u3ltiSzIJC2_kYXycQwzlBcQmcZnWLhjy5Q-zRt3ppgJ5AQ1IXa--6tiNKgIRsjLXaPh3dfoqm3EhbGn_1rNZ964aEU6x4=k-no",
             "alt": "Interior"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTM166HBT9wrmMGoJB3bK-QomeB3bKySNUXScVlhKeHwgQYQ3mngSQu8P6G9vC06xkaHsP4rtGfHWmTMAZwpRx6RAXdvgdKdPboGB_zuDLFyS9-XLi8H-6RlIqKIwJKSoJjQakhZga7u9q=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjdKXTOlz3I-dRT9fcFWAcMDThFpniP5xMaDnYeh3-UErfnX7adJdBR6Zvn2oRP--GL-d1MWF4ZLL9gU_IoiQmWDKLsMkta45401Eb0bzKEvQ4XUcPMxTMfZyPJDivUQH10i9vT4BgyI0IW=k-no",
             "alt": "Infused water"
           },
           {
@@ -6772,7 +6772,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjlcygl9-BrR58lz4QBmVejdsjp3rbsSF5Yq5ROkUoQXVNT6WuE6-I6W2_OzC4KeVxA7AIZ56TgZGIy9wBDeG8TZcx16llz70C9by_-n-HS0xyohbAQVe8vSifRskeLG4amegRTTexzW52S=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjuRdwYAXKAZmtCgNyqsBtMdSW127srvHMJbputBtopCAYQRYRTeYj4eC5IaoTtET7E4YvIU5Lxy4jxG8PNn_d5oyqJmoIP6TYNPlMKQ8IE5Nj6qVMj8Gz-HF_4qeG_ye9XoeamIgzLo-PD=k-no",
             "alt": ""
           },
           {
@@ -6787,7 +6787,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_AEskMpQde0_D56PR3c9QPJlSDsnYce3LoYLyEnejXh4NI0614pEJRM3tG6UQfMA7waZ1cLHCcqY58G-przQDkflx4e0VLKok50DIGss1yZCJdct_nA4CSzjUyWqxdth_qyKU8SYogQ4X=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDBC-BAxr6dnnx3tRFtZ6zbTIzBShD2E35evIOZddM5tdlbmTRCxlKLLtEyMypZypZsOsd2s34zcCuXJzKSGANzkj_TMrAKq_stS0LMK0wA9CpYkPckBIwnCjUYDAiL7hR-zBxoQwStmHn=k-no",
             "alt": "Kopi susu tiger"
           },
           {
@@ -6847,22 +6847,22 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhMlJ76rriRGILoKTu5ttiYfnmSjrXaK9s-eb0jliY7yb_GqCMw6uTQxvUKKhOFq9tRkFJNJzyS4ylLsyK0GiVPQayPjFiHkC1PIy973rBFs3MDbM1DiwyIXn3XGIMy3MV4kt0UvZoiFc0G=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1iroyt4Hb4qdxibSSdVsm-I_M0NLGoMGouywYD_PHrfH7CEt4e3rHgZ1pVpRc6NyVVIKGIKDW8Vhqu6SkXYpoO2yc9uB9ZUhsWCicJOt18eQenOBc_IZc4LRAjtFyrzdT8HGs7ZaUagF1=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_7LHqRhavI8v7GdlcLffr9WD8Xawz-yLACksemd6Hf-PpfhRXWnxQLESwg4sbEHJ_L3mUHANQaph41XUySNUWuSg6PvagnXMfbJJrkNmOJJpdN1g21lRd_dTSizAenjW7KQ6KkOsX93dC=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhHKpA934MJwsefrgfKqDC8K8Ek0Qqse0eFy-lYv_6og7J0FZbUqgDEBZOwSe139ItFUZrjl-vp8PFk0PdYyDO3T__FHq9pTTx9sW1ElFZjnuLBQclZurHPD1jAgEexb1Cb8B5Vjh2BDWDg=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjBJ03bNzKr-2TMfdENuohpGXPXPvaRWE0V6Po5sk0Dr-4hN0le5OIUhx7HnJj-VoEdPDV69Fb27ODZewX6bY9xZ4BYPdkc2hTgkZTkgc9LFFbp30a4vLlQxqbsh_xyUCQ6AN-x9CLa3KA9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiABw6w5l3dSi6S9oZJL3nXRzo-LH2yfXoMsSXmdYFfnfcNozRrF6jk1ASh1cpIyuyuj5EMZORt7uW9wUgM0QcNBAdmauj97d2zzTKH5aXnlrijpDWqX_Q8NpmDM3JBIbabcyoab0Ukkzd4=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiuyUzDghBHFLVCL4Z7mbrxkSfs2ZwrShUQgvY0RG_TfsrcXQGQCBIfhLPyuJiDF05arrMSNWTMtIwvbnN20HyrpYVctgRP2hGFM2yRpc9mVhm-xlaxqyJb9J35n_Man0oR5aZw_GG68_Jz=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijwHuWKYtUwdSnaA40rXNFhel9nGDnGgwsuCem3M-MM99iWurECV5lvWt6kDTqzq5nPUJ5hPboOBh0mwOwVJZGY30G6X0vjcAW_idbwY0cS_-L8EA7z2CJAqQ6V7W1z7LeYkhKhraEzohe=k-no",
             "alt": ""
           }
         ],
@@ -6895,7 +6895,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLj1MyK2tb6ht7NcoAJfytKxq3XCW9apmZSebDpB6kSQcWtT1bsGJMLT1WSXjF4hnra_9kY538KILOKuqPuBPG9KWg7Tt1O3ibZzNz2ymzxTKbZ1bJ_DsDJ9ojFFQM9upTWK_E_lhtzR1I=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiB9yLoGnRo4jKN3uzkeLLHsTVGyUoS09I3d0szudFl729bMOku6wY6Q1UCjjPlj8sZQv_MeCGbEUSL6A83mfFptLaAST-1Q_zVQ9JhsSCI9MUkHGucN77zow8dup_LxuoHJtF02jph2QT=k-no",
             "alt": ""
           },
           {
@@ -6905,12 +6905,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9_LN3P_OmSJ6_rWE-CaPRtqG57uul_PSPTwbYzduMotwNXBAYTRPjxb9AKEVnRG0MVQC4DOiH0rtAlmq7gf5sre1I-hicgQDrwwisrYUleTOhm0-jzwDnQ5l7ERyhiiesWmzQk9mE4h2r=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-HKW7xxpatxNBVdPRRAAqebTAP9C8kCIZk7VQoMUm-tW8WyHcmF4EhL9qrlT1WRn5OsoymYVhsc-Ms_YFXfGbz5MhVnDqzvLoLNiYlMGtfI5jatpDY1v2ZplonbfJBLXmcaehbGY4Fzqt=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjFQqZ5FzI1K4TY30H7S9cQF7OX-tEvyfAwddrUtkvAyvFtAt_qBTUx7eZWIBJaLCHBidry2E6CFEJwiWgzjp0R72aCHmA96GMePjOefs4IBnWcM7tfY5SH4fcEWsieGHOw_5zTCCVrEuw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgC76LIJuBcwx9ObC8JG2pA30Up5IqJLWGGCGzEfYpgFuVFVzJx2HnCEmFAnWthkLCeNKqYlsdPj-cARXrPTWOHSAH85iRmH6Dvzj3Awol5_64HklmtRHJp0m0EofpxrMbbD4LForVmp_s=k-no",
             "alt": ""
           },
           {
@@ -6920,12 +6920,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhM0pNmH0WzguQzpRGJv1QSWDHPksJ1Xmg8Ug343I3hDFWDYEFb_faG7tKm1cH_aKxGwlx_x4KnUjIfWavBI6AmxKGH4AJ78SzAb4DicHo9cPB1Umg8EHAa3VehKvWowjKi3jMjtk2FAMPt=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHCm654juPz885bs1w6jKu-KwfppVxkxzvygekHAAOunC8geAOXjCqfBBm3UYHBwYQPQbpRvuZXerGHQ7RJx3JIfUs4q4r6v290ot8SdKJ4mvHiyoFXzgUHtXAM9CPaPsmitvzj_VifcLu=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WihU8SOCrHhj1GvseX2ut75BBURQ22JPSY9YIwD2G7oYeqwtANbqeQdBEMAJtevD_21xiXU0Tn6tH0Xv4MD6LAuBrU87uiP_G8MDTvsNQ49USGSM01-lkQKRDIGtKmH2PS3-wLl6RfYoiU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-Dg6j4r-z4YN4vKSJA93FnoSuK4-U6esnQEC2mbwtSNYpZegiDv41wbn5BN3vPjTQaTrpMlENB38PXqRK3np5Tv3EvontEReEc1aQVS7CWTYB3iVWCe1jolWRCMxeylJZg6a6uQhdKew=k-no",
             "alt": ""
           }
         ],
@@ -6974,12 +6974,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8EtHPLOMG4Np5li5svRlxRAZTZXEgET63OcAwdvhzsvcZ5muv1rse3KTLlCMhELTNQT8Zncw7KrfoXx0sbS5RLx8JPaXf-meu1bHUp7OXttv1XTCL7V84ArQobagkBAX2U6Xa_yBimAih=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOrFH1SCxljyTSif8nyMKDswkqLUtnqBopAwswTktjtiH3aHKFsbIcZFhqATw-OZG_empWaOe9-DvdKp5U9NkMSqLC6YwkznFYQmaslH6Tdl58wrxKsC9uigBiVAi0mvtfD9umZ3kVL9qL=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhorqNhC8fAzbn7uD39Hl-e6u-vutabQQiVatGNeimv2Uu87rIlS3ap6WDjHpwlu7MB_pO6RKR5JuqjRwn0Y8yPMJtyxLrPfEMTzR1y7TZq4DUtgj6mIuwU4kZnT6N8PAyEOTalmasfEAcD=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6F36mNTjIcStrrfHDljB1-CQV1A8CckGfeHCN0ICIYQW1zIHWPF7PVzelrwFwU8LGIXaZV2GXmOQUWje66DzxKmk8MQxa6aRDvZJbRmbcJzGx8IhjiWlApFbL1EiTChqter08ittrSOOF=k-no",
             "alt": ""
           },
           {
@@ -6989,12 +6989,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh_BGMET9fvxNdFNl4SwxUqSWNB-VQBfM1PgLxBuKGBGHBrws3RnBGUr9F1wotkB024w5WLR96Zrd5qZLt685vYBq0qMDSNjVOML_O2FKW8v1rVktIyuaWxcw-5ANYayedploppa8U9FCHY=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzZcPFrsHKzDmcQvTAjWotJR2ENUPIiVr6wwiNmE7jKkyNFSa-QUmHu5JVjla8Aux9ZLZ26JOjhvkdxt_TFpoYpdyBiOWt5Y8XH9cQN95HKt3wP09FHT4b9r1udA9YHJ_eOr7B0QdBE_9M=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZsSCy-ng5aeMwwnEFDxLIqB5p_RiuNHKXlT6UOBgKH_NQOHmQwXm-q_mgoyseThkIjzSOKje9UYDKbCT4m8DC2Dk1guRT7xo38_rDKNoNux-vSXeq-0x6WIV_v-Meo26IDF_wAf1heIYJ=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhinjyGM5K3dXGHNhONiczgF0MvatGxWv36pqk7C04F2iKrjhX9kvV0Auppn1sNUJpj9ZhdK81OziniTFHv0f2BYo5m6NlJJmfiIvObPGmOGphkNGdCi0qhDq6zLLUz1M0QHaAOGh7mJZ5-=k-no",
             "alt": ""
           },
           {
@@ -7009,7 +7009,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUnCMg5JPT8xCEYGDYwJEhCz0YY4lqgghtB2UL6Lz-T0C53GbJq5NBGA2uTMzCFmnKBxFvrGY5Um2A8GAnM--GqTqUHQd5hf3dB1Ydbkk0j8bZxFITJRvS-n5wABsccUnXJTf2zL6OoLw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbgEd9JlR-a7iiCzO8fh8tgH55HOxFJbP9KEa9XaKT1nchNQGPPUO9F1-aDwVnaZHpN3_dKY4zZzqoLApxJyH8bobGNHkXvkeIGFZKN-uUaQEbbGpjfWO0hBICbMW3wynX_C-YaGN-ahQ=k-no",
             "alt": ""
           },
           {
@@ -7019,12 +7019,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1dHkiwd5UVb1scmoneLZd1SMGNMkL--UYtaFnHJ2RPfY34z_JQdd4exg7yARbX3DHQ9V9CvGabiuMIH8y9GLYwQnJcKbPILpv3BOHzIiL2ymf_BzOm8vlXAnvFT8ml0Z7eAtzzYFhK0Jq=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6lZzOp5aLv6ahbRVHczmSeqBYcmXf2IdtH--uecTmLHj41yKRY3bFuJm2Qsl07Kll8QAJZ1TWr0H0uzr7xbsjAwI_MWMZVV_qZsX3Up2ruyaGfu1LU_00iPggRYKTe8b9oyPLnX5rpvCU=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9LYEfF42iIHugQsHfSJnS6ujXHlYNcad4zd2vk9KF18qsowVU06pnrz4IHGXCPKULjYOpbv1c7lG2lVOAdz2QzP1JnBCjp4px7xCy7laMeNGLJFQSOP_1yPurwTg7uttZZV6GPIKvF1A=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1t01N9hNNeFIj-hhd4Zl0H8fyZQA-b0Zaugi157rXZZH73C1tXAjeRi3TGyrfjRrboMjRK6GfekIBdqKvhqo0E29DSTykm8xXE9bnDghLXUUia_Ho7ySRzgPCSe0XkLl6eJ9TZv2lm68=k-no",
             "alt": ""
           },
           {
@@ -7039,7 +7039,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7rvEJ-_AGIKOEIYlynE5o2YU9E6X1jAKS-FyAsPEgZzDEurAH-2AVErZal5gfqiFt74X5AiWaG4xBpxGIAxW4z6LEO-sB8kNp4gdZ4Xu5_5F_38XI3evRnfaa0Qog5YXxm-OjpBBjiiEh=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjz9swcmSxAFZxhhFydur5MnYAf0S1rU4VTT1orMb_Nsi4fZIeJhLxCQ63JVICHgOA1_J7rf0ivvoRtkGtW1tHcvvprj_VaIdPCy-WshtrWnbTzbWZJ8IctEbU83Zg2_21u3vrpfym64Hx7=k-no",
             "alt": ""
           },
           {
@@ -7049,12 +7049,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPHGlhynv-qoDoNwyW3DXOP2RKjXo3-uADu9xhdgLWYnwuhNI-1sroWeSzbtXXcDiT7ylawktZcULfE3euYN6exePe1XGY7bsJKeMdyYiGrxEGzGXkEvrWSKoeNAjLiH4Nj-bEsMHoHko=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigkD5HZUuyPoF8xNExBF9PiaMp34WJVjZLnSWD_3dffekw5gB3x1vtdh8BK958_tfTnBfq21q7O2H6HOn70Kzd8cK9ZXAbTmNNL3HxgNFGlTjnYlqqG-im3fAegRu8KTuCdZFUMP-9z8Y=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgaNr8f4-IqHuwe1l107ktsvq-YaJI0LoehxUPJL4O8yCDUyIWIY9A8xqWrv4qsUHbkRdjJGj7zHQ1bajmfHBnU7rjrz8lwQp2zpLvcK1cbNZY6Jouw2uC1-NVd504LY2ib8U9P0RBdxcM=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1z_nTtLdiBFyufbuy0I8FOGVcswBPzkGJ8xlIoPni8Tdh3ptHtRk-kUInqsqhEDxj85DPx5LLfeS9XtpwIL79KbNDTfNpxWwgvG4trrCzebnN9e56RuH1c3nfSJFf4c-7xZ4EFJ6leKk=k-no",
             "alt": ""
           }
         ],
@@ -7098,17 +7098,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhHoypJT0fNLt7fe6gaL7ZgTjGxqvbx9n8DVivh2PVyFT64Ey7BLFKkYn66Xwq3l9AALGiztZ5ecvMJVvqSe7QHWS619hrpaWt4ZNvFNYJ4FUeqxHke3mDscKY-qOG6vAeu6AWn1pSFuCA6=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheYsKwjrQZvziaRtOCUYO1JiA7H6HSkXQI2YpyZdaV7aQF0AyFz_XvvwMn8FonMoR4z21V6FnDb14OjaiPY2qrKe7oEwICthy_9E_b7RRhTFCcvm5Mz6luTgZbP24rvg_wxmCKrjM2NTaD=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBV9USBe1fR9fRnQ6MZsigvloGvH-kTo13i7ywBOAwW_CgsHj6-ij416PX9hrZlzt_hXL02GN9i2Bes6KEKVNefiVvRd0bwpnCUHaG94GnDx2xWTgARJQKhKDGYdSzdxOmmkHoegCjrM8=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiT8_PDVhqvn0FIzBVQas7K1P2kzK-zqZZxf-pNKQpS32rCDBATsN607UnmXA-uVr-tJGconIjT4RsaOG0m2KvAffmWCVmMKvEH8obhDzUihSODlKgDPvcgZ71fUr-dNhp3FdJRdF7bTDA=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh0O0nCxl2tT4ribULxjgdb7aC5ecZDw0mA0NajE6IdO41c_dXiLSQ8dKLgS8O3WdH5uIHAU3CaVIwxVSId-n_AjxTs78Kso1aH8YJd_kIHG8hukkvKOpDEN4yCrZXf9q8bXjWs8oQ1kcI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjSEnSOWiAKS4OPTX3JGsl6aqJd_3XBnrSa49Yt68AcOyZvN9Ene_Ah2OnhHHjHWeHTWdvEoMUYW0Qm8QP7i61jQDw2v1jxHwxBQPrS0LTH5e9AXn_sH9et2POX_Pz47NWjVAdNPXovk_M=k-no",
             "alt": ""
           },
           {
@@ -7118,12 +7118,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhsFwyqJQwJ4S8YrQPqDHakvUVs3Xqad6msI-RoqxAjNdutO3NICH9sm4p3WzyKIB__5Y7COFE-qgZYgOiEi66FoQGpfEtlN0nKsJJ3Z7ZdwjLiZ1FAK1VEHRP4ubLHcOkNI5eq_OmiSMpI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvQW7KJS875JTLfokh5_RMUL1Ui5Ukj0t0p7k3iMSBVqjydZ0KOgvKEXIeFFHxxacIT0TqRjnkYdurlqw79duW-9WUK-k-pSsKRCnMRSoVV3zaxluJoyC_rp1WLINomB_F9NyRTZ0KOHWE=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhzQ4VtiwcfBT7ytz1XKcHV7Xzd6PTis94hwIK9mZ6NlFQqrcKD4gbxjUUoN_ciQRYvs9xHBG70yG0e1lUPmqC2TSQVfLeIBUnIq7nRswkzi7FFAHOUrc_nYMh1k-EKS-02gVyIvqpMXf8O=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjrAx3dwV79XjuzZN14XT9vIoA7OjuwwRQlQZ-EmuMgt0dM19SpHXnWBvYGsh9VSn-X1MI6fqTNzMv9YqUnDNRlNoe2QctN56N0U-RY_1TmSTTCM8zpSB_t5cd8SkF8KXIVylElePViMY9A=k-no",
             "alt": ""
           },
           {
@@ -7163,7 +7163,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-9PfJajke4vM3bxQwWzBSKhOMvNqixlvwpYHJHwR2xUxXZLTCUr6grDJ3MWdQ0qIYxwM7gIAPMdTkIVDpUP5lH7Ne6IiUMeZAUmMagJ0qCUVWjtgaNzyYXdAgJDMEK5ZjNaEGn9yL1dDK=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WicUAht1LfT4vGo3c9iP-eEGVisJGS0JIA7G7psnudnVNLtCIOzukOLxBPcEcvOso9HcmpX4yPh3Ye034sqEolMo_Yc_d1bWxUqEwliVIowqKdk_xi4dHBr-x3ZoSGvler-5pKCXLD2lMYf=k-no",
             "alt": ""
           },
           {
@@ -7183,17 +7183,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghMbJK3zB-nqswR4jbRQnyuc9YSqAMOoR72phdrCplOFbTlEZPt5dz1e9PInuNPf4pVXi575ZKeDCVo840CZsbYOZAueBj0nISTKZ85l6IHtthsj6q7qzfT7Yod96OroJ2SkG2nVnteZ1-=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjepIUowl7z4xDT6mNygQP-qsqperpSCqYOXRG3IY6V2iEHw2EXKUN9VkjruLLhqH_JZH3kRMMam0aL5Is5TgzjRE4jocgsIVst5FON0jygxE_NWzWi9aBLdjBD50C1BrN-cwqZxzGwqpbC=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4lHoU5upfS-pvJAS0catsVFw-Jq4lne7R8qbF89_zpgVjmP0eoxOoPu6R6TyQvdPLLX7Tp_9-prVmunCxZjjA84p_xTmMAsTmUzpN0jFzNoz-t2TWzHzZEDRI43OGPA-EifgLcjieKtWw=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJqU5TMbZy3h4nSjkc1x8BE9JMeTqa-U_p8XEoTMzf77p0g5m5Lz_zHav-tB_25KNmKjMxad8IQFKSjjQSWcUTqlqPpDtUD4zQ3ExU-RLQRPDlFqjjBNB_TTP7vNd_QAbPhwbyovfvAHcO=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WitL6wj3JflF7gnkk8fjLhl0ArcMM6ljEzA-hwkcm0ksXMcTUE41-ylQ3Mx3WiMJmiwfWkcsOwqZ81qT2d3LzlA0tdXIcRuEzN2MGfbpLk-qG8NJOU9yL-qQsnA5SQjghR7vXQD4VAWKovE=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqKOhpvPh6C0iQl4FD_B9rBcZZWOTemWfIZvp2UAOUkTddFvplwtA6gyyVnWAGX5aajiOizqmAmJ1h0VsSbCIxt1CR4uYhWz6Eg3A-gg78jUXSanbM0qloavbphh6A8lkZPYR2OtN4T34y=k-no",
             "alt": ""
           }
         ],
@@ -7205,7 +7205,7 @@
         "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVV6_RKYE19blaxjnpq1CrRgB5IBwU60DEP6vliuW3C4Pdpf7ut=s64-c-rp-mo-ba12-br100",
         "author_meta": null,
         "rating": 5,
-        "relative_time": "6 days ago",
+        "relative_time": "a week ago",
         "visit_info": [
           "Price per person | Rp 50–75K",
           "Noise level | Quiet, easy to talk",
@@ -7224,7 +7224,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6BHi5HxZGte6DpsXbayp99qfy4alw4c1aOv9IhKs1lgUmVFXzHAZwSjOIKC0RPMMrpfcuqV84fBStW7Z0Sk3ZbDB7wcI9CWol3SI3-katQKqnRxx77gLjWVruQOJkrHBRlVIo8KOJkBB9=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjyqaFbT6XgokI_32mOfhWMgTpgDwbcFP04oPZwc0rp8Y_oAcynW_KMYC46RSc-Imh8bcAm5UkuGBkkaDs4KLVFfHNx0tcvQgnettqwWl5Ks3uUitJFJG3Ca5VeAmjiWpNWFQ0UnX0MBA-N=k-no",
             "alt": ""
           },
           {
@@ -7269,7 +7269,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3FIrtCpvUgjlC_F3JL6UCzZVs2tTn3FHiEBN0VP_FFErESOJfS-k6VrSICbV1pckxE_XoHMFyu6WmqQZ3yn_285MsOzUh-OA3RGMHkq8cvFJSgOT5pfYl6ridFoQ0Vg-RWGt8Z4t4aT5v=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoRw6qkOIG1glIVf06ncAbsRczEs700KJA5ifKabkN3dOEBuUegCTaxP90iThDknf9r82Pqen-WvenIrSxt9rPnEG8AOiCj0Pb5xlOXt2tTB_gVheEIaywB_tEOcDzbfMb_eH-MCDREKm2=k-no",
             "alt": ""
           },
           {
@@ -7279,17 +7279,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSxtO_lHcOS7p5ZxYeag-qz8vun8Q0bG44GtgDo7F6VexuCxaWRe6U88Iy5nrggU3jaUV1EkRBSY_ABpUBOO2ebTFc4B1vsyG-Le37-O_XxP5tvcdadaZjfG7HPhC_jnXFvI8Q4wHWqhBb=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHjYLT-ohhk5adYfAymLdr8BNIp2Fhx2rqdMI4Dpd00AKZJJ2jh0kg1MnDqubAQ4JZ53F17MLRwu6KIdsFYOLBJvXZ1xlOrD8AnOEo5G_qYE_zk9bZFJ6mVBo5tGTtpYmCRpfQWfNwQVWM=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNqsAWCe7R9SSRcxYlNCvyRUttyks8RLS6Jp19277GNuaP37LlbnVs69EVmKE26L4DmU3GzY0ve6slwm0B36aTx9Kl25nmMmE3tPZrL3RY0VdSWpU-_79DqcWtlPzv3RFgal-99BRkYuoz=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBHx9zSwpz4ucgZ1HU_RuWVgBBUewaCQCvKN4QtH_FCYm1ezaSWpJ-rCT1WGEB6BfUJzoUcmFgBbeoSdM47cAeIKeMoN4CPOzIOH31CqPrlcAPYbZ7H__az07nH2ZlVy_GqhmcIWoBzgKo=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiE6IdEu-J-pOGkuUAq07IMqQOK4UTiOvkrVqpFnFR8eFb-dcIZVVBA9icqPCtd5VYvOTVPbz3OsgcjND1KChRQQAvAFI8yWR7EjDGcrteNJJhMbXzW-jM8eCi7L4uBEoEq7pQzm7Mz2Nnl=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgKLjUOKms8m5SxUsGjH8MxSn4-PlyXW-PBp7wIgpLpjs6eZlw6Y6uGSXYsg5B868E7Ld0tEyJw3G2sndleyl586h-D7kAEumk-tnOJvbshx-XsUgFUgRvD9SOzTj3eA_w4PGO9-qJfS3zq=k-no",
             "alt": ""
           },
           {
@@ -7299,7 +7299,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhzRnO9wifckNhWHDQB4YSwocPdns8yJdGWi8hbCD9FPizb06eXgaICSWZPdAdxNWV_bC0MUHW4sRQ4Yx_Ml3a4din2xAo1ETsc4-f1iAzhsVAljUp4dZotxxrtG9_M1TmOzn82HL0C7n-F=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiB1iWGtknHQSyML5i46_ED-Ra_VjpyN2dr028EKFXsXGYcofD6o9ZG1t3fGzxCiobnMms6_hmEOhk9QMPIeXLOFa9lKG0LnlctdFPO8KEs3_828BzkLZFxnJVoTLHCh23K5pkVmwD6jadd=k-no",
             "alt": ""
           },
           {
@@ -7314,22 +7314,22 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wid6uN46IW8ak-PWJHhPSTBAErWmgUYcZYFfX7nYx-OTH6BYsx_8RWNLYJzelmx1CjAXzUtFKyTc_5CRIuYmvbZO3XhVbf4d5JXVJQhBL5vO_iJdNHgu-8kBsO5IbYZuRd7rLvn6dvBF5li=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgocY7by6gV05bN79dK3l3JBhdPK3oewnykViTXYDUp2lQm6vG8cZKPjS3lGbu2WiT622vqknJENj1VkTmloonfxqeUNRXdteY6zkXzg_ltQI91k9M0a_wf-Zm4Q_FG-cwDZLfycx-084KN=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjvT_BAHbMsa3Zy0T-muvrrwS8XCw0yLOEai3ij_lBzwCtE51ptrWqxjOWGbyhdvIraXOZvng3AWJqOb-znDBSXEXrxPVgNdXSchC8Gk-OrdpUSwrnk8EGoa5d6YikpqPWD2jO9zsi57VtL=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wht6gRqfe6lx-4NK1OFwfkddDM74Fn5yaELF3NUs4HH7pu5smuDleBBMPaL_V4-r5Bt3xt3JnqM-EhQ0oHpdNE8UaW7GJ-OrYK-pBhWas9YgvwiqhRW7WuLLXYiRPQ-rl8dnYViPNUjeVRS=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjI_93K58C2rtvun_NvupLUiYW_nZrR3ANuEszcFZPG3XVF72i8crYuC7OhvxsMLxwzKzVwlo4tXSNLGQcFqtCar-rqsx66UQ0S7_eXcomiwme-GfNl3j-3N5_cqoaj0c7iEKfD5ZAmZ9o=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUOSrKW43RrBIfkjHLjlnxqky-EiW3wAOgYsY4OWR2iiB5i6lyDkYTj40Xwl1aXZmcUMs6U9L3Ez1OpR12p1KbB-cjT5MTcmaxi7zKx9Hx15L-EmRIfRddaaub97raJB8X8KYG6oQSJSI=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJs1oTXojJinfw8Io43n6Ee_KTBrszxgHeYXz5JRwVdRWBCuAz7eFew754olxUmQxVd9KT-IURnzMM_qgL3ArfjCU2gZBvVgcQ0m2T3oXjtiQyY6YW5x1GNkUZvqyhcfbpDMYo_5VFCCVb=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilLIbvC033W8J6oseuF7bI2j4Zg9zrG6CUc85Bky1nCvRVYAGa77zyy3AG9Y1At7w-jJxdBLtn5egzW5qXMGRKKHVGP9zOXE-x_Mj6n2PNBQSChFNUlu7yQiJ-utg14kmGpno8lJ4QFxZz=k-no",
             "alt": ""
           },
           {
@@ -7349,12 +7349,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWDW5H6ZGgakQ8Q9m-1Xv2LtykmqOKORUIFSaE0dPZtw9EgUwAlbFa8UM8jEEe5d_MemwTwQMOzevUTHLduLg78DUx-JawSqj0H96fBKuTkAW-VsH4lqUblGRgzAeVfXBoVeAHdI3EC2g=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg0L4NLmz_8dM4Tc-GQLmmuXBJOhXqoLLYFE-e8ndf3xnoGs9aaBy7xt3SnUEcUuwKI9X-5vw1R5K8880jZsfh94hqmop5g2f0W9vhAUsvSHW5P08RMHJFR9hteAhzMDl71svmquwnX5rU=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSwYkBvHAg1jO3z3hPJ8ut3Kf2qfQtkkxg-3TpzladJGGTGtDxUmBZgOicVSwtBZPXE-nhnYxdb6FRobd2w6DS-lgN-yeFN4bZ9O6I1YNeFCw9W_UVV2GWwhJ3RV8Qd8vxA3vDAvyEZfZa=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhodFFtZvazm3Wfs3bcqvs0bvOPrzfw_gm-D5-iClxllKNwMSEfG8eK1gY-vndwCS3N-n7YiIVqK7c3JvXDVGtRa4WXbo2xppcPdLaONvXsf8WhydtHLfZqvm4KPGdkGNKzLakeR1Sfw67r=k-no",
             "alt": ""
           },
           {
@@ -7394,7 +7394,7 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiCm6XNod5Xd0zsYQoCer8qVgGJZlIupNqw9CSFsbDyk9JJGkLS7gOQUm-n8SURIkDG0pU0YbBO8fT8jS87A1_upnGHt3nB8-6DUqj5gZfImAsT6a3FtNSfXd3QA8DfMSvhRQij8rEApk61=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjk1Wst4VzdV3wg14VrfUzqZIm_jQ7d5LOUspRd7zbh-jTzm3-fOgeChPyp-52stgtrhqw-VAGpLHv7izn5hFWclm1JB8RqjMJ2jj5SLxPRZxCg-RFGh7WkU8YdSh_jODo2wi1-VN63oEGh=k-no",
             "alt": "Outdoor seating at Titik Koma"
           },
           {
@@ -7419,37 +7419,37 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgTXZwqDxeZc6s7H7QOG3CzTe062xthBvSZKWCea7LWzqxqGNl7AEhmJ_KFk9BMbO-E5rKzoOvZsOAiD5UGrGgKJjr_9OORb4Y0h03cAhtKsOA99ZTWMDjYAKLxKV6gGTfnhyOmCp7qctY=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVnBi7z0alwqVXNXpHMgeOTee_xdwixehBlkzx1GWW-4eC5xqXsErtimoWkc_cbeTHqQ_eBuxzeCUCQREnv70XNb7gyZrHCmUiTfI91bl7B00b8fQK1Ua4gMgzgIMaJiNqGvOSgV9iaWs=k-no",
             "alt": "Iced matcha and pastries"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEts9wfzN8shXUW7I2I2znNjuU5UJ4iHk29eJiOdFV45jSpEZrf31gvMpj3XfE3tgG52lrpzEM9sSALQgrZ84ylKmzOcowA4uSCx7j3Uvq3J8QJBTX84QPeOJZA4_6NjsnQhVmeM1Hc1UO=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjeuoNvZRAdBq0HIT6uxhmhl6FoBIeyUmrQXy_9WIHQJLAm75naRgiLj8XgilWoWOhkcoY4p-SkzmlNrHKaQht85XKMauEsKqonq4zvThuaA7Ww5lsgASKP3CcgjrxhWRCoP6TTtIfeCROi=k-no",
             "alt": "Chocolate flower pastry and coffee"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiEh5rzaWB6Dz2DjQR87sazem4mTc1pjqZLsn0kognqztBMycMdcr0fN1DdT9yfwTPWhyU7k02x51onATyfTQqYrCpTdfh4jKfZVF-n2Bo_xty5Rsapb-DGwOqSfIAkTYWN0n--udnr5u8=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLE3RsgaNCVc2WlLY6MCPeTU4mgSbzoTdwpaIW5AppszgRIS5zk3w9yvM42BT1R1lzuHoH8hIDVFIG63OzgYzhQTMquJWrDFf0NH6trjmP7AwuW2CmdGfnAqDeLNVmKiMSXJgvdJubuG8=k-no",
             "alt": "Flower-shaped pastry and iced drinks"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYbvL0BSki_gourCll-4AgKGTc6QWCkiYOcMomSxjpSbPIB4g38gH9DO1ddRzdW4MHaUA8dTs4ck6MQSkSFpu9ZV7gsfMCeMHkOGJnYXeE93Y1VoCjh7s_nB4ngkIiHn0geFIgq_2bVdCr=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjxm3AyZKO_BYxLip9IhdFPJY-N9vu5RpexRZH5WQVAonw3aDk1PryA8LD_mDCHThh1mRPAl4oLWNm9C7XeQ_d7NlYCKtxCw2f4ymOvvhCMkaVkaaMOV6s9CwI-E_xTNpFUXddBtqAwUfsB=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgDdWfKVnYjddAULD5rn2wBTvKv0-Qc2u4MgP_D5K15Y0dBvDbYE_c-An5Cn2bIR4BrV2iQqe2NcXcsfq_fg0engvGmUvZkrqldUT8Lk18AyW5A9IS-HquDnTfRyC8gnzPmwHjES6RGF8a-=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg25p4AsMssfjyKwhTnOLVOdlCd-7KZfgWuffiu_Qim1mk8dP0aGZ4KNX37Hx_7s-w67U6BKekSozGEl5uHK_hIxsB0kQZ7cgyLbFu3xnqcC7Hq4RcAY0cD-tkPJU-bP4umt05E2g5fKBnC=k-no",
             "alt": "Matcha and coffee menu cards"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhG9Ecwgy5z8hQmihWYIyUwx4l14NxtBNmFeU6ev-tqY_DNFE6NJ-kPgbnb6786KA_kBfZNCT2x1jc9CV5AtHvibnNIC5tKs5yI9VqRBEZnC6zMQOmXnhm9l9KT2YfWc4HR8v_UDmbTku5v=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhbcmGFvmn6xbthWoiuUbX1Fp-0XWRvtNOXtqcxoFTFjezzQVoLPCgLVX21S7WOl-iCQ2Pytm5aYBVLSn7xQ1_9DQXDUiHV95q4kONucnG6nQaZLe9LO_ExmoykrJVaK9ofysY0zYx3WJhH=k-no",
             "alt": "Coffee machines and seating area"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifuH8cUnaITNlIzi3jRWIsYGMX48L0THygCAVFAMVdlmpbJS6t1O2DZnUsMMzZ-MfxUZDuFxKQjSnsgo5cPdrjphKNZSn8L65zHsBx7432zxjOP3VJq3q1ur3JDfTHvhVClF0Gg5ZFIyc=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiwKtVEi0Sj8xLmeOX4Ol8PuVoJL3DSNStSu3iMTczngv3rG4_LWlGPMrvfRkyLj_Zef4wvHeGisoi3zinBvQ3z6zk7DzUNb-Yk7GY0Xk_W6JNuGm7GaCDzfDdczih0euD5YO0CiQDII-4=k-no",
             "alt": "Terracotta facade and outdoor seating"
           },
           {
@@ -7464,7 +7464,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqCGaCkJCDC8Tz3U46a1sVXAWDM4LLLPkU-7F56J8T4IRCu7YM7hVU-zzbjtOYh7xkacUU46rfdEalIJ7Ful0SdC38BWGHFqeuzXTMfLF8a8xu9eZoX9pYAkiSWPb1Aqqma2XfVY4PRJC0=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzuuADJ8Giperb00liO87lAwoxRC0atiObU7YCJ9Nuhs7YfQK8Igmhyrn-n5KWXOA3BuAEWUvxNh38usvhF79RXuH-v7OlOtTjZ-doZrCVPyaTAlQJUn-KEiOsN3QH5DtL_fNcsatRKs8D=k-no",
             "alt": "Opening hours at Titik Koma"
           },
           {
@@ -7474,7 +7474,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhhaI6FctE7hD1RExqUKhFkyeDXo-W7tZman3K_ZUMA4vi4a93jEx__0QdFX4ex8ozK6VIimfoqcxLzx5o6Z5Y8LDBCkZuvAyHhfbgDeN-OlKVQo_j7WoRcznJmVx00OvbUQtkh00JLeSb5=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgeCwZBc3Vp6keTQ-A6NlZEKFFo5YLYoKqKd1aCp_wznp9tv4LWpZ0YqkgneUm_kfswFxJf_-qZwCjNcpSPBEYMxaAuMOlaIwBPD7DNSdgPdwvZWVfb6_1rSFDsVEiX4IAL83Ja0XAbV4Vx=k-no",
             "alt": "Assorted fresh pastries and coffee"
           },
           {
@@ -7484,7 +7484,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEOdHgmaiTHj7QFzxmnxISqiMmyIagQLs37Sbr3kYm9Q1E0xsH9o7nSK02S2iCO_9stDZR9iiZuRbtK-4O0P4jjmAyfYlx5aJhBCznzjwAs7A3iU-ZtNh46xoJoxSl_hyuat6vL930It4=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjozY9wpfNoVlI4_fLUaDgG1z1fu5yMyn5M5SqntNrm8kS6bE9Ijxg3jI92zn5qZntEZV0KhAlXOUtpjhjkhs-onhCZe8lfvskSKpJcKG93v2iBs5_q53Lkafe4u6o1GF0qm07_t_qCr0o=k-no",
             "alt": "Seating area with wooden panelling"
           },
           {
@@ -7494,12 +7494,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIabILNujkDQAVoCmIqXwWnE2eggy1EebdXt-_8mlDotoHGC87FLvLYddddzbEt2Uo451BctSslpF0QAd_nVirVljY6r4VJ8ggw77AR8UQovICdQbY0VO5h67FOnBBqpG4KXkutZxClco=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOf47Sh_qGi6xmWLlEsBIDwxdFXI4pDfr5GiyuHZKeUaZTZrgmjKwBl6by8mmRSJZe6uPV2cw6j5bmRO8LoJT0ZfAEftDvrZcucLaruHhrBNOJq-sM9vnUqUVRXkXkZ5yRjw8DWaultm4=k-no",
             "alt": "Coffee grinder and retail merchandise"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiWo0LYhYUWdWUuZ_VTIXUV6zzn4MnF3V5h4sYAkDURU8LhCf5OlVnIrBUrQogVnKGBwRYE5TOGuVDzvSSXqSxfz1FAatTh6mgUGid-pkZ8o_UN84gl7lvOJPtSe4i5w9kugrBtmMn2K7Ds=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjR2gcYXzyxElgVqtIDrM-6KstQzj2d1aOhecndwIvhsSS_dQt440cbzfuzXNa3gUBcMpL5HlmZLfD7bthOtetwRZlMgTvtANcN_a1XdPKKkBBGusjZjqyxKLXBecqModTHyMFH8FK2KOR2=k-no",
             "alt": "Coffee grinder and seating area"
           },
           {
@@ -7509,7 +7509,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZ4GKRSDJEESOkHV7_gNmxXz4n8c6V8MHAGD4_AwxytbtF7kcDfAf0xYMWGKtQ2oivSBZqrk3XLgwRHAzROgCMC1xNipLCYAUYKn8Gf00XXv1dWW9O-2i35PtrJFTrVx2rg0VgfQpB2pCH=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_d09tTR6vC1U2slBKNpOWHYXb44vmZrG_lMDs4SePDOrRwg2TWzcrDLUKbb-YKs9iqfdO56XYIo4ZN0iuZaLIRpbzT1vvpSzAF_zN4rsJjMzvboxXBEduSCSaHD7oIpwyHluFjp4NKqY0=k-no",
             "alt": "Modern interior with coffee beans"
           },
           {
@@ -7519,7 +7519,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxKDSWjr0Jk4DJlBwYL28EEwKwqB7g-0XyR8C5224wTVzrf2PTmBsae00QZynJdLGQofIejdyxrK1Qhcgtk2iwfrDiUdSMn3hKJrtpkQTUV5fH3Cm7gmRGQqLIQOcfFNiMAMM2dswplzM=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4LM2pmdM-PsD3JgtZQiBTeP4c8_jj51dz1wbLLLmazXcBiQowbI5ixaeZzsuh4V8Dd2HQn3MEkPR3UxWVIt66S26oYnlMwV5pE95w_WVkRYDCklXWGonZKTdDTprz30shks_7KbjKkWA=k-no",
             "alt": "Matcha whisk and infused water"
           }
         ],
@@ -7550,37 +7550,37 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9WbRw7mPKhusJTNQziPvaiUXsGzLyVWzjYqCGqmIOWi0Lc5EsvWgnLykEzbhx0eg7h9foQNJquDAXROcB-wBESwHSZlBw6Bqvq3vj_0b2HD1pi5atrIg5M7Jwd7Q70YnfnA-zDvTMAB5j=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjNxea5EoWvHa0wHPvRpI7sOyuvO6vuTmrMiU0JriFMTEm24r5LDuKyCLc_zo88ps0qQA0nQsleBrQh7FgBHaBB_QbcTssnpug7FB1VyPUSwSDr-DwpZFfq0zfnXFjpba4iffl6viK7qx4s=k-no",
             "alt": "Kopi Susu Tiger & Morning Service"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUD0EyN_uST3IbnS4MGho1I5P3f0z58srK_89um-XuLI_SfF3maWSXxlCsrJ17ntmBw_BvVNaAAIWuwhRSLHp74Ywp017t6keZdx4SFXwXYlu4JWWFanfJfRubulXbzbhxKyEh1dTYiS1C=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtCy-3Q7-j4n_hX_38ly9QquytCWhAlyNtp-EAMdT-b3D71e3iU7i2oQw9kDHASpEjy5lSYjevaTLcTwsJxzKfFSQ7L59jy5t2L5gadBHSToOmIRywVPpPISlj5roNWh9JyIwCzIDrYCt6=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Who5xLPo1NNAZ3swyUlhd1I-PWALV86Xqn3_rTamQDqeGNQAPrw3Zyk6e4-Fu5jzCuvDWNexz9g8nT41xVT9jKY7rsFJoY_H9R6op78GCffYn1RO8Mwb0zdhUTeTu8XZ-aOCd0SIhJF5WB2=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WggH6S1IYB-SLpWNlgHuf_-ZyconrKqG3CgVU3RYTrtbhQN_Hr8V8UFuAg-WVa488vcIujLgxJB9781f-2aORrqsGBMh4FnNTsjbqwEf8HTtCDZUHe87EQJjw-u3BXNTNxmMB6h_GbsisYg=k-no",
             "alt": "Kopi Susu Tiger"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhejF4GSXTfnyBvZKj9i5LYpBJ6FWRs21vueFKXLZN7lARDHOXXjxZd3Keu4LN8I3BWfLHTpXavaxaOkwGyE8n-YggLPHdgKIU_9Zy8KxvuEAJw_qQsUXtbHt6YkuKFvwJz1lzArkse7yRN=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRZmD1RRWzH13IuFm035oKZ65KJrwCbRZY0ek-eif8pScGQMX2P4ot8A_tF8CU5oto_ivlH2G_dGyotIXvvVy6-ZViC2NFda9m5zqfIBCKnuqK3kWEtTx70UIyzCtlyimPA1-0CSro3s9B=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2yW_8YuxC8cLApoXB4EFGPp_vJatmZSImz6cjaH97VYr_RSN6SuBobjeZQs7IOuFU9tP26fzeT1Qoq4IpZOHDbELSbtsXp4wnCCJ98PlvaN0qDzvdsOHI5Ap8ViypL3se7cHXyoPsdayI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoaiB3w1DK0L3kKkQEkrClvKDF2M2fToaeaNyqKXzXKdCKsQ-8RadlmDo-wc3feGwfkCO_x7cjY9u5WDH32Fk1wzgjFRzo_ylnEQ0OL8gsK_UlUwHgRSWLCwqwvestRJgbV30ERzf10D0e=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgs-5tT_dQNShbBeub7-UsQKSK1UpLhqF3DOV1ZfRxNhKuGMcN8KM1NSfqfIc7ljF0mUUIn_sExabNTNF1nJUcNNzOBrEjdEKDGBdZFzV3CpG9tzPAIJF665vlMpo1OOJAldj06tn5nUp72=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhT_aeD1leIxbH8aFpX1BJDeS6kdXdjDWJczYWtp284yW9Ee1qEnkWGL1woyXS9muaIp4bVLmBcuNfFlVqZlb4JfImcdjef46VWhSitgdO_lD3Fb52mSbdyPwlxFcSm_KsKdLu8YAi5nI7R=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikS6XlTkkgxzth2is248kNir8TWTn758SDBcUCsCJhUuu_1Xx7PIpIMijEMYl9D9oTnV3VVNBPajAgWRmjkjm44FcJOEBIepNOUXK1HdMhT0KjBDFY3fBh4c9XXyO7YDg73vyWM-kpUNKH=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgyg-r-Pc8JUJAX8gwidQ6SOM2Wy8y-6N9qaV7JvL_ey-wKBqmcoybQyMMRzn30Dh13jk9VyKKfB_WUP2oGZER431gqx2F_F57h_yQtXeDNKwK9mYSwZ-4FSjz8k6Xb0ewgi4JMy8tg8Gs0=k-no",
             "alt": ""
           },
           {
@@ -7620,12 +7620,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBYSFMVd6qsJJKXuEGfitfN2bgRApuj0f9Btf_QN53c8-PBbShQp1ksU6C-r8AGfT3WAoKN_gwTdedXrcI2WyJ6hqkPhDh2B_Q97-J6kztN2WEyRRs4yn2Dk0VTduhGuLDOTBHdFo05vUj=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjXy0-xjCTS-n4nO5278ieAtCYTWVLupdWuxtCaz-1aSUyKugn-3dc5i2Cr2kddSvoClRyVfUTPnLGdspvFaUlWw9ttDfjHBLTs-uuo_N4pdOyoBPoYxUbWczTDqgwFw6vD2kdQgC1LhptY=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3XWT9GzpuMONjd-HZYbCJIzURn5YY7X0o_jjOa-KXr22hvbCBpYr286J7wmlrq_NbkhrJ136p3k9k15TijNFQ8QlP3IbxZyl8NBdon2mRDl3ITg5ffC4boQVzkAsQQ1_DUFupsHXyMU0=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgf5-9toJbjis07D5mdpiE_8_-EB40SPqaJ39p3ObfhaIQNa7vTP2YKu6OLXsLMiKyaR8D3MqDMuEnJ5hF4E2QIbnLEpxM1GaZDseUFkXE80Yd9cMJlIx1jZkIDyIrVxuj-7VPG851PBOw=k-no",
             "alt": ""
           },
           {
@@ -7635,12 +7635,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whreh8ShKVUzl6y0AInCO1uXmfGdClo-xIrWYkT8VHq2ZmZngfvxNvMpIG9_MixnQwIWzhL2hRj35gZmtxXeQwVg1QvQBKNrppxEs29zogS8Ra8NZxowu_HG3rp4_MkOk29qFWesoFlEoU=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzVS0AnLoaX_J05fbQTbsnBUGc91kX6VY6eSpmomVNLhQCCFxCb7BCcLs353rztct5wEhiTzLvORYnnR8i2BzXzACkFZM4jM-CBr5PCFl7hI6iBnETCXm65QWSBugCyrca17SXgk07bag=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi591NpG39ZoF9IJcT40DJ1uu8cTqaZ0Ow_Ypd8A5hoGwiQS7JOz1LiK2WvDVIh8YzolHFxdmEq7rdG5gxEWwGwe9hX0bV1FPYaLFTb3Wxt6oqfTsD_z-TKKpjDOuIQyvfdxTfnLilrSPOm=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglPD4IJax5uc_VPXoKoNJMvojKu4IlYtRPZ5rWIX-3uBag9EGRirhEJ6t0--HYx7xvBPeeSbalOQq7POS04GNKgI8iOP3L1APdRL8cR2sAmP3UL8aosmf7Tng4TJ--WyCX6Lmh45Kba1d5=k-no",
             "alt": ""
           }
         ],
@@ -7689,17 +7689,17 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhvWgxRzd2i03870CMdA2lI4fO1_9WkO7N1qs3G2C6LAVsBVo53VZyjhy0dYFr6DAi7d7lferxE36Mwh9vY_Usbg2nph8d3zgV2MNfPofgIIpWRePD1iUPKdVXiOAqVxQXzTIKRYlejes--=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiyFnPUEVCSgnwUCiPfhcLXXtKWXj8JXpGwKhgdAlOEZ5aaOhmusTLNuSTlKVIIBwfSgsgFRYchLZJ_dpsE6Cz9hFHDpKLrzMzrE1y_DByQKl5RRs9ZOe_SAeGAsziXlKPc0rnfsk9UCGHq=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3aQHL9VL0oU3gbFJeLlJsrBuZwhocSrzXu5AxcR722kgQJF_VqIGMrlJRllbpVLrAYaYs_bWXiDH0rgtBiRgmid9r7vHe-wwJ422dvO9YrL76TQSSisenaHgw5n5lc3q6IKtAeqfuG1ox=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXJsOmY9zavkswLm8QIHZJ5cntdycjAD5Fut7jA-xZmsEFcJQc-O2DLTID3yNm19hSlCzoQNvvTNq8veIrKTGbhTUeJYHfbmIMcL-hEHLZ34dRQ_7NtRXJFnoK5lHgMSP9PmsSEW9JfbQP=k-no",
             "alt": "Wooden walls with framed art"
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDkAofgIskQhqtNRvUvkfXi_hhwvHOY1jFz8Y_GXdjIKpRQoW_EoGYcWhHkOmHqCOW8_j5hdNMFZ6xVlRGnnP19-GQToPqLfVyTNsp7NEreKPbDiMc1Kd34DTxBTo2XuqlUJhPR63ZE35M=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgWc1LdNE-DbaMAjPM2vB9X-wLiY69YF03fqimmDO1KDC6zPjd4p2npjpmlHmxzObO5-3sFJmQp7fporE0LOb_v3zstyR1ScxS2j6QUcCLefgapeToxRcBk73nAsB2EX1KcvvDoSeGuQyaZ=k-no",
             "alt": "Coffee bean bags on display"
           }
         ],
@@ -7734,17 +7734,17 @@
         "media": [
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNkwGpZaiyafIlOkxiD0ptUzWFwcVR6ML_fP96MinT8pz-k_1mfsyrFWTexlWWMM_2iRVHqxnP5tvSeiyzxrJk2I5LuZBdedsCbHzXQe2HUCLN5k-vuqgvjCQeVARPtwuvN5YGbsaY2R8=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoEkTYRu1lJAW2VryfdwZAwKWrK13u7GiREddHgzzSyA0tgvSS8VOg8jCpOL5YEMxoPXMER_rd7gPskQHcnZ4axeA3ObXxSDEQYd_lGtlxw13EYDf87MKLL6sUTjBUXUohnqR0Nl0r9l0=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSlXOUr5AIaRDKo8kC3mrG9q4ZrtKKkWChLElZ8tywxc5-kaVG6KkxysZuKjuDVB1EK6b4QqCa7Q7s5a0p9SOfG7RDZluL_Z7UvDIiTeLwe9W_O0Iw90oBmFwI68GBzwtEgu1DCIko03g=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6cC90P52VxbgN7vcJfq32_dE5zMSnR-lqMqnX7Ixkq3HdJNhLXUboiETMj3W3jqB4RaMLIKD5uc_OkK6h82V67acXWrkBtMSE8XGGSWNjr7ejx2AYnoWMzUfTmpshUTQ0nBUcSMItThg=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYhl7wZ9CIKPUf74csMakexAs15TKkeFJcZ_5-VmC6JIQ2egyVvrkzy3kZjuOXk__LGPOoJTpR3jeEeMhV8UnbQJ4Xaxc8ZpqeyIomxcLg_0xcs-iM0NsahAg5ulhPEiUXtG8Dz4u56g=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjz7PybqFg-ZyHwbG2rAltJe4bSqnIWXrOG7BR4cga12Y4qhGteOZBB6G_p82pNuTzQyc6marQH9I_CZl43tZCWOURyaSeszncDyamJKiE19g4-SsMeHQehGPg2_XCtpG-XkWBgcvUfBA=k-no",
             "alt": ""
           },
           {
@@ -7759,12 +7759,12 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgqm923LUCQe3ubcogPZpVlyl0pdgutb1dyZeK2nfHIYLMbJ1j7S4gSyyakVgfyIL7OGvMgeLuYy921Nky1LIojGfsyWgh_RFeqRFLoVuq3Ogb8aHY84SXdB-dFxIP7hc3pjqr_u8j5TTM=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9g6wvpQqYEmoH6fZog_-A9ATiKFKgZ2QZmHNZL8npD9joQuRLvsRyf42HeNRGZstFXcUbcqxfUmkc6t-j8naYAbjbruMOOGnxlWkvOaS5VaePKv9AzJOWDvCIwRsoFUJsuzh_RwHhqUs=k-no",
             "alt": ""
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjobzk-3VU3kh6XtmFcRt50dG59r3cVZV0C-xTO4WrMdSnr7gHWH1ClQMWVmk27XQRwmQULJGPMl5A6Ilw3CWEQw9LIefOx_80q8Ly8_IOUhQgug2fzN6J_AMLZ9kRTIM-Q-5LymLSRjAI=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgkIdmEFu6ewbdJk83AKb9FJF8NpKk_7vEb3HgA_ksQjwg_VEEwQYX8SsPLv-WIM5JC0WT7-9EM5P-tVxaB--OjneBH8Oo5VVI9fEWhRTV8_e7t1nuPXa3Lq4TERAiX5siqqiowF_yLrhM=k-no",
             "alt": ""
           },
           {
@@ -7774,7 +7774,7 @@
           },
           {
             "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHRMheDhv9qnv8oDYfu1vN0U5Ll4E5KIyamoE3BM66PqDxK6Xit4V0io4Q8v4DLhTH-_d9Ib-fW_p42cw0t3vpwAbvoPH99i3ElFWI1rcDixSQZ_UmM9earh_Jt8R-R7WzH6we8oVexX1D=k-no",
+            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjvxy079RZFKttOX2N5cybT5BIRmndXRhlLIx2Q057DFON-2vK-Iuly3hmThRCFnnUpWTmhA0ggxqmAitjoTxYQZJjr3bDm0-KI3HXSo2QwnS2zwhGhaO-kkTlxL4QLa4mWdjtOv2VoGV8I=k-no",
             "alt": ""
           }
         ],
@@ -7792,8 +7792,8 @@
       "lat": -6.1938106,
       "lon": 106.7422862,
       "rating": 4.699999809265137,
-      "review_count": 1093,
-      "review_count_text": "1.093 ulasan",
+      "review_count": 1095,
+      "review_count_text": "1.095 ulasan",
       "phone": "+62 21 58903569",
       "website": "https://www.instagram.com/upstairscoffee.id/",
       "category": "Kedai Kopi",
@@ -7801,12 +7801,6 @@
       "hours": {
         "status": "Buka · Tutup pukul 23.00",
         "week": [
-          {
-            "day": "Jumat",
-            "times": [
-              "09.00–23.00"
-            ]
-          },
           {
             "day": "Sabtu",
             "times": [
@@ -7842,452 +7836,16 @@
             "times": [
               "09.00–22.00"
             ]
+          },
+          {
+            "day": "Jumat",
+            "times": [
+              "09.00–23.00"
+            ]
           }
         ]
       }
     },
-    "reviews": [
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xNMlpVSnVWR0oyYTJSc1pXRkVZbHB3VW1kS2RFRRAB",
-        "author": "Tan Yiucen",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjW4poRV2O_Kr_nOb3Oaqo6UDl-mUQhRbYMNkSsX5xTJ2YV3nWWU=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "5 months ago",
-        "visit_info": [
-          "Meal type | Lunch",
-          "Price per person | Rp 50–75K",
-          "Noise level | Moderate noise",
-          "Wait time | No wait"
-        ],
-        "price_range": "Rp 50–75K",
-        "price_range_long": "Rp 50,000 to Rp 75,000",
-        "text": "The food are amazing and their service is topnotch!!! I really love their banana and pudding. They also have several VIP rooms you can use for private events. It's really suitable for people who are looking to hold a KPOP event",
-        "extra_details": {},
-        "owner_response": {
-          "time": "5 months ago",
-          "text": "Hi Kak Tan Yiucen 👋\nThank you for visiting Upstairs Coffee Signature ☕✨\n\nWe really appreciate your kind review and we are so happy to hear that you enjoyed your time with us.\n\nHope to see you again soon for another great cup! 😊"
-        },
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh2u4ZUZbff2Bi_s5_EQ_PlW_daA-ylNUurck5NfpDP5JIvr0rjt85E3ng1_YvbVwA5vwQ5vNFX3h5hp1l5NTJBORWK0ewb9GfmEMIUlPKqmaZJQgg7wdieyqBnp_QkKAu2rtC7Hcxzn_Zq=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wju4WzcprdJlVo-QZ8V0OrzcuOiLeHs3_D_N9zrxCPHGkxALnnCrwdpNOwVFIhz6ldO0JrfYp4mY-SoXHX8JAie_6mHnYm3z2W35lxVi8mBasUhKpfBs0r0GAB9Y7LbQwTHjO6letlgJFCF=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhNGVssp1PC2CbRAP4SWJ9HHQX-A67ZTfG2O9LDMSUlrVhjWzZ6msQgEsug6Hahxzk6UmjOBQXfJjsQ4nFbkAkxarhuAUovjdHUXRI9aIvg0VTXl4UR9Qrqy5Lh0XiYMZRnjhq-1cI5cP5b=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjG8UFAB7OCP6xdpDZPmXNZFB1L0GJd30Bg5xovGsdivlAyLEcWo40qFlPlRvzLw_iqP7kPzXHbuycaO6CpabvcDAV-WDoeQBzhHWrd6AWB0SvEakN-9jDmgek79fEN7AHbW0GBJUFNXG0=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbJlZcf-Di7UAVHdTsZTUUpq71oIurcVMEnA9-GRPDOzb-gH1hCnMxX1AznwfMgjrzOi_Utvl3emTLzmdN5prjCv9Pnow7LMzm10pjVS-beHYcEWpUYi2wQVDf_pgE_OxHkFJ0Az3GXT0n=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUxiJyzVLXem_6vpwDPUws1DocoFnQzxuSkBefnIRKFw2vc76nhHVAm9tFDppCsoT75n28VsK5cfuKp2OSj9_bHV-WQooMuhBHK9rbWSyO82f_LhfQWD2F62edv-wKxqs7Gu0W3VefVkDk=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xNMlpVSnVWR0oyYTJSc1pXRkVZbHB3VW1kS2RFRRAB!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CAIQACodChtycF9oOlM2ZUJuVGJ2a2RsZWFEYlpwUmdKdEE%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKTkxYZFZTMDVEY0dsd1J6RmxOM2hJZEZad05IYxAB",
-        "author": "Adrianne",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjUYzFDAp8btl8H5mhT78WuqARHoC-YIKn0eOfFIzc8D9dtuHMc=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "4 months ago",
-        "visit_info": [
-          "Meal type | Brunch",
-          "Price per person | Rp 75–100K",
-          "Noise level | Quiet, easy to talk"
-        ],
-        "price_range": "Rp 75–100K",
-        "price_range_long": "Rp 75,000 to Rp 100,000",
-        "text": "Seriously.. this is hidden gem! So homey and comfy. Sunday relax while catching up emails.. the vibe is lit. Love love love. Coffee is great, food ok, vibe 100%. I'm glad i choose this place for wfc this sunday.",
-        "extra_details": {
-          "Food": 5,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": {
-          "time": "4 months ago",
-          "text": "Hi Kak Henni 👋\nThank you for visiting Upstairs Coffee Signature ☕✨\n\nWe really appreciate your kind review and we are so happy to hear that you enjoyed your time with us.\n\nHope to see you again soon for another great cup! 😊"
-        },
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiioAbhIgJYqhn_cJQ_L0hLr7tiQVPEdpbMtuaISuIPNPmHLrct-WFdhHBDjNLMifVhmdkvdxsPaG2WwkNI_DMdywGCuBMn2QGiKXZIiAswHcqF44c8yW_f-2k66ED-s0fhuUgTvaCi7dx1=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKTkxYZFZTMDVEY0dsd1J6RmxOM2hJZEZad05IYxAB!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CAIQACodChtycF9oOlJNLXdVS05DcGlwRzFlN3hIdFZwNHc%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxNGEwZEtSRFUwWkd0VlZqUkVTSHBCYWt3eVJtYxAB",
-        "author": "Li Tao",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjV-l9FgKBMXZyvf0-GlCvtVOiEYPHjvl_nnRpnpGSJAJCOVEhsT=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "Edited 11 months ago",
-        "visit_info": [
-          "Meal type | Lunch",
-          "Price per person | Rp 100–125K",
-          "Noise level | Quiet, easy to talk"
-        ],
-        "price_range": "Rp 100–125K",
-        "price_range_long": "Rp 100,000 to Rp 125,000",
-        "text": "A little bit unconvincing from the outside.\nParking space was narrow, maybe only available for 4 cars.\nBut the inside was surprisingly spacious and comfy.\nThe waiter could explain the menu very well.",
-        "extra_details": {
-          "Food": 4,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": {
-          "time": "a year ago",
-          "text": "Hi Kak Li Tao 👋\nThank you for visiting Upstairs Coffee Signature ☕✨\n\nWe really appreciate your kind review and we are so happy to hear that you enjoyed your time with us.\n\nHope to see you again soon for another great cup! 😊"
-        },
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjDwggRiVfOTb19qFrHTgNORYsiUhAjDxZBakWc-rlmzKifz3yCUSvc17vQjZsSslr8wjQoge9rkpr7rchdrS3vP1O-AA5HtW9UKv9-kWr776PZge2bAEguDN8TVXuw4m8uw1_I8AIwJDd3=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-5H9VffMSLpDe05ZbMiVf-VEch7hhgdm8hOf4hAc5kQQulptXV_aUH85Jv2pg-D-_5UAbMEU7qI5XTgWOnkmlBuYMWDIDe7D3pQQWV2jFH4QvNf27r1KGYnoYsfdGqAzQ2IF0V0exSKn3=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg6Nwn_hHVRjHqj05nleSh7Qiazo48SAab9CorNyPaTnEiB1hJ0OTm4qdJcm65EJKUzYstGAfDb8Ou3VBDj2qggeMFA0gvmLrgv7dyP8N9j-Ve-XRmTbuz718N99fGaQ0sEb1fMny54YY5_=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whl2ytNWTaqp1fXfliP6_fYNsaiffd_RkgiSATQzFiYOl-mKYt4r5waKFU46MRh1sik9nyuO7hq1MdPnUEJ4312__NC3gs84TeoJizeuIBjasTFQhQDWyI_XQDGXR3GL1nmhihhHtTEjCA=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxNGEwZEtSRFUwWkd0VlZqUkVTSHBCYWt3eVJtYxAB!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CAIQACodChtycF9oOi14a0dKRDU0ZGtVVjRESHpBakwyRmc%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkNE4yRlFOSE5YUkhOTE1XMW9jbEJqTUV4eU9FRRAB",
-        "author": "olivia rinaldi",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVGS0xQgk0Pnu1jqCAq-LyyOOcUzWLaiM6xp1bPYFLRFefDqOI=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "4 months ago",
-        "visit_info": [],
-        "price_range": null,
-        "price_range_long": null,
-        "text": "The food is gewd. My favorite is the chicken steak and fried rice ✨",
-        "extra_details": {
-          "Food": 5,
-          "Service": 5,
-          "Atmosphere": 4
-        },
-        "owner_response": {
-          "time": "4 months ago",
-          "text": "Hi Kak Olivia Rinaldi👋\nThank you for visiting Upstairs Coffee Signature ☕✨\n\nWe really appreciate your kind review and we are so happy to hear that you enjoyed your time with us.\n\nHope to see you again soon for another great cup! 😊"
-        },
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhFr2NMNvtwCCZUIhzkr8r3_eX_qthrwy84OJ5D9LDAEA19gkVsCL5u0d1IQ0R2bzw6TIwF_OMmo-2lBEmrwMtjTRS0q_Iwi1iAU69oq4lTC4tFVExsErjJ8Tc2HwoqCpq7SNfha7KO72dx=k-no",
-            "alt": "Fried chicken wings with sauces"
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhVLW-jR-6TIZ6_AK6E48g9NxW1w-YVHGhWRH-cq8y4d6l2KSnPCJ2lNmXOgJmR0MF9lE41gbRDmIzsFUsQdjRJL9xjJJRbKnpIfF2J1kDNbNIU4QuZVc70TRApXxvFw3n__e8P6T8ewtPo=k-no",
-            "alt": "Fried chicken wings with dips"
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSUhkDbWrblogXIbfQfNf5JhZ7UUKbHR_2jK32nBTW6hvgsf-QgOA8E8ov72hjAxeBhqL3BhRGhaKTcJqDNqByLRyEF_7_Av9mNBxaKrF30AXCVdc5gYWb6w5zfNd6D6pZhjnO9hJUVRR0=k-no",
-            "alt": "Fried rice with egg satay"
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiOtMcClQmok5SH9qQ4y2j5O5bTd94WO6TMjky7qO3il0QHblZI5iszUuLiOkTMrPxGm8Fn2qytmCtd16T99BJPXluMZVYVIgdTT13JoPOYs4e3v_-syelEJdxrXPOGkdJR6BVr89FKtV3=k-no",
-            "alt": "Fried rice with fried egg"
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkNE4yRlFOSE5YUkhOTE1XMW9jbEJqTUV4eU9FRRAB!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CAIQACodChtycF9oOkd4N2FQNHNXRHNLMW1oclBjMExyOEE%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNyNUxTcURBEAE",
-        "author": "Muhammad Adin Samudro",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWPwU1ybEvGizYvPUZFSMhgRSR5qcXM6mPe2t7jZCL2X1TCAeb8=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "2 years ago",
-        "visit_info": [
-          "Order type | Dine in",
-          "Meal type | Lunch",
-          "Price per person | Rp 50–75K"
-        ],
-        "price_range": "Rp 50–75K",
-        "price_range_long": "Rp 50,000 to Rp 75,000",
-        "text": "I couldnt resist the Saikoro, it's just so goodd. The beef was so juicy, the flavour's kind of taste blended so well with other ingredients, the half-cooked egg, even the rice texture is just done right! No wonder it became the best-selling menu. About place, i was here when it got rainy, i noticed inside here is quite soundproof to outside noises, and is supportive for WFC since they provide charging slot for multiple plugs for almost each table💻🔌 Cheers! 🥂🍲⭐️⭐️⭐️⭐️⭐️",
-        "extra_details": {
-          "Food": 5,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": null,
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVy3R5Uvij17gvxsMmUqW-mT7uhREAegUp8dVfISMP9x0oTbb6amG3W8mwiD5tfnyPtGZiuA-VivwMCRHUNDYSZtJJVFBeZ6ovvh8spH5CYN9cRz9g987yEs4unbK-an9ZpS70Zg=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHrCX4rVfbebegLqXMgk3gS9o8DheuR6CBXIHrK26pyHKzS7NXFLEsdH3qKNaK8lV8dhnbYOoQfKvC_QIQJe9t6BEChgtcHowTRxDI06t3_MB7imahsLhlMRxOQTYbVTTk_2b3=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgFZOc9EWYYsD2GhRSWAdyvM5vH3DETDHIHFmsLo48jpe8S9CeM1ZhmSgvKl4TzVmW3QuuYKoTJwl6KmRo0hOzJutfDBFvg5eclauyVhv-9eVJUq_rVmWRWjWadT26d2xVaYPF1=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPpIpRtFK6QgFDzVcp4vW9z8AljkN9x9sy6vodqAAPw-fz1dhRxbTdHc0wmhmABH20OxlLSqN4HFn43p3VQDsHt1J_esqphAet6sDygdWyZeiuJQ2aXVy4PKV6af1AgkH6uwAd=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhX3UVoRKjWEwadcjoNV0TYCzz92eeme7sru7u6mYDP9MwxBAf0q3MjhMbgo_2BgYWM78StzFQS0QvIBExpyCwNmpbtT4aawWjRNoKWC7vsp7RYa3KC6aT0UqgqCRvHFbx_g3WT=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVIrPMu2_4bdxeRdtWTWBOvrraYDduhHktg3x54kRH6p51avdty0M6kx6g9i7BSokPoAO_Tmc3PUGUIoPJEK5_1WLqxAhuh4nOAtronLOynf7jxeib12x_z1Fl6wlc9BJ_Gwc=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNyNUxTcURBEAE!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CIHM0ogKEICAgICr5LSqDA%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4M2RHWm1XbTF3YkZKMGF6QnVObXhVVUhkMVdHYxAB",
-        "author": "Muhammad Suryanto",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjUz4_FOwFHm-zniZqYVMYbrzSigBkqxX3fYcpHlHu7AP_IpFP4=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "5 months ago",
-        "visit_info": [],
-        "price_range": null,
-        "price_range_long": null,
-        "text": "I love that it's so close to the mall. I enjoy hanging out at cafés, but I rarely like grabbing coffee *inside* a mall because it just doesn't have that cozy coffee shop vibe. This place is the perfect balance—it has the coffee shop atmosphere I love while being just a short walk from the mall. Such a strategic location.",
-        "extra_details": {
-          "Food": 5,
-          "Service": 4,
-          "Atmosphere": 4
-        },
-        "owner_response": {
-          "time": "4 months ago",
-          "text": "Hi Kak Muhammad Suryanto👋\nThank you for visiting Upstairs Coffee Signature ☕✨\n\nWe really appreciate your kind review and we are so happy to hear that you enjoyed your time with us.\n\nHope to see you again soon for another great cup! 😊"
-        },
-        "reactions": null,
-        "media": [],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s4M2RHWm1XbTF3YkZKMGF6QnVObXhVVUhkMVdHYxAB!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CAIQACodChtycF9oOk83dGZmWm1wbFJ0azBuNmxUUHd1WGc%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSdWFxLVN3EAE",
-        "author": "Laikah Grace",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVreoYbk6f6-9HkSOf8ruP6nA26mEbF8WCE52O0RZYZwmJypV_0xg=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "Edited 3 years ago",
-        "visit_info": [
-          "Meal type | Brunch",
-          "Price per person | Rp 75–100K"
-        ],
-        "price_range": "Rp 75–100K",
-        "price_range_long": "Rp 75,000 to Rp 100,000",
-        "text": "The atmosphere is warm because of the design and by the staff as well. 😊\nThe food is tasty and worth your money. There are a lot of choices to choose from although some of the offers are just limited in terms of the people they can serve with that specific item.",
-        "extra_details": {
-          "Food": 4,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": null,
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUovvwGMBsqru_7g_F20CTp-gsbu9_cMLxZnEcsHJL82NTs0d3yJSDbOxpVtfUPcKGTIb8TO3OwhxQJk0jrsZ1RgNLb0MUjwIx1lFNcP2WPgF-qGRonw1yrvTClPsyQX6vXMjY=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzhQZ7fv2-h8KCaLH8Cq6R_RQ3PJS5mcsoMlL_RHYs5H5rdP1QTlUc_Qv3N6RsXI2urXijhV5OmlSciw62kFSyY5njIPribrS2mHSoyBUz1y5TNZpcvQv0rfSWs_PT9gGkmfGm3A=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8Kvs6kLJmi3IqJVyZ94oyHY1wUIbaxFV517Bg1fsb7v2BifUUl-iL3XhEZp_9HTG9CG-dWClLsWgqm_f9MI-ISH5OeE5kY-XSM_-3-BaD1S7WtVwmG4JzPV1tetLiM4JEP0Gi=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURSdWFxLVN3EAE!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CIHM0ogKEICAgIDRuaq-Sw%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtdm83SVZnEAE",
-        "author": "gabriella glady",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVvfMFIgnGslziA2v0-Ueo8mT1YhvVpOAPOivJIPqi_ROtT_k0=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 5,
-        "relative_time": "4 years ago",
-        "visit_info": [],
-        "price_range": null,
-        "price_range_long": null,
-        "text": "Highly recommended to go to their rooftop the view is amazing! They serve coffee and non-coffee as well. Also, must try their gyudon, it’s so good! And their lychee yakult is so refreshing! Best to come afternoon-night!",
-        "extra_details": {},
-        "owner_response": null,
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7avkXTyVuMw8MjSaLYpSu8FyNIqrQdWPPgGIaGvTQzD3c9QQtx6AeqGgwCoYDMsXbWysBVWw4rEPFOcKtutmcOnG9ushI4NDOKsC1KEvL8topfU_SWxGME5rg1FdqO-hFZBLyNg=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaaXXZCFbh3SacW5QEqMaoaOEAY3Kgd2yA4E6HR6iAS1eJHT9-EL51t18HdjEBkLzhdmbIfR6z-Qteb4Rwn-4PjAZA4Q0wKt7vnV3mQxfDeYBLomEVC7PQveCZ0EgUOSydvoUL=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRMhOv1wndHAv84-Zl7W-pZapHdS6we4fkvfaTrwhFz2z36FvgT4WrqhaTwJmBw5KUX64IgtPccB6JXzjm-J7GCE1C1KUt9s8LUGRkDowr-5cv3tazpmJtVO49HHWnJwStkDdr=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiImwrwHYs0EAQIEJ4tBV_A6G2uI7l0jM5xywD7YoncdTGnjO5lfyu4u3c6s5fJr-6uUsZgp4hRQ407Htm1TiRiM7LtARAhZES4YJdikWQIX8cVFQl1toPd50VOzBm9Ll2plPY=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WijP42SQsaprhdxlsBjA2X7MTTwN9MTG3muM0Ac2xDJRfq1EfMxoEMLhDd84chLg-28uWVf2nTgwedJIn74H7wkbwdrX-K6OstwgDZiipTw08SP1VhsE0gt9bbegWw4YGGq19ueAA=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNtdm83SVZnEAE!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CIHM0ogKEICAgICmvo7IVg%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPNUtQbHhnRRAB",
-        "author": "Asstariny Harumningtyas",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjVQsK9X6cym2shhR-aZOhl5fMHaLmp99QzChKnTWH1_Fr0dOVjBRQ=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 3,
-        "relative_time": "4 years ago",
-        "visit_info": [],
-        "price_range": null,
-        "price_range_long": null,
-        "text": "Just literally found out about this place the night before my visit. I intended to look for a place to meet up with a friend which ideally was close to my friend's office.\nConveniently found this and another cafe (won't mention the name 🤪) which happened to be a bit further down the road. Therefore, we mutually picked Upstairs as it was the closer one--distance wise.\nWhen I came in, I was greeted by a male barista who right away explained how the cafe is setup and their ordering system (online and through a QR code) and also a chic interior (love the walls, btw).\nThe baristas/staff were friendly, responsive and helpful. Food and beverages tasted decent. Also parking lot was not terribly stingy--space wise.\nUnfortunately, the disappointment came in the availability--or lack there of--food and beverage items.\nAs I was scrolling down the digital menu, many and I mean MANY were sold out, ingredients were out of stock or unavailable and some menu items were discontinued or whatever.\nI was literally left with one pastry /sweets option (the brownie cookie) which to be honest did not look appetizing.\nSo I resorted to savory snack item, a main course meal and one of their signature drinks. I ordered Cireng (I must say the portion was generous. I thought there would only be 3 pieces on my plate. Instead there were almost 10, I think). The Ayam Sambal Matah was good and the Kopi Tebu was interestingly nice, be warned the drink is very sweet. If you don't fancy overly sweet coffee, I recommend requesting for no added sugar, as the sugar cane already adds sweetness to the taste.\n\nThe prices of the food and drinks I have to say it's a bit overprice for its class. I mean, Upstairs is a local, privately-owned cafe that is not a commercialized brand such as Tanamera or Starbucks, etc. To give you an idea, my Kopi Tebu was 40k,  my Cireng was 28k and my Ayam Sambal Matah was 40k.\n\nBut again, this is just my experience. Maybe y'all will have a different take on the place. Give it a shot! ☕",
-        "extra_details": {},
-        "owner_response": null,
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4N1P_ixEWihd67T6a4oHJO4jRYTdx7lfkuWUJ62YHQzkidGExLeMTXnKLB1P7CHwZmB4Qedvwt5pFkSsfSfZkZu4E9WWJOLwqhdRZy1qhrAUhzxf5f8z8BsQ71xGWjU3GsTKP=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgq_I6Im9Szpdr4ya8UzGgRNtwHrnRk-cenwCwOzOKZTz65CcHc6TKro_l2UBI8e5hTPnOEBEvTPjLMHDrz7X7tz0CgRDGpLyqkDET6F8S2zKtABZc-vzRPzkzplE31ddIwahjxXQ=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhYfwEI2iaH76Kj8qeN0XXzfLLxR_nZmJtHrC3i32rXzgKZJlmllRVaX-Vc8PQ3p7oOAvwZdu5yM286S5-CCRoLGKDyUN-pjE39K_wssSWz7lYlRt-ssvdB0dQPtqL1gqqAvvU=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBVw2XD37aoFu_vjVDggKm5E_y7gE8Ep8lssAOn31FXbGVkoopR27QnbwbYxvOZ04v47KTV8lVQ5acClsmtWsZqeuTzmdxs5RnbRLzjAQdGMlaOZNvQrPPRhHfVx-vaZpzbb1eNg=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whtmr33cT7l07eJNDIGi4z-sZ-9BsAOd_b1vRms1WSYF3F1EpWhILFputacufNkGMOaWen9CtvVfYdwdf6AKg3iGz3X2TODFvW-Nud4obwonI-sH67-hDBbBxjC8gHqDiIrs_E=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi-bIAkJ8uDUjzHC_0dYLcbvLWgtO-ppYayU06XrwzMRAS6Uo1ApOj3dDlUhIlmoUhfjXitW-InK6r1MWGW_HT1VAUPO3zdX5Z7nFLI0I8k3TI4BgvyfWb_CW9iQn7ByDSu_1P2=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgafLkNdPJ6h3h9LlEgrLZukyQbQlfiPQDbY3jN2yNVYFG6e0Jt8xQMZfvgwXw36qfBqozfH6gnx7819dCSOsMFkKPjpkOdrvnNRmdWpSdTVcc9ZgIyBC8v6Cd96F2dTJ6_z4s6=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNPNUtQbHhnRRAB!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CIHM0ogKEICAgICO5KPlxgE%7C%7C?hl=en-US"
-      },
-      {
-        "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtbkk2VWJREAE",
-        "author": "Mona A. Yuwono",
-        "author_avatar": "https://lh3.googleusercontent.com/a-/ALV-UjWJFvaSoKcuiwXbhWhJ74zcZ-M2BbVklSRrn-W3Xf5hkWFhwbuLAA=s64-c-rp-mo-ba12-br100",
-        "author_meta": null,
-        "rating": 4,
-        "relative_time": "4 years ago",
-        "visit_info": [
-          "Order type | Dine in",
-          "Meal type | Other",
-          "Price per person | Rp 25–50K"
-        ],
-        "price_range": "Rp 25–50K",
-        "price_range_long": "Rp 25,000 to Rp 50,000",
-        "text": "A coffee shop which always full of car parking. I don't know its full because of the coffee shop or another business place. Considering comes here by using motorcycle than car.\n\nThe coffee shop avaliable for indoor and outdoor, there are 3 storeys building. I preferred seat on the 1st floor indoor area.\n\nCame here to have a coffee time, ordered lemonade espresso (4/5) and hot shaken latte (5/5). Unfortunately the side dish is out of stocks, while its a coffee time.",
-        "extra_details": {
-          "Food": 4,
-          "Service": 5,
-          "Atmosphere": 5
-        },
-        "owner_response": null,
-        "reactions": null,
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whgchvk9sVxXABo_m9H3atieBpwfdJVf3EqmFzBc0elKkNq13jGNMlC_xClggDDPot2Lq38ot6zMTpWUY3Q2wtyMwe88B7PabgvywCsN7EsNvYSmIMLe_MDrgbYFW1jhTowczmd=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIFgis1eIYAOj7g1aAnANxZplPhX2BfDSO_LutFVh04bsGxeaTNk-Vul-r4pYc68u1vKQ6bzPc3VzIlHYDKd0e6aRhyJM6n7YXLEhe1AfMN88WEgPAVXO3gRlt4oTZLQUdRD4=k-no",
-            "alt": ""
-          },
-          {
-            "type": "photo",
-            "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjwlu56IqUuYjkQwoqy4VGWFl4GnXU9yT6SFoSbfW4vCn0HqR3sMIrp1x4fTVSYHiY1dQ8kVGgT9c2ONMHnNyL_R4SsFy55S_fp_QkfCU0MNVkCO16SqiyNnV8mfUcta4bMHYBq8A=k-no",
-            "alt": ""
-          }
-        ],
-        "permalink": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMtbkk2VWJREAE!2m1!1s0x0:0x95d73223f252ae6!3m1!1s2@1:CIHM0ogKEICAgIC-nI6UbQ%7C%7C?hl=en-US"
-      }
-    ]
+    "reviews": []
   }
 ]
